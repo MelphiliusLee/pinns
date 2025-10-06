@@ -1,0 +1,504 @@
+{
+  "build": "pyhd8ed1ab_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "constrains": [],
+  "depends": [
+    "joblib",
+    "matplotlib-base",
+    "numpy",
+    "packaging",
+    "pyaml",
+    "python >=3.9",
+    "scikit-learn >=1.0.0",
+    "scipy >=1.1.0"
+  ],
+  "extracted_package_dir": "/opt/anaconda3/pkgs/scikit-optimize-0.10.2-pyhd8ed1ab_1",
+  "files": [
+    "lib/python3.11/site-packages/scikit_optimize-0.10.2.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/scikit_optimize-0.10.2.dist-info/METADATA",
+    "lib/python3.11/site-packages/scikit_optimize-0.10.2.dist-info/RECORD",
+    "lib/python3.11/site-packages/scikit_optimize-0.10.2.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/scikit_optimize-0.10.2.dist-info/WHEEL",
+    "lib/python3.11/site-packages/scikit_optimize-0.10.2.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/scikit_optimize-0.10.2.dist-info/licenses/AUTHORS.md",
+    "lib/python3.11/site-packages/scikit_optimize-0.10.2.dist-info/licenses/LICENSE",
+    "lib/python3.11/site-packages/scikit_optimize-0.10.2.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/skopt/__init__.py",
+    "lib/python3.11/site-packages/skopt/acquisition.py",
+    "lib/python3.11/site-packages/skopt/benchmarks.py",
+    "lib/python3.11/site-packages/skopt/callbacks.py",
+    "lib/python3.11/site-packages/skopt/learning/__init__.py",
+    "lib/python3.11/site-packages/skopt/learning/forest.py",
+    "lib/python3.11/site-packages/skopt/learning/gaussian_process/__init__.py",
+    "lib/python3.11/site-packages/skopt/learning/gaussian_process/gpr.py",
+    "lib/python3.11/site-packages/skopt/learning/gaussian_process/kernels.py",
+    "lib/python3.11/site-packages/skopt/learning/gbrt.py",
+    "lib/python3.11/site-packages/skopt/optimizer/__init__.py",
+    "lib/python3.11/site-packages/skopt/optimizer/base.py",
+    "lib/python3.11/site-packages/skopt/optimizer/dummy.py",
+    "lib/python3.11/site-packages/skopt/optimizer/forest.py",
+    "lib/python3.11/site-packages/skopt/optimizer/gbrt.py",
+    "lib/python3.11/site-packages/skopt/optimizer/gp.py",
+    "lib/python3.11/site-packages/skopt/optimizer/optimizer.py",
+    "lib/python3.11/site-packages/skopt/plots.py",
+    "lib/python3.11/site-packages/skopt/sampler/__init__.py",
+    "lib/python3.11/site-packages/skopt/sampler/base.py",
+    "lib/python3.11/site-packages/skopt/sampler/grid.py",
+    "lib/python3.11/site-packages/skopt/sampler/halton.py",
+    "lib/python3.11/site-packages/skopt/sampler/hammersly.py",
+    "lib/python3.11/site-packages/skopt/sampler/lhs.py",
+    "lib/python3.11/site-packages/skopt/sampler/sobol.py",
+    "lib/python3.11/site-packages/skopt/searchcv.py",
+    "lib/python3.11/site-packages/skopt/space/__init__.py",
+    "lib/python3.11/site-packages/skopt/space/space.py",
+    "lib/python3.11/site-packages/skopt/space/transformers.py",
+    "lib/python3.11/site-packages/skopt/utils.py",
+    "lib/python3.11/site-packages/skopt/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/__pycache__/acquisition.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/__pycache__/benchmarks.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/__pycache__/callbacks.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/learning/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/learning/__pycache__/forest.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/learning/gaussian_process/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/learning/gaussian_process/__pycache__/gpr.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/learning/gaussian_process/__pycache__/kernels.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/learning/__pycache__/gbrt.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/optimizer/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/optimizer/__pycache__/base.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/optimizer/__pycache__/dummy.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/optimizer/__pycache__/forest.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/optimizer/__pycache__/gbrt.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/optimizer/__pycache__/gp.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/optimizer/__pycache__/optimizer.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/__pycache__/plots.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/sampler/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/sampler/__pycache__/base.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/sampler/__pycache__/grid.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/sampler/__pycache__/halton.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/sampler/__pycache__/hammersly.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/sampler/__pycache__/lhs.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/sampler/__pycache__/sobol.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/__pycache__/searchcv.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/space/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/space/__pycache__/space.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/space/__pycache__/transformers.cpython-311.pyc",
+    "lib/python3.11/site-packages/skopt/__pycache__/utils.cpython-311.pyc"
+  ],
+  "fn": "scikit-optimize-0.10.2-pyhd8ed1ab_1.conda",
+  "license": "BSD-3-Clause",
+  "link": {
+    "source": "/opt/anaconda3/pkgs/scikit-optimize-0.10.2-pyhd8ed1ab_1",
+    "type": 1
+  },
+  "md5": "1b8050d0e78acde47d85f29fbb4f401a",
+  "name": "scikit-optimize",
+  "noarch": "python",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/scikit-optimize-0.10.2-pyhd8ed1ab_1.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "site-packages/scikit_optimize-0.10.2.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "site-packages/scikit_optimize-0.10.2.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "da18baa1673c2185e6f6a5c66cfe9086c472b122f61eb789411662840a1367ed",
+        "sha256_in_prefix": "da18baa1673c2185e6f6a5c66cfe9086c472b122f61eb789411662840a1367ed",
+        "size_in_bytes": 9705
+      },
+      {
+        "_path": "site-packages/scikit_optimize-0.10.2.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "ca5969072ae1d941e006eb30f0c393e6e886a3a6a0136287578ba0a37c6337d2",
+        "sha256_in_prefix": "ca5969072ae1d941e006eb30f0c393e6e886a3a6a0136287578ba0a37c6337d2",
+        "size_in_bytes": 4865
+      },
+      {
+        "_path": "site-packages/scikit_optimize-0.10.2.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/scikit_optimize-0.10.2.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "24d5a1d459b551dc08415d3be609429f8315b8246cd2ca2d248abe27aadbc425",
+        "sha256_in_prefix": "24d5a1d459b551dc08415d3be609429f8315b8246cd2ca2d248abe27aadbc425",
+        "size_in_bytes": 109
+      },
+      {
+        "_path": "site-packages/scikit_optimize-0.10.2.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "2dfd18fc20f1330b0c11f092ea8ae8f95aeb2838f5664b1f8c28f424db5d85e3",
+        "sha256_in_prefix": "2dfd18fc20f1330b0c11f092ea8ae8f95aeb2838f5664b1f8c28f424db5d85e3",
+        "size_in_bytes": 111
+      },
+      {
+        "_path": "site-packages/scikit_optimize-0.10.2.dist-info/licenses/AUTHORS.md",
+        "path_type": "hardlink",
+        "sha256": "aac94792035bc120d18eb0814e5b73f4ac14b13b69f4c8689bb387ad9af09b7a",
+        "sha256_in_prefix": "aac94792035bc120d18eb0814e5b73f4ac14b13b69f4c8689bb387ad9af09b7a",
+        "size_in_bytes": 1321
+      },
+      {
+        "_path": "site-packages/scikit_optimize-0.10.2.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "99a5dc9539e16c279ec41c35cf0387ba2d7f6ca0eaf5c49999da468848d0501f",
+        "sha256_in_prefix": "99a5dc9539e16c279ec41c35cf0387ba2d7f6ca0eaf5c49999da468848d0501f",
+        "size_in_bytes": 1543
+      },
+      {
+        "_path": "site-packages/scikit_optimize-0.10.2.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "a067c39d77220ac349f0f118928a3201bf4f64bafe68d2e59db84bb5f7a15148",
+        "sha256_in_prefix": "a067c39d77220ac349f0f118928a3201bf4f64bafe68d2e59db84bb5f7a15148",
+        "size_in_bytes": 6
+      },
+      {
+        "_path": "site-packages/skopt/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "b05c062a4631ad85ac452121a846431ad3a8b344c4f685dc137c7ed734610d1b",
+        "sha256_in_prefix": "b05c062a4631ad85ac452121a846431ad3a8b344c4f685dc137c7ed734610d1b",
+        "size_in_bytes": 1719
+      },
+      {
+        "_path": "site-packages/skopt/acquisition.py",
+        "path_type": "hardlink",
+        "sha256": "744fd7a45e385065ebf64b30620ac7cda1f8e0272660455dd9ec490f5eb18653",
+        "sha256_in_prefix": "744fd7a45e385065ebf64b30620ac7cda1f8e0272660455dd9ec490f5eb18653",
+        "size_in_bytes": 14876
+      },
+      {
+        "_path": "site-packages/skopt/benchmarks.py",
+        "path_type": "hardlink",
+        "sha256": "81b04199cf5e75f25a242742118adc2897efe63f011c982f2753aeaec1256a90",
+        "sha256_in_prefix": "81b04199cf5e75f25a242742118adc2897efe63f011c982f2753aeaec1256a90",
+        "size_in_bytes": 2856
+      },
+      {
+        "_path": "site-packages/skopt/callbacks.py",
+        "path_type": "hardlink",
+        "sha256": "821f005852fa19e3bc374c693971699e942c061f68ed2827d790e1164da49194",
+        "sha256_in_prefix": "821f005852fa19e3bc374c693971699e942c061f68ed2827d790e1164da49194",
+        "size_in_bytes": 11160
+      },
+      {
+        "_path": "site-packages/skopt/learning/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ae8f57836c7e56c6eda5f2269514f95de28170758a3441fab89469c59fce97be",
+        "sha256_in_prefix": "ae8f57836c7e56c6eda5f2269514f95de28170758a3441fab89469c59fce97be",
+        "size_in_bytes": 399
+      },
+      {
+        "_path": "site-packages/skopt/learning/forest.py",
+        "path_type": "hardlink",
+        "sha256": "0340a4ce1ef905df82b4ea2918818d3c7da8884dac9c0bd0719093cdc92d9573",
+        "sha256_in_prefix": "0340a4ce1ef905df82b4ea2918818d3c7da8884dac9c0bd0719093cdc92d9573",
+        "size_in_bytes": 18731
+      },
+      {
+        "_path": "site-packages/skopt/learning/gaussian_process/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5d565e83880dfd233b03642d314b2539feb45c823e6aeb818c706b3d52cbb302",
+        "sha256_in_prefix": "5d565e83880dfd233b03642d314b2539feb45c823e6aeb818c706b3d52cbb302",
+        "size_in_bytes": 80
+      },
+      {
+        "_path": "site-packages/skopt/learning/gaussian_process/gpr.py",
+        "path_type": "hardlink",
+        "sha256": "8d40d7b30c774945ccb3b9dbc9e8fc958a24cb07b8d7aafe0419ef13d9129a23",
+        "sha256_in_prefix": "8d40d7b30c774945ccb3b9dbc9e8fc958a24cb07b8d7aafe0419ef13d9129a23",
+        "size_in_bytes": 15498
+      },
+      {
+        "_path": "site-packages/skopt/learning/gaussian_process/kernels.py",
+        "path_type": "hardlink",
+        "sha256": "92e1f71a09b423bbfd164a00013a976157d8d78ce88c48e4b229a88da0a53104",
+        "sha256_in_prefix": "92e1f71a09b423bbfd164a00013a976157d8d78ce88c48e4b229a88da0a53104",
+        "size_in_bytes": 14668
+      },
+      {
+        "_path": "site-packages/skopt/learning/gbrt.py",
+        "path_type": "hardlink",
+        "sha256": "c8113200df67f7434bbf92df5c69fa8846da76f87c6718fd7dcb5a687c9d43cc",
+        "sha256_in_prefix": "c8113200df67f7434bbf92df5c69fa8846da76f87c6718fd7dcb5a687c9d43cc",
+        "size_in_bytes": 4744
+      },
+      {
+        "_path": "site-packages/skopt/optimizer/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "660fcb518385df91516a197525b58cad2a44b45f2b19aba57aa24e25d85c0e41",
+        "sha256_in_prefix": "660fcb518385df91516a197525b58cad2a44b45f2b19aba57aa24e25d85c0e41",
+        "size_in_bytes": 334
+      },
+      {
+        "_path": "site-packages/skopt/optimizer/base.py",
+        "path_type": "hardlink",
+        "sha256": "e824036279ddb39424f77b43922a976b4fd5bf39ccec948169f2911a4ff2bd26",
+        "sha256_in_prefix": "e824036279ddb39424f77b43922a976b4fd5bf39ccec948169f2911a4ff2bd26",
+        "size_in_bytes": 12774
+      },
+      {
+        "_path": "site-packages/skopt/optimizer/dummy.py",
+        "path_type": "hardlink",
+        "sha256": "a548a7d2c4e087a6bdcac225b893383a65d0818023bf6d05d03b483c608f3e20",
+        "sha256_in_prefix": "a548a7d2c4e087a6bdcac225b893383a65d0818023bf6d05d03b483c608f3e20",
+        "size_in_bytes": 5332
+      },
+      {
+        "_path": "site-packages/skopt/optimizer/forest.py",
+        "path_type": "hardlink",
+        "sha256": "2ae024998f9af60cf190b170d71a4f4eb5434f85ece547df06aaed735f450dbf",
+        "sha256_in_prefix": "2ae024998f9af60cf190b170d71a4f4eb5434f85ece547df06aaed735f450dbf",
+        "size_in_bytes": 8627
+      },
+      {
+        "_path": "site-packages/skopt/optimizer/gbrt.py",
+        "path_type": "hardlink",
+        "sha256": "89bf4b111f8b9fb03cc7159c908836c5636f238a8d4250f7d65a2674fc220c1c",
+        "sha256_in_prefix": "89bf4b111f8b9fb03cc7159c908836c5636f238a8d4250f7d65a2674fc220c1c",
+        "size_in_bytes": 8304
+      },
+      {
+        "_path": "site-packages/skopt/optimizer/gp.py",
+        "path_type": "hardlink",
+        "sha256": "3343299edd240ad041132c39f01f93b1c4e2a8d87a13782a8d92f4927825d5ba",
+        "sha256_in_prefix": "3343299edd240ad041132c39f01f93b1c4e2a8d87a13782a8d92f4927825d5ba",
+        "size_in_bytes": 12217
+      },
+      {
+        "_path": "site-packages/skopt/optimizer/optimizer.py",
+        "path_type": "hardlink",
+        "sha256": "d572c2ce9a23bfb258e4606f47f010d99d472342fe4721407225f0342bd2150b",
+        "sha256_in_prefix": "d572c2ce9a23bfb258e4606f47f010d99d472342fe4721407225f0342bd2150b",
+        "size_in_bytes": 30467
+      },
+      {
+        "_path": "site-packages/skopt/plots.py",
+        "path_type": "hardlink",
+        "sha256": "659ccddce9b80958d0056b82351ca411ab7195758ddcfba587fb6e50a0f73dbf",
+        "sha256_in_prefix": "659ccddce9b80958d0056b82351ca411ab7195758ddcfba587fb6e50a0f73dbf",
+        "size_in_bytes": 54268
+      },
+      {
+        "_path": "site-packages/skopt/sampler/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "26f03e8f0e8b147c93a69a156e5aeeabc17c92f965b53a47c6f6fdb25bbfbc6b",
+        "sha256_in_prefix": "26f03e8f0e8b147c93a69a156e5aeeabc17c92f965b53a47c6f6fdb25bbfbc6b",
+        "size_in_bytes": 305
+      },
+      {
+        "_path": "site-packages/skopt/sampler/base.py",
+        "path_type": "hardlink",
+        "sha256": "15a42afa4668cbbfe21f47ce0338cb11bb183eabb4500e1a7c79c5087438e302",
+        "sha256_in_prefix": "15a42afa4668cbbfe21f47ce0338cb11bb183eabb4500e1a7c79c5087438e302",
+        "size_in_bytes": 638
+      },
+      {
+        "_path": "site-packages/skopt/sampler/grid.py",
+        "path_type": "hardlink",
+        "sha256": "690b8e52108c40b789f5971651cdff5755f3100377c4bfac11272ac27920d41b",
+        "sha256_in_prefix": "690b8e52108c40b789f5971651cdff5755f3100377c4bfac11272ac27920d41b",
+        "size_in_bytes": 6273
+      },
+      {
+        "_path": "site-packages/skopt/sampler/halton.py",
+        "path_type": "hardlink",
+        "sha256": "7274969f6cbf66730f69779140c7815472e8540abf8d0630e0ab710ba0ad6a96",
+        "sha256_in_prefix": "7274969f6cbf66730f69779140c7815472e8540abf8d0630e0ab710ba0ad6a96",
+        "size_in_bytes": 5945
+      },
+      {
+        "_path": "site-packages/skopt/sampler/hammersly.py",
+        "path_type": "hardlink",
+        "sha256": "0fb697665681485d322c2f0ecd64c31141cac573e59722c7a35f36f402c38345",
+        "sha256_in_prefix": "0fb697665681485d322c2f0ecd64c31141cac573e59722c7a35f36f402c38345",
+        "size_in_bytes": 3532
+      },
+      {
+        "_path": "site-packages/skopt/sampler/lhs.py",
+        "path_type": "hardlink",
+        "sha256": "07add49673e87f258ff2487351771795bd35c1ba32e2b1cea6f50a20a15e15cb",
+        "sha256_in_prefix": "07add49673e87f258ff2487351771795bd35c1ba32e2b1cea6f50a20a15e15cb",
+        "size_in_bytes": 5666
+      },
+      {
+        "_path": "site-packages/skopt/sampler/sobol.py",
+        "path_type": "hardlink",
+        "sha256": "b7b57e92a302ad58f05404c474e845b291ba445ccfb2689fc9d14d1b0823e0b3",
+        "sha256_in_prefix": "b7b57e92a302ad58f05404c474e845b291ba445ccfb2689fc9d14d1b0823e0b3",
+        "size_in_bytes": 18599
+      },
+      {
+        "_path": "site-packages/skopt/searchcv.py",
+        "path_type": "hardlink",
+        "sha256": "1119c8b0f8432aa3b5fdcf5338d75f0472089d7e12b306de76e0bb739791b86c",
+        "sha256_in_prefix": "1119c8b0f8432aa3b5fdcf5338d75f0472089d7e12b306de76e0bb739791b86c",
+        "size_in_bytes": 24904
+      },
+      {
+        "_path": "site-packages/skopt/space/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "79b3e2077f69ded83022d65f801171e36b7ce164a8c3aa2f1a0fbc6199c2d047",
+        "sha256_in_prefix": "79b3e2077f69ded83022d65f801171e36b7ce164a8c3aa2f1a0fbc6199c2d047",
+        "size_in_bytes": 64
+      },
+      {
+        "_path": "site-packages/skopt/space/space.py",
+        "path_type": "hardlink",
+        "sha256": "83e2aea324f6844ba9957212fc393c081881287102009bca38f36a1afe924379",
+        "sha256_in_prefix": "83e2aea324f6844ba9957212fc393c081881287102009bca38f36a1afe924379",
+        "size_in_bytes": 47429
+      },
+      {
+        "_path": "site-packages/skopt/space/transformers.py",
+        "path_type": "hardlink",
+        "sha256": "c495f35bf6f0982073e052e469c708ce7a7ea71b4b3d6edbaf19ff147981ba6e",
+        "sha256_in_prefix": "c495f35bf6f0982073e052e469c708ce7a7ea71b4b3d6edbaf19ff147981ba6e",
+        "size_in_bytes": 8543
+      },
+      {
+        "_path": "site-packages/skopt/utils.py",
+        "path_type": "hardlink",
+        "sha256": "a1e49c41a4d70e1f72fcd16177dbf380918107e66b047de6bd8fe0181c23f46d",
+        "sha256_in_prefix": "a1e49c41a4d70e1f72fcd16177dbf380918107e66b047de6bd8fe0181c23f46d",
+        "size_in_bytes": 26994
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/__pycache__/acquisition.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/__pycache__/benchmarks.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/__pycache__/callbacks.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/learning/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/learning/__pycache__/forest.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/learning/gaussian_process/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/learning/gaussian_process/__pycache__/gpr.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/learning/gaussian_process/__pycache__/kernels.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/learning/__pycache__/gbrt.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/optimizer/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/optimizer/__pycache__/base.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/optimizer/__pycache__/dummy.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/optimizer/__pycache__/forest.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/optimizer/__pycache__/gbrt.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/optimizer/__pycache__/gp.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/optimizer/__pycache__/optimizer.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/__pycache__/plots.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/sampler/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/sampler/__pycache__/base.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/sampler/__pycache__/grid.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/sampler/__pycache__/halton.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/sampler/__pycache__/hammersly.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/sampler/__pycache__/lhs.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/sampler/__pycache__/sobol.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/__pycache__/searchcv.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/space/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/space/__pycache__/space.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/space/__pycache__/transformers.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/skopt/__pycache__/utils.cpython-311.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "123390b3547c42161eff3ce3b31275b9e95981623a47a931a6bc0e02a9450463",
+  "size": 83810,
+  "subdir": "noarch",
+  "timestamp": 1753543120000,
+  "url": "https://conda.anaconda.org/conda-forge/noarch/scikit-optimize-0.10.2-pyhd8ed1ab_1.conda",
+  "version": "0.10.2"
+}

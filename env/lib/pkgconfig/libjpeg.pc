@@ -1,0 +1,10 @@
+prefix=/Users/melphiliuslee/Desktop/Senior!/pinns/env
+exec_prefix=/Users/melphiliuslee/Desktop/Senior!/pinns/env
+libdir=/Users/melphiliuslee/Desktop/Senior!/pinns/env/lib
+includedir=/Users/melphiliuslee/Desktop/Senior!/pinns/env/include
+
+Name: libjpeg
+Description: A SIMD-accelerated JPEG codec that provides the libjpeg API
+Version: 3.1.0
+Libs: -L${libdir} -ljpeg
+Cflags: -I${includedir}

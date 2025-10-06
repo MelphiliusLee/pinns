@@ -1,0 +1,34 @@
+{
+  "build": "py311ha1ab1f8_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "constrains": [],
+  "depends": [
+    "matplotlib-base >=3.10.6,<3.10.7.0a0",
+    "python >=3.11,<3.12.0a0",
+    "python_abi 3.11.* *_cp311",
+    "tornado >=5"
+  ],
+  "extracted_package_dir": "/opt/anaconda3/pkgs/matplotlib-3.10.6-py311ha1ab1f8_0",
+  "files": [],
+  "fn": "matplotlib-3.10.6-py311ha1ab1f8_0.conda",
+  "license": "PSF-2.0",
+  "link": {
+    "source": "/opt/anaconda3/pkgs/matplotlib-3.10.6-py311ha1ab1f8_0",
+    "type": 1
+  },
+  "md5": "434c94fe4f1feb21066a92eabeb3dfaf",
+  "name": "matplotlib",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/matplotlib-3.10.6-py311ha1ab1f8_0.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "matplotlib",
+  "sha256": "3303938df2916a05e105bb60265c6b0c215923f4ecdc4c06883e661367d9d5ce",
+  "size": 17463,
+  "subdir": "osx-arm64",
+  "timestamp": 1756835704000,
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/matplotlib-3.10.6-py311ha1ab1f8_0.conda",
+  "version": "3.10.6"
+}

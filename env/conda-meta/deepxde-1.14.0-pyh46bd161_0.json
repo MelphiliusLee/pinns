@@ -1,0 +1,1625 @@
+{
+  "build": "pyh46bd161_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "constrains": [],
+  "depends": [
+    "matplotlib-base",
+    "numpy",
+    "python >=3.9",
+    "scikit-learn",
+    "scikit-optimize",
+    "scipy"
+  ],
+  "extracted_package_dir": "/opt/anaconda3/pkgs/deepxde-1.14.0-pyh46bd161_0",
+  "files": [
+    "lib/python3.11/site-packages/deepxde-1.14.0.dist-info/INSTALLER",
+    "lib/python3.11/site-packages/deepxde-1.14.0.dist-info/METADATA",
+    "lib/python3.11/site-packages/deepxde-1.14.0.dist-info/RECORD",
+    "lib/python3.11/site-packages/deepxde-1.14.0.dist-info/REQUESTED",
+    "lib/python3.11/site-packages/deepxde-1.14.0.dist-info/WHEEL",
+    "lib/python3.11/site-packages/deepxde-1.14.0.dist-info/direct_url.json",
+    "lib/python3.11/site-packages/deepxde-1.14.0.dist-info/licenses/LICENSE",
+    "lib/python3.11/site-packages/deepxde-1.14.0.dist-info/top_level.txt",
+    "lib/python3.11/site-packages/deepxde/__init__.py",
+    "lib/python3.11/site-packages/deepxde/_version.py",
+    "lib/python3.11/site-packages/deepxde/backend/__init__.py",
+    "lib/python3.11/site-packages/deepxde/backend/backend.py",
+    "lib/python3.11/site-packages/deepxde/backend/jax/__init__.py",
+    "lib/python3.11/site-packages/deepxde/backend/jax/tensor.py",
+    "lib/python3.11/site-packages/deepxde/backend/paddle/__init__.py",
+    "lib/python3.11/site-packages/deepxde/backend/paddle/tensor.py",
+    "lib/python3.11/site-packages/deepxde/backend/pytorch/__init__.py",
+    "lib/python3.11/site-packages/deepxde/backend/pytorch/tensor.py",
+    "lib/python3.11/site-packages/deepxde/backend/set_default_backend.py",
+    "lib/python3.11/site-packages/deepxde/backend/tensorflow/__init__.py",
+    "lib/python3.11/site-packages/deepxde/backend/tensorflow/tensor.py",
+    "lib/python3.11/site-packages/deepxde/backend/tensorflow_compat_v1/__init__.py",
+    "lib/python3.11/site-packages/deepxde/backend/tensorflow_compat_v1/tensor.py",
+    "lib/python3.11/site-packages/deepxde/backend/utils.py",
+    "lib/python3.11/site-packages/deepxde/callbacks.py",
+    "lib/python3.11/site-packages/deepxde/config.py",
+    "lib/python3.11/site-packages/deepxde/data/__init__.py",
+    "lib/python3.11/site-packages/deepxde/data/constraint.py",
+    "lib/python3.11/site-packages/deepxde/data/data.py",
+    "lib/python3.11/site-packages/deepxde/data/dataset.py",
+    "lib/python3.11/site-packages/deepxde/data/fpde.py",
+    "lib/python3.11/site-packages/deepxde/data/func_constraint.py",
+    "lib/python3.11/site-packages/deepxde/data/function.py",
+    "lib/python3.11/site-packages/deepxde/data/function_spaces.py",
+    "lib/python3.11/site-packages/deepxde/data/helper.py",
+    "lib/python3.11/site-packages/deepxde/data/ide.py",
+    "lib/python3.11/site-packages/deepxde/data/mf.py",
+    "lib/python3.11/site-packages/deepxde/data/pde.py",
+    "lib/python3.11/site-packages/deepxde/data/pde_operator.py",
+    "lib/python3.11/site-packages/deepxde/data/quadruple.py",
+    "lib/python3.11/site-packages/deepxde/data/sampler.py",
+    "lib/python3.11/site-packages/deepxde/data/triple.py",
+    "lib/python3.11/site-packages/deepxde/display.py",
+    "lib/python3.11/site-packages/deepxde/geometry/__init__.py",
+    "lib/python3.11/site-packages/deepxde/geometry/csg.py",
+    "lib/python3.11/site-packages/deepxde/geometry/geometry.py",
+    "lib/python3.11/site-packages/deepxde/geometry/geometry_1d.py",
+    "lib/python3.11/site-packages/deepxde/geometry/geometry_2d.py",
+    "lib/python3.11/site-packages/deepxde/geometry/geometry_3d.py",
+    "lib/python3.11/site-packages/deepxde/geometry/geometry_nd.py",
+    "lib/python3.11/site-packages/deepxde/geometry/pointcloud.py",
+    "lib/python3.11/site-packages/deepxde/geometry/sampler.py",
+    "lib/python3.11/site-packages/deepxde/geometry/timedomain.py",
+    "lib/python3.11/site-packages/deepxde/gradients/__init__.py",
+    "lib/python3.11/site-packages/deepxde/gradients/gradients.py",
+    "lib/python3.11/site-packages/deepxde/gradients/gradients_forward.py",
+    "lib/python3.11/site-packages/deepxde/gradients/gradients_reverse.py",
+    "lib/python3.11/site-packages/deepxde/gradients/jacobian.py",
+    "lib/python3.11/site-packages/deepxde/icbc/__init__.py",
+    "lib/python3.11/site-packages/deepxde/icbc/boundary_conditions.py",
+    "lib/python3.11/site-packages/deepxde/icbc/initial_conditions.py",
+    "lib/python3.11/site-packages/deepxde/losses.py",
+    "lib/python3.11/site-packages/deepxde/metrics.py",
+    "lib/python3.11/site-packages/deepxde/model.py",
+    "lib/python3.11/site-packages/deepxde/nn/__init__.py",
+    "lib/python3.11/site-packages/deepxde/nn/activations.py",
+    "lib/python3.11/site-packages/deepxde/nn/deeponet_strategy.py",
+    "lib/python3.11/site-packages/deepxde/nn/initializers.py",
+    "lib/python3.11/site-packages/deepxde/nn/jax/__init__.py",
+    "lib/python3.11/site-packages/deepxde/nn/jax/fnn.py",
+    "lib/python3.11/site-packages/deepxde/nn/jax/nn.py",
+    "lib/python3.11/site-packages/deepxde/nn/paddle/__init__.py",
+    "lib/python3.11/site-packages/deepxde/nn/paddle/deeponet.py",
+    "lib/python3.11/site-packages/deepxde/nn/paddle/fnn.py",
+    "lib/python3.11/site-packages/deepxde/nn/paddle/mfnn.py",
+    "lib/python3.11/site-packages/deepxde/nn/paddle/msffn.py",
+    "lib/python3.11/site-packages/deepxde/nn/paddle/nn.py",
+    "lib/python3.11/site-packages/deepxde/nn/pytorch/__init__.py",
+    "lib/python3.11/site-packages/deepxde/nn/pytorch/deeponet.py",
+    "lib/python3.11/site-packages/deepxde/nn/pytorch/fnn.py",
+    "lib/python3.11/site-packages/deepxde/nn/pytorch/mionet.py",
+    "lib/python3.11/site-packages/deepxde/nn/pytorch/nn.py",
+    "lib/python3.11/site-packages/deepxde/nn/regularizers.py",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow/__init__.py",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow/deeponet.py",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow/fnn.py",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow/nn.py",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__init__.py",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/deeponet.py",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/fnn.py",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/mfnn.py",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/mionet.py",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/msffn.py",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/nn.py",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/resnet.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/__init__.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/config.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/jax/__init__.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/jax/optimizers.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/paddle/__init__.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/paddle/optimizers.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/pytorch/__init__.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/pytorch/nncg.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/pytorch/optimizers.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow/__init__.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow/optimizers.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow/tfp_optimizer.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow_compat_v1/__init__.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow_compat_v1/optimizers.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow_compat_v1/scipy_optimizer.py",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow_compat_v1/tfp_optimizer.py",
+    "lib/python3.11/site-packages/deepxde/real.py",
+    "lib/python3.11/site-packages/deepxde/utils/__init__.py",
+    "lib/python3.11/site-packages/deepxde/utils/array_ops_compat.py",
+    "lib/python3.11/site-packages/deepxde/utils/external.py",
+    "lib/python3.11/site-packages/deepxde/utils/internal.py",
+    "lib/python3.11/site-packages/deepxde/utils/jax.py",
+    "lib/python3.11/site-packages/deepxde/utils/paddle.py",
+    "lib/python3.11/site-packages/deepxde/utils/pytorch.py",
+    "lib/python3.11/site-packages/deepxde/utils/tensorflow.py",
+    "lib/python3.11/site-packages/deepxde/utils/tensorflow_compat_v1.py",
+    "lib/python3.11/site-packages/deepxde/zcs/__init__.py",
+    "lib/python3.11/site-packages/deepxde/zcs/gradient.py",
+    "lib/python3.11/site-packages/deepxde/zcs/model.py",
+    "lib/python3.11/site-packages/deepxde/zcs/operator.py",
+    "lib/python3.11/site-packages/deepxde/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/__pycache__/_version.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/__pycache__/backend.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/jax/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/jax/__pycache__/tensor.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/paddle/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/paddle/__pycache__/tensor.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/pytorch/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/pytorch/__pycache__/tensor.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/__pycache__/set_default_backend.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/tensorflow/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/tensorflow/__pycache__/tensor.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/tensorflow_compat_v1/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/tensorflow_compat_v1/__pycache__/tensor.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/backend/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/__pycache__/callbacks.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/__pycache__/config.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/constraint.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/data.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/dataset.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/fpde.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/func_constraint.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/function.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/function_spaces.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/helper.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/ide.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/mf.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/pde.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/pde_operator.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/quadruple.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/sampler.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/data/__pycache__/triple.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/__pycache__/display.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/geometry/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/geometry/__pycache__/csg.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/geometry/__pycache__/geometry.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/geometry/__pycache__/geometry_1d.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/geometry/__pycache__/geometry_2d.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/geometry/__pycache__/geometry_3d.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/geometry/__pycache__/geometry_nd.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/geometry/__pycache__/pointcloud.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/geometry/__pycache__/sampler.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/geometry/__pycache__/timedomain.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/gradients/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/gradients/__pycache__/gradients.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/gradients/__pycache__/gradients_forward.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/gradients/__pycache__/gradients_reverse.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/gradients/__pycache__/jacobian.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/icbc/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/icbc/__pycache__/boundary_conditions.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/icbc/__pycache__/initial_conditions.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/__pycache__/losses.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/__pycache__/metrics.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/__pycache__/model.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/__pycache__/activations.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/__pycache__/deeponet_strategy.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/__pycache__/initializers.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/jax/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/jax/__pycache__/fnn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/jax/__pycache__/nn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/paddle/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/paddle/__pycache__/deeponet.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/paddle/__pycache__/fnn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/paddle/__pycache__/mfnn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/paddle/__pycache__/msffn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/paddle/__pycache__/nn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/pytorch/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/pytorch/__pycache__/deeponet.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/pytorch/__pycache__/fnn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/pytorch/__pycache__/mionet.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/pytorch/__pycache__/nn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/__pycache__/regularizers.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow/__pycache__/deeponet.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow/__pycache__/fnn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow/__pycache__/nn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/deeponet.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/fnn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/mfnn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/mionet.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/msffn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/nn.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/resnet.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/__pycache__/config.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/jax/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/jax/__pycache__/optimizers.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/paddle/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/paddle/__pycache__/optimizers.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/pytorch/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/pytorch/__pycache__/nncg.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/pytorch/__pycache__/optimizers.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow/__pycache__/optimizers.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow/__pycache__/tfp_optimizer.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow_compat_v1/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow_compat_v1/__pycache__/optimizers.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow_compat_v1/__pycache__/scipy_optimizer.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/optimizers/tensorflow_compat_v1/__pycache__/tfp_optimizer.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/__pycache__/real.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/utils/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/utils/__pycache__/array_ops_compat.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/utils/__pycache__/external.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/utils/__pycache__/internal.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/utils/__pycache__/jax.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/utils/__pycache__/paddle.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/utils/__pycache__/pytorch.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/utils/__pycache__/tensorflow.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/utils/__pycache__/tensorflow_compat_v1.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/zcs/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/zcs/__pycache__/gradient.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/zcs/__pycache__/model.cpython-311.pyc",
+    "lib/python3.11/site-packages/deepxde/zcs/__pycache__/operator.cpython-311.pyc"
+  ],
+  "fn": "deepxde-1.14.0-pyh46bd161_0.conda",
+  "license": "LGPL-2.1-only",
+  "link": {
+    "source": "/opt/anaconda3/pkgs/deepxde-1.14.0-pyh46bd161_0",
+    "type": 1
+  },
+  "md5": "b8a04e14f92692cc9bb781ad2c520350",
+  "name": "deepxde",
+  "noarch": "python",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/deepxde-1.14.0-pyh46bd161_0.conda",
+  "package_type": "noarch_python",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "site-packages/deepxde-1.14.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5
+      },
+      {
+        "_path": "site-packages/deepxde-1.14.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "d45a359fabbd882e26d2d30fe372707c8eb2bdf49962d32e499387756a7b4a35",
+        "sha256_in_prefix": "d45a359fabbd882e26d2d30fe372707c8eb2bdf49962d32e499387756a7b4a35",
+        "size_in_bytes": 12563
+      },
+      {
+        "_path": "site-packages/deepxde-1.14.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "d18973f6f7a57ac1d686ab9390f0f3973c34c1673bfd89d12086b520c0a31484",
+        "sha256_in_prefix": "d18973f6f7a57ac1d686ab9390f0f3973c34c1673bfd89d12086b520c0a31484",
+        "size_in_bytes": 17685
+      },
+      {
+        "_path": "site-packages/deepxde-1.14.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "site-packages/deepxde-1.14.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "c17c53cdc1039e3ad3c056232cf72c5bfeff5e286e7c1c26a6205e8973411840",
+        "sha256_in_prefix": "c17c53cdc1039e3ad3c056232cf72c5bfeff5e286e7c1c26a6205e8973411840",
+        "size_in_bytes": 91
+      },
+      {
+        "_path": "site-packages/deepxde-1.14.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "20eec30ae2a97cbe6a5ae22baa6ae01d8caf830e4f28aa04a259ea51df16ee8e",
+        "sha256_in_prefix": "20eec30ae2a97cbe6a5ae22baa6ae01d8caf830e4f28aa04a259ea51df16ee8e",
+        "size_in_bytes": 103
+      },
+      {
+        "_path": "site-packages/deepxde-1.14.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331",
+        "sha256_in_prefix": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331",
+        "size_in_bytes": 26526
+      },
+      {
+        "_path": "site-packages/deepxde-1.14.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "a39b072316385a6b2ba1e6617e2e9e69222234c9786cc1b89fe02904ae150246",
+        "sha256_in_prefix": "a39b072316385a6b2ba1e6617e2e9e69222234c9786cc1b89fe02904ae150246",
+        "size_in_bytes": 8
+      },
+      {
+        "_path": "site-packages/deepxde/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3c267c135f8bfc9bc3a01ffe71ccdf1a42ea24c15960f9c8e6498ae37752a04",
+        "sha256_in_prefix": "e3c267c135f8bfc9bc3a01ffe71ccdf1a42ea24c15960f9c8e6498ae37752a04",
+        "size_in_bytes": 810
+      },
+      {
+        "_path": "site-packages/deepxde/_version.py",
+        "path_type": "hardlink",
+        "sha256": "cc4a2c0fedd2aabb62e7b18a7fee320be36ead7d929b2bf977a2039108ac501a",
+        "sha256_in_prefix": "cc4a2c0fedd2aabb62e7b18a7fee320be36ead7d929b2bf977a2039108ac501a",
+        "size_in_bytes": 513
+      },
+      {
+        "_path": "site-packages/deepxde/backend/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "01e8dbc7d73f2df35a507a58fed447195060685ce110a9c542c3527af75e18a2",
+        "sha256_in_prefix": "01e8dbc7d73f2df35a507a58fed447195060685ce110a9c542c3527af75e18a2",
+        "size_in_bytes": 4235
+      },
+      {
+        "_path": "site-packages/deepxde/backend/backend.py",
+        "path_type": "hardlink",
+        "sha256": "432e3fa15901552274018be72fa4b32b5759049b2ae80ec247057bc1d050b2e2",
+        "sha256_in_prefix": "432e3fa15901552274018be72fa4b32b5759049b2ae80ec247057bc1d050b2e2",
+        "size_in_bytes": 13633
+      },
+      {
+        "_path": "site-packages/deepxde/backend/jax/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "dd8dfd5dac10705a459a50662cc1f7a4248becad410d8a817e79e254600cde90",
+        "sha256_in_prefix": "dd8dfd5dac10705a459a50662cc1f7a4248becad410d8a817e79e254600cde90",
+        "size_in_bytes": 59
+      },
+      {
+        "_path": "site-packages/deepxde/backend/jax/tensor.py",
+        "path_type": "hardlink",
+        "sha256": "a65d7de2967023fb44c3698f9d7000501a6ffcf51aad3432ca2200e7599b478f",
+        "sha256_in_prefix": "a65d7de2967023fb44c3698f9d7000501a6ffcf51aad3432ca2200e7599b478f",
+        "size_in_bytes": 3562
+      },
+      {
+        "_path": "site-packages/deepxde/backend/paddle/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "a16f47e3c8a2d169067198a58b7cf78bcfd438e74356bf8dc27a178c7cff1a37",
+        "sha256_in_prefix": "a16f47e3c8a2d169067198a58b7cf78bcfd438e74356bf8dc27a178c7cff1a37",
+        "size_in_bytes": 601
+      },
+      {
+        "_path": "site-packages/deepxde/backend/paddle/tensor.py",
+        "path_type": "hardlink",
+        "sha256": "9bd43f88af36686f67fa8a294cdc23aff541126be034632b00c918b2faf50123",
+        "sha256_in_prefix": "9bd43f88af36686f67fa8a294cdc23aff541126be034632b00c918b2faf50123",
+        "size_in_bytes": 4813
+      },
+      {
+        "_path": "site-packages/deepxde/backend/pytorch/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "dd8dfd5dac10705a459a50662cc1f7a4248becad410d8a817e79e254600cde90",
+        "sha256_in_prefix": "dd8dfd5dac10705a459a50662cc1f7a4248becad410d8a817e79e254600cde90",
+        "size_in_bytes": 59
+      },
+      {
+        "_path": "site-packages/deepxde/backend/pytorch/tensor.py",
+        "path_type": "hardlink",
+        "sha256": "507c9f0f1ddbd02c1729c5446aa03853bc75742d510394ad85c8ab2d87f04333",
+        "sha256_in_prefix": "507c9f0f1ddbd02c1729c5446aa03853bc75742d510394ad85c8ab2d87f04333",
+        "size_in_bytes": 6195
+      },
+      {
+        "_path": "site-packages/deepxde/backend/set_default_backend.py",
+        "path_type": "hardlink",
+        "sha256": "eb7fa31b641c657a556956d1b0803b5d7dbe6fab607323331d883b5167c46520",
+        "sha256_in_prefix": "eb7fa31b641c657a556956d1b0803b5d7dbe6fab607323331d883b5167c46520",
+        "size_in_bytes": 1058
+      },
+      {
+        "_path": "site-packages/deepxde/backend/tensorflow/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "4516153482e84fe1c45e83ef6bb1db41391b63a08e177965a1889d41639c4297",
+        "sha256_in_prefix": "4516153482e84fe1c45e83ef6bb1db41391b63a08e177965a1889d41639c4297",
+        "size_in_bytes": 120
+      },
+      {
+        "_path": "site-packages/deepxde/backend/tensorflow/tensor.py",
+        "path_type": "hardlink",
+        "sha256": "61aa0d97d8bf9eb549a88c4d00a0eed90aa0d906c94b521e24940306236ab17b",
+        "sha256_in_prefix": "61aa0d97d8bf9eb549a88c4d00a0eed90aa0d906c94b521e24940306236ab17b",
+        "size_in_bytes": 4493
+      },
+      {
+        "_path": "site-packages/deepxde/backend/tensorflow_compat_v1/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "4516153482e84fe1c45e83ef6bb1db41391b63a08e177965a1889d41639c4297",
+        "sha256_in_prefix": "4516153482e84fe1c45e83ef6bb1db41391b63a08e177965a1889d41639c4297",
+        "size_in_bytes": 120
+      },
+      {
+        "_path": "site-packages/deepxde/backend/tensorflow_compat_v1/tensor.py",
+        "path_type": "hardlink",
+        "sha256": "c454b7b9514c78f57013903c3def0d67042ba3839699146b921f5e879bff184a",
+        "sha256_in_prefix": "c454b7b9514c78f57013903c3def0d67042ba3839699146b921f5e879bff184a",
+        "size_in_bytes": 5901
+      },
+      {
+        "_path": "site-packages/deepxde/backend/utils.py",
+        "path_type": "hardlink",
+        "sha256": "404db148a976019dacfc885b99aaf13a0ab896410da4497dd5210a7d25160505",
+        "sha256_in_prefix": "404db148a976019dacfc885b99aaf13a0ab896410da4497dd5210a7d25160505",
+        "size_in_bytes": 8630
+      },
+      {
+        "_path": "site-packages/deepxde/callbacks.py",
+        "path_type": "hardlink",
+        "sha256": "3a88cf9d1633e97595785d14b8e5f35c1e3d306e2b5561a344d79b2dd9e29709",
+        "sha256_in_prefix": "3a88cf9d1633e97595785d14b8e5f35c1e3d306e2b5561a344d79b2dd9e29709",
+        "size_in_bytes": 19637
+      },
+      {
+        "_path": "site-packages/deepxde/config.py",
+        "path_type": "hardlink",
+        "sha256": "e605554bc60b3c9c5069d1ea9f62bdcdc4640f7400f58b9613d2a55c913ad2bb",
+        "sha256_in_prefix": "e605554bc60b3c9c5069d1ea9f62bdcdc4640f7400f58b9613d2a55c913ad2bb",
+        "size_in_bytes": 9098
+      },
+      {
+        "_path": "site-packages/deepxde/data/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0cef6dd8e9400cd7b3bbda74a5a7e3e2e58dcc3bb08d7a1a6cee4df3ab59a423",
+        "sha256_in_prefix": "0cef6dd8e9400cd7b3bbda74a5a7e3e2e58dcc3bb08d7a1a6cee4df3ab59a423",
+        "size_in_bytes": 1016
+      },
+      {
+        "_path": "site-packages/deepxde/data/constraint.py",
+        "path_type": "hardlink",
+        "sha256": "d40ed4afeb59ff74e7b0ec2e8cf40135b1d50dfb128c32895e7f6919fe00ab1d",
+        "sha256_in_prefix": "d40ed4afeb59ff74e7b0ec2e8cf40135b1d50dfb128c32895e7f6919fe00ab1d",
+        "size_in_bytes": 761
+      },
+      {
+        "_path": "site-packages/deepxde/data/data.py",
+        "path_type": "hardlink",
+        "sha256": "7bc4960d657efd734ee159e279dda6965c8f818dec601fb9a10c74cbcbe13586",
+        "sha256_in_prefix": "7bc4960d657efd734ee159e279dda6965c8f818dec601fb9a10c74cbcbe13586",
+        "size_in_bytes": 1565
+      },
+      {
+        "_path": "site-packages/deepxde/data/dataset.py",
+        "path_type": "hardlink",
+        "sha256": "52f24acbc2afef852dc5ccd5989ec0aec4a199180bc136c485cd82430bfe66ee",
+        "sha256_in_prefix": "52f24acbc2afef852dc5ccd5989ec0aec4a199180bc136c485cd82430bfe66ee",
+        "size_in_bytes": 1795
+      },
+      {
+        "_path": "site-packages/deepxde/data/fpde.py",
+        "path_type": "hardlink",
+        "sha256": "623c6ad2971b34a12eea7b6b3fca3c81a360806ba37176d9f47c3efd71b598d7",
+        "sha256_in_prefix": "623c6ad2971b34a12eea7b6b3fca3c81a360806ba37176d9f47c3efd71b598d7",
+        "size_in_bytes": 26398
+      },
+      {
+        "_path": "site-packages/deepxde/data/func_constraint.py",
+        "path_type": "hardlink",
+        "sha256": "9d84e580a09ee460918b052da472a39b42fc414286e4cf29650c14b7c0ebd2df",
+        "sha256_in_prefix": "9d84e580a09ee460918b052da472a39b42fc414286e4cf29650c14b7c0ebd2df",
+        "size_in_bytes": 2075
+      },
+      {
+        "_path": "site-packages/deepxde/data/function.py",
+        "path_type": "hardlink",
+        "sha256": "0befcc3cfb263ee34a438e034796e75dbaea78b4ec240e1b4eb979bad378db4b",
+        "sha256_in_prefix": "0befcc3cfb263ee34a438e034796e75dbaea78b4ec240e1b4eb979bad378db4b",
+        "size_in_bytes": 2455
+      },
+      {
+        "_path": "site-packages/deepxde/data/function_spaces.py",
+        "path_type": "hardlink",
+        "sha256": "3add0e9d8c9c749afae2932e66e3bedffeefc16dd5336e42cf6a0745d332864e",
+        "sha256_in_prefix": "3add0e9d8c9c749afae2932e66e3bedffeefc16dd5336e42cf6a0745d332864e",
+        "size_in_bytes": 10632
+      },
+      {
+        "_path": "site-packages/deepxde/data/helper.py",
+        "path_type": "hardlink",
+        "sha256": "8f74035463913d94e3fcb2b675f5f837f94bdfda9d0429d820f814c63eff8a06",
+        "sha256_in_prefix": "8f74035463913d94e3fcb2b675f5f837f94bdfda9d0429d820f814c63eff8a06",
+        "size_in_bytes": 252
+      },
+      {
+        "_path": "site-packages/deepxde/data/ide.py",
+        "path_type": "hardlink",
+        "sha256": "3155fd0350fe947973ae36d817ada508f35d13b151e0f6bf8bd4623bc282bbe6",
+        "sha256_in_prefix": "3155fd0350fe947973ae36d817ada508f35d13b151e0f6bf8bd4623bc282bbe6",
+        "size_in_bytes": 4140
+      },
+      {
+        "_path": "site-packages/deepxde/data/mf.py",
+        "path_type": "hardlink",
+        "sha256": "0079ad837304223459b48c0bba99fd65db444c51ad8c14e7f0c90563b5f94dbd",
+        "sha256_in_prefix": "0079ad837304223459b48c0bba99fd65db444c51ad8c14e7f0c90563b5f94dbd",
+        "size_in_bytes": 4931
+      },
+      {
+        "_path": "site-packages/deepxde/data/pde.py",
+        "path_type": "hardlink",
+        "sha256": "c3c66bc189a865db1e1f681b3095a6edd91b01cccd8d6f69b5972e7579d89cc3",
+        "sha256_in_prefix": "c3c66bc189a865db1e1f681b3095a6edd91b01cccd8d6f69b5972e7579d89cc3",
+        "size_in_bytes": 15509
+      },
+      {
+        "_path": "site-packages/deepxde/data/pde_operator.py",
+        "path_type": "hardlink",
+        "sha256": "344b269bd6c8a38bd954aebb865985b731192978c551fc5ea18c1999fdcceacd",
+        "sha256_in_prefix": "344b269bd6c8a38bd954aebb865985b731192978c551fc5ea18c1999fdcceacd",
+        "size_in_bytes": 14248
+      },
+      {
+        "_path": "site-packages/deepxde/data/quadruple.py",
+        "path_type": "hardlink",
+        "sha256": "84d4d3107069e61fb7167204059c32ebf9df1f8a3827a42ae8684d4ddff71f52",
+        "sha256_in_prefix": "84d4d3107069e61fb7167204059c32ebf9df1f8a3827a42ae8684d4ddff71f52",
+        "size_in_bytes": 3600
+      },
+      {
+        "_path": "site-packages/deepxde/data/sampler.py",
+        "path_type": "hardlink",
+        "sha256": "2d73517790567638d6179dd5fe6ac98e1f37ca024ae652661532c3d50de93d94",
+        "sha256_in_prefix": "2d73517790567638d6179dd5fe6ac98e1f37ca024ae652661532c3d50de93d94",
+        "size_in_bytes": 2656
+      },
+      {
+        "_path": "site-packages/deepxde/data/triple.py",
+        "path_type": "hardlink",
+        "sha256": "b201cd17411b1d88d73631615598012e6665acf0c957a035e84e6d75a91e26a8",
+        "sha256_in_prefix": "b201cd17411b1d88d73631615598012e6665acf0c957a035e84e6d75a91e26a8",
+        "size_in_bytes": 3619
+      },
+      {
+        "_path": "site-packages/deepxde/display.py",
+        "path_type": "hardlink",
+        "sha256": "a416315e8576f16ec73be470df9d16917a5c65fbfb7bb14a90569b9987e6aba0",
+        "sha256_in_prefix": "a416315e8576f16ec73be470df9d16917a5c65fbfb7bb14a90569b9987e6aba0",
+        "size_in_bytes": 2211
+      },
+      {
+        "_path": "site-packages/deepxde/geometry/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c4a7f9cf611dd98d1d246cb184751f76dfb39e1e7b52e468a88997d39b9984a3",
+        "sha256_in_prefix": "c4a7f9cf611dd98d1d246cb184751f76dfb39e1e7b52e468a88997d39b9984a3",
+        "size_in_bytes": 740
+      },
+      {
+        "_path": "site-packages/deepxde/geometry/csg.py",
+        "path_type": "hardlink",
+        "sha256": "338cbeae6e70349b45b9f62aac0e8bfb82c1b75e308b40651e745615c15b4d4c",
+        "sha256_in_prefix": "338cbeae6e70349b45b9f62aac0e8bfb82c1b75e308b40651e745615c15b4d4c",
+        "size_in_bytes": 9163
+      },
+      {
+        "_path": "site-packages/deepxde/geometry/geometry.py",
+        "path_type": "hardlink",
+        "sha256": "f379041484fdefa733c18062b615ec2bf2ad1a76b9a3e7c74b219c0764e3b850",
+        "sha256_in_prefix": "f379041484fdefa733c18062b615ec2bf2ad1a76b9a3e7c74b219c0764e3b850",
+        "size_in_bytes": 5635
+      },
+      {
+        "_path": "site-packages/deepxde/geometry/geometry_1d.py",
+        "path_type": "hardlink",
+        "sha256": "1d0a2ce073ea5eac105af48e59f3862d1bd972365af74eb612499f2bb4b088a5",
+        "sha256_in_prefix": "1d0a2ce073ea5eac105af48e59f3862d1bd972365af74eb612499f2bb4b088a5",
+        "size_in_bytes": 7287
+      },
+      {
+        "_path": "site-packages/deepxde/geometry/geometry_2d.py",
+        "path_type": "hardlink",
+        "sha256": "c1a94701aa2aecba7f5bbf11b9c666c6d60ed15464be0309442ec26d5c5b1598",
+        "sha256_in_prefix": "c1a94701aa2aecba7f5bbf11b9c666c6d60ed15464be0309442ec26d5c5b1598",
+        "size_in_bytes": 38977
+      },
+      {
+        "_path": "site-packages/deepxde/geometry/geometry_3d.py",
+        "path_type": "hardlink",
+        "sha256": "a80a31a84666c91b8c841bfe733bcb90f7356eb1291e3a2acc3f38b4089bba35",
+        "sha256_in_prefix": "a80a31a84666c91b8c841bfe733bcb90f7356eb1291e3a2acc3f38b4089bba35",
+        "size_in_bytes": 7709
+      },
+      {
+        "_path": "site-packages/deepxde/geometry/geometry_nd.py",
+        "path_type": "hardlink",
+        "sha256": "6ee90708df867e7bfde3f37e2e851a6da9c246579e886ccf6cd25810dcf6f3ac",
+        "sha256_in_prefix": "6ee90708df867e7bfde3f37e2e851a6da9c246579e886ccf6cd25810dcf6f3ac",
+        "size_in_bytes": 12316
+      },
+      {
+        "_path": "site-packages/deepxde/geometry/pointcloud.py",
+        "path_type": "hardlink",
+        "sha256": "c942da9d441539ebcd4682e4e1cedc81fb366662f2ef191c9fecbd8468b852eb",
+        "sha256_in_prefix": "c942da9d441539ebcd4682e4e1cedc81fb366662f2ef191c9fecbd8468b852eb",
+        "size_in_bytes": 3712
+      },
+      {
+        "_path": "site-packages/deepxde/geometry/sampler.py",
+        "path_type": "hardlink",
+        "sha256": "5a1d000af39293de662302590eb85d224289a2604c45882518c0415a6ef77bce",
+        "sha256_in_prefix": "5a1d000af39293de662302590eb85d224289a2604c45882518c0415a6ef77bce",
+        "size_in_bytes": 2324
+      },
+      {
+        "_path": "site-packages/deepxde/geometry/timedomain.py",
+        "path_type": "hardlink",
+        "sha256": "a209543fa3a0f089eb7b55b56c5d2648e5dbbd420daa7846cbba776358263c0a",
+        "sha256_in_prefix": "a209543fa3a0f089eb7b55b56c5d2648e5dbbd420daa7846cbba776358263c0a",
+        "size_in_bytes": 5348
+      },
+      {
+        "_path": "site-packages/deepxde/gradients/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "124be93cd4dc5144ab83be0c4631a2f172f7846ff0036ea32a23c22a6f47ac6e",
+        "sha256_in_prefix": "124be93cd4dc5144ab83be0c4631a2f172f7846ff0036ea32a23c22a6f47ac6e",
+        "size_in_bytes": 83
+      },
+      {
+        "_path": "site-packages/deepxde/gradients/gradients.py",
+        "path_type": "hardlink",
+        "sha256": "523c5c17fb155f31ea98ed74956b9a2d9123a9d231cd8d45c3498b2f30448d7d",
+        "sha256_in_prefix": "523c5c17fb155f31ea98ed74956b9a2d9123a9d231cd8d45c3498b2f30448d7d",
+        "size_in_bytes": 3520
+      },
+      {
+        "_path": "site-packages/deepxde/gradients/gradients_forward.py",
+        "path_type": "hardlink",
+        "sha256": "de574a2646e9fd24b92dbe034fece6dc95f433c8bcf73fd5f4ffaf6c4d971646",
+        "sha256_in_prefix": "de574a2646e9fd24b92dbe034fece6dc95f433c8bcf73fd5f4ffaf6c4d971646",
+        "size_in_bytes": 5382
+      },
+      {
+        "_path": "site-packages/deepxde/gradients/gradients_reverse.py",
+        "path_type": "hardlink",
+        "sha256": "4c7ffab18b5a716d5362f7e49d6797353bb66d876974d21b3ad5ba04fd674ca5",
+        "sha256_in_prefix": "4c7ffab18b5a716d5362f7e49d6797353bb66d876974d21b3ad5ba04fd674ca5",
+        "size_in_bytes": 5959
+      },
+      {
+        "_path": "site-packages/deepxde/gradients/jacobian.py",
+        "path_type": "hardlink",
+        "sha256": "0a5c7fa90642adef6e421aa591233eba074dbc1f6412048ec6bfc1854eaa787f",
+        "sha256_in_prefix": "0a5c7fa90642adef6e421aa591233eba074dbc1f6412048ec6bfc1854eaa787f",
+        "size_in_bytes": 4924
+      },
+      {
+        "_path": "site-packages/deepxde/icbc/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "8821599505ede0236ec27d5f603212179963da1d2584da0f7b98a902d12105c1",
+        "sha256_in_prefix": "8821599505ede0236ec27d5f603212179963da1d2584da0f7b98a902d12105c1",
+        "size_in_bytes": 454
+      },
+      {
+        "_path": "site-packages/deepxde/icbc/boundary_conditions.py",
+        "path_type": "hardlink",
+        "sha256": "8c2741962c5c440961059257b3fa862f8ce35ab761f08b9a1d10d2ab5f93bc1b",
+        "sha256_in_prefix": "8c2741962c5c440961059257b3fa862f8ce35ab761f08b9a1d10d2ab5f93bc1b",
+        "size_in_bytes": 17734
+      },
+      {
+        "_path": "site-packages/deepxde/icbc/initial_conditions.py",
+        "path_type": "hardlink",
+        "sha256": "5306ca3964cb2d2f8d01805744cea10375c3fffeaec36c2acb51adb2dec59891",
+        "sha256_in_prefix": "5306ca3964cb2d2f8d01805744cea10375c3fffeaec36c2acb51adb2dec59891",
+        "size_in_bytes": 1179
+      },
+      {
+        "_path": "site-packages/deepxde/losses.py",
+        "path_type": "hardlink",
+        "sha256": "d812603b2a7692df6c555a4ba0d77299eb67698cd9bed44f710a10897b660585",
+        "sha256_in_prefix": "d812603b2a7692df6c555a4ba0d77299eb67698cd9bed44f710a10897b660585",
+        "size_in_bytes": 2282
+      },
+      {
+        "_path": "site-packages/deepxde/metrics.py",
+        "path_type": "hardlink",
+        "sha256": "4068d3d209ca74c4741656230fde52f4edb1559a24debc1406aa01317cca2406",
+        "sha256_in_prefix": "4068d3d209ca74c4741656230fde52f4edb1559a24debc1406aa01317cca2406",
+        "size_in_bytes": 2136
+      },
+      {
+        "_path": "site-packages/deepxde/model.py",
+        "path_type": "hardlink",
+        "sha256": "aeefe377aa09f8f06d0ec40bda32f169d3bd653dc6662c1c64ddda549a8bbfec",
+        "sha256_in_prefix": "aeefe377aa09f8f06d0ec40bda32f169d3bd653dc6662c1c64ddda549a8bbfec",
+        "size_in_bytes": 52127
+      },
+      {
+        "_path": "site-packages/deepxde/nn/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "35b5f5519f3160a03fa9e481dc4acda377fc5f3eeda454108a73ad2af03686f2",
+        "sha256_in_prefix": "35b5f5519f3160a03fa9e481dc4acda377fc5f3eeda454108a73ad2af03686f2",
+        "size_in_bytes": 1414
+      },
+      {
+        "_path": "site-packages/deepxde/nn/activations.py",
+        "path_type": "hardlink",
+        "sha256": "e71db3b569e444b1fbeabded361538e9479a29b5657db7e615a3ee4231c1323e",
+        "sha256_in_prefix": "e71db3b569e444b1fbeabded361538e9479a29b5657db7e615a3ee4231c1323e",
+        "size_in_bytes": 2032
+      },
+      {
+        "_path": "site-packages/deepxde/nn/deeponet_strategy.py",
+        "path_type": "hardlink",
+        "sha256": "f2f4ef0f03b310cdcfe836cb008e360a4f87a3aac4e7219c63d014c5352b183e",
+        "sha256_in_prefix": "f2f4ef0f03b310cdcfe836cb008e360a4f87a3aac4e7219c63d014c5352b183e",
+        "size_in_bytes": 6503
+      },
+      {
+        "_path": "site-packages/deepxde/nn/initializers.py",
+        "path_type": "hardlink",
+        "sha256": "4ec2e2157c38273f6bb12976363271ed863d07d67eaea3f21e47414c8bf40897",
+        "sha256_in_prefix": "4ec2e2157c38273f6bb12976363271ed863d07d67eaea3f21e47414c8bf40897",
+        "size_in_bytes": 6797
+      },
+      {
+        "_path": "site-packages/deepxde/nn/jax/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "a6b00eaf8462144f74bbbf9ebe42076a8a5a132a18ffa7f726349149d0d48c34",
+        "sha256_in_prefix": "a6b00eaf8462144f74bbbf9ebe42076a8a5a132a18ffa7f726349149d0d48c34",
+        "size_in_bytes": 114
+      },
+      {
+        "_path": "site-packages/deepxde/nn/jax/fnn.py",
+        "path_type": "hardlink",
+        "sha256": "a7bb3d881b2c1fdf0777e4d87329b17ea96a20f85e8ceb35dadb6cd0458238ea",
+        "sha256_in_prefix": "a7bb3d881b2c1fdf0777e4d87329b17ea96a20f85e8ceb35dadb6cd0458238ea",
+        "size_in_bytes": 6739
+      },
+      {
+        "_path": "site-packages/deepxde/nn/jax/nn.py",
+        "path_type": "hardlink",
+        "sha256": "0510ae9be99a3b791cd295bfe2090c270c664deed5804629b96a215b3ced53dc",
+        "sha256_in_prefix": "0510ae9be99a3b791cd295bfe2090c270c664deed5804629b96a215b3ced53dc",
+        "size_in_bytes": 1816
+      },
+      {
+        "_path": "site-packages/deepxde/nn/paddle/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "b9d00edcc9f65e60b46e5deb6c5c8fa2abebc23a85a97f562e8b7803f3cddf2c",
+        "sha256_in_prefix": "b9d00edcc9f65e60b46e5deb6c5c8fa2abebc23a85a97f562e8b7803f3cddf2c",
+        "size_in_bytes": 299
+      },
+      {
+        "_path": "site-packages/deepxde/nn/paddle/deeponet.py",
+        "path_type": "hardlink",
+        "sha256": "efc64bcf54c198da4f3a89a29fa11f5c9c737ba6e7583de9fca46b7f9150d50e",
+        "sha256_in_prefix": "efc64bcf54c198da4f3a89a29fa11f5c9c737ba6e7583de9fca46b7f9150d50e",
+        "size_in_bytes": 8607
+      },
+      {
+        "_path": "site-packages/deepxde/nn/paddle/fnn.py",
+        "path_type": "hardlink",
+        "sha256": "11552ef10d52a9bfcb38fe69f5d8b4b38549852ccd64c24d4e8fbebbd2f590ff",
+        "sha256_in_prefix": "11552ef10d52a9bfcb38fe69f5d8b4b38549852ccd64c24d4e8fbebbd2f590ff",
+        "size_in_bytes": 6550
+      },
+      {
+        "_path": "site-packages/deepxde/nn/paddle/mfnn.py",
+        "path_type": "hardlink",
+        "sha256": "fbde93821f33e8dfcba504a7d7597712a633ba006fb5fdeaddc470f077c4a70e",
+        "sha256_in_prefix": "fbde93821f33e8dfcba504a7d7597712a633ba006fb5fdeaddc470f077c4a70e",
+        "size_in_bytes": 3896
+      },
+      {
+        "_path": "site-packages/deepxde/nn/paddle/msffn.py",
+        "path_type": "hardlink",
+        "sha256": "20570095a3ef7d422edfd5f3b2a2f40a1cab834cbc73cf39db25c735affc9fa0",
+        "sha256_in_prefix": "20570095a3ef7d422edfd5f3b2a2f40a1cab834cbc73cf39db25c735affc9fa0",
+        "size_in_bytes": 5973
+      },
+      {
+        "_path": "site-packages/deepxde/nn/paddle/nn.py",
+        "path_type": "hardlink",
+        "sha256": "11a6f2a5d3c0bc6dcd2723aed57875683e4c867be1ff861e4a5485b4bd5d2d88",
+        "sha256_in_prefix": "11a6f2a5d3c0bc6dcd2723aed57875683e4c867be1ff861e4a5485b4bd5d2d88",
+        "size_in_bytes": 808
+      },
+      {
+        "_path": "site-packages/deepxde/nn/pytorch/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "28a94148f2b2f768d5293ad10ecf908752708ee6f596d72098ce3afa09ba063f",
+        "sha256_in_prefix": "28a94148f2b2f768d5293ad10ecf908752708ee6f596d72098ce3afa09ba063f",
+        "size_in_bytes": 359
+      },
+      {
+        "_path": "site-packages/deepxde/nn/pytorch/deeponet.py",
+        "path_type": "hardlink",
+        "sha256": "a771cb7b9c982a7bf9c92be969aef634319da71f35d29229fc8ec6d27ea4f517",
+        "sha256_in_prefix": "a771cb7b9c982a7bf9c92be969aef634319da71f35d29229fc8ec6d27ea4f517",
+        "size_in_bytes": 13902
+      },
+      {
+        "_path": "site-packages/deepxde/nn/pytorch/fnn.py",
+        "path_type": "hardlink",
+        "sha256": "ecb97443e618d14cf1fa0d9031a882662450cb8201110d42a8eb03b4ef375b5d",
+        "sha256_in_prefix": "ecb97443e618d14cf1fa0d9031a882662450cb8201110d42a8eb03b4ef375b5d",
+        "size_in_bytes": 6020
+      },
+      {
+        "_path": "site-packages/deepxde/nn/pytorch/mionet.py",
+        "path_type": "hardlink",
+        "sha256": "dace1d5d20e50e5916875e0df4d67f3347c14f291ca35ef091270a81d593a056",
+        "sha256_in_prefix": "dace1d5d20e50e5916875e0df4d67f3347c14f291ca35ef091270a81d593a056",
+        "size_in_bytes": 9727
+      },
+      {
+        "_path": "site-packages/deepxde/nn/pytorch/nn.py",
+        "path_type": "hardlink",
+        "sha256": "042694bfb3a16e97b1749e8a3bdf839e4cc6045a8035cf3ae16054bd0dac8fb9",
+        "sha256_in_prefix": "042694bfb3a16e97b1749e8a3bdf839e4cc6045a8035cf3ae16054bd0dac8fb9",
+        "size_in_bytes": 1188
+      },
+      {
+        "_path": "site-packages/deepxde/nn/regularizers.py",
+        "path_type": "hardlink",
+        "sha256": "32055a616a8040d41cd185e69b3267b94efd3d1aadd32708c8d588f964476277",
+        "sha256_in_prefix": "32055a616a8040d41cd185e69b3267b94efd3d1aadd32708c8d588f964476277",
+        "size_in_bytes": 1255
+      },
+      {
+        "_path": "site-packages/deepxde/nn/tensorflow/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5369de71ae9209f157d2fcc6535a4317710f55bfdf80b50f64eafb3852dee794",
+        "sha256_in_prefix": "5369de71ae9209f157d2fcc6535a4317710f55bfdf80b50f64eafb3852dee794",
+        "size_in_bytes": 267
+      },
+      {
+        "_path": "site-packages/deepxde/nn/tensorflow/deeponet.py",
+        "path_type": "hardlink",
+        "sha256": "1e76d4caf27e1de82e92c695597ddcfde9e75cdb9e66de83acbd2b7eb08aeeff",
+        "sha256_in_prefix": "1e76d4caf27e1de82e92c695597ddcfde9e75cdb9e66de83acbd2b7eb08aeeff",
+        "size_in_bytes": 14068
+      },
+      {
+        "_path": "site-packages/deepxde/nn/tensorflow/fnn.py",
+        "path_type": "hardlink",
+        "sha256": "fc91c5fafeb48c735cfab7b3e08f3972280e741516045fe6bef566524f9755dc",
+        "sha256_in_prefix": "fc91c5fafeb48c735cfab7b3e08f3972280e741516045fe6bef566524f9755dc",
+        "size_in_bytes": 6250
+      },
+      {
+        "_path": "site-packages/deepxde/nn/tensorflow/nn.py",
+        "path_type": "hardlink",
+        "sha256": "1abf06b0402919388c42185a48c5458f96d602cb24a407513103270a05b54b6a",
+        "sha256_in_prefix": "1abf06b0402919388c42185a48c5458f96d602cb24a407513103270a05b54b6a",
+        "size_in_bytes": 1564
+      },
+      {
+        "_path": "site-packages/deepxde/nn/tensorflow_compat_v1/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d231172990933e69eea3d5526028a56ec0ef54e578865d635c27968ffa44c21f",
+        "sha256_in_prefix": "d231172990933e69eea3d5526028a56ec0ef54e578865d635c27968ffa44c21f",
+        "size_in_bytes": 472
+      },
+      {
+        "_path": "site-packages/deepxde/nn/tensorflow_compat_v1/deeponet.py",
+        "path_type": "hardlink",
+        "sha256": "132944b28b0a9d7d0175df833e56e159aa01ee63d1a70dd32bab24c352f364dc",
+        "sha256_in_prefix": "132944b28b0a9d7d0175df833e56e159aa01ee63d1a70dd32bab24c352f364dc",
+        "size_in_bytes": 27536
+      },
+      {
+        "_path": "site-packages/deepxde/nn/tensorflow_compat_v1/fnn.py",
+        "path_type": "hardlink",
+        "sha256": "a6890b77ea65529ba221429014be56ef03317564fd6844043202d568f3e3c5b9",
+        "sha256_in_prefix": "a6890b77ea65529ba221429014be56ef03317564fd6844043202d568f3e3c5b9",
+        "size_in_bytes": 10706
+      },
+      {
+        "_path": "site-packages/deepxde/nn/tensorflow_compat_v1/mfnn.py",
+        "path_type": "hardlink",
+        "sha256": "b7f6cf8b2fd3817899c327b590b4f10b4678e76fac4b478f0b6dc87003c2ccce",
+        "sha256_in_prefix": "b7f6cf8b2fd3817899c327b590b4f10b4678e76fac4b478f0b6dc87003c2ccce",
+        "size_in_bytes": 3863
+      },
+      {
+        "_path": "site-packages/deepxde/nn/tensorflow_compat_v1/mionet.py",
+        "path_type": "hardlink",
+        "sha256": "92889243a32ec1789d311418e4fb787b22334a47b00bf969e8294977d6674b64",
+        "sha256_in_prefix": "92889243a32ec1789d311418e4fb787b22334a47b00bf969e8294977d6674b64",
+        "size_in_bytes": 4703
+      },
+      {
+        "_path": "site-packages/deepxde/nn/tensorflow_compat_v1/msffn.py",
+        "path_type": "hardlink",
+        "sha256": "712173cf03343247d4f54b091d59e2f154e14372eba043631660f70c487cad29",
+        "sha256_in_prefix": "712173cf03343247d4f54b091d59e2f154e14372eba043631660f70c487cad29",
+        "size_in_bytes": 7281
+      },
+      {
+        "_path": "site-packages/deepxde/nn/tensorflow_compat_v1/nn.py",
+        "path_type": "hardlink",
+        "sha256": "a1c0ab419987b9f406ae69083809a9e5c03a76b009382478a37960cf4026c4ab",
+        "sha256_in_prefix": "a1c0ab419987b9f406ae69083809a9e5c03a76b009382478a37960cf4026c4ab",
+        "size_in_bytes": 3507
+      },
+      {
+        "_path": "site-packages/deepxde/nn/tensorflow_compat_v1/resnet.py",
+        "path_type": "hardlink",
+        "sha256": "54cd8534af07ab18a2dd58934f0bd0a434a0153276e4cdee0ad63e40b0dddc09",
+        "sha256_in_prefix": "54cd8534af07ab18a2dd58934f0bd0a434a0153276e4cdee0ad63e40b0dddc09",
+        "size_in_bytes": 2268
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f8f929496538cd85356521aa9b02748ed5b1c737e323917aed5103a3fea327b4",
+        "sha256_in_prefix": "f8f929496538cd85356521aa9b02748ed5b1c737e323917aed5103a3fea327b4",
+        "size_in_bytes": 754
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/config.py",
+        "path_type": "hardlink",
+        "sha256": "b8b8f43618c167f3d5ca727f4a4a0f76d2401e8979026c16c61910bc6550f767",
+        "sha256_in_prefix": "b8b8f43618c167f3d5ca727f4a4a0f76d2401e8979026c16c61910bc6550f767",
+        "size_in_bytes": 6864
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/jax/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "986391b9dd6c14729a6b14ea2658772a693fdb53d87ea542f646b2211bf58d9d",
+        "sha256_in_prefix": "986391b9dd6c14729a6b14ea2658772a693fdb53d87ea542f646b2211bf58d9d",
+        "size_in_bytes": 127
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/jax/optimizers.py",
+        "path_type": "hardlink",
+        "sha256": "d85beca29ade9b3795002babe4ac6c6ad4cd34d12f1a04f6a4791e340b8882fb",
+        "sha256_in_prefix": "d85beca29ade9b3795002babe4ac6c6ad4cd34d12f1a04f6a4791e340b8882fb",
+        "size_in_bytes": 1221
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/paddle/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "8259b4440964c0e67c5e41bc7aab3e9ae359b5c0da560120d20e02f86ea734e4",
+        "sha256_in_prefix": "8259b4440964c0e67c5e41bc7aab3e9ae359b5c0da560120d20e02f86ea734e4",
+        "size_in_bytes": 95
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/paddle/optimizers.py",
+        "path_type": "hardlink",
+        "sha256": "19b9489863726ab686d9c2960cb3e2e3fc6e05373add219c3f9697a22993c470",
+        "sha256_in_prefix": "19b9489863726ab686d9c2960cb3e2e3fc6e05373add219c3f9697a22993c470",
+        "size_in_bytes": 2657
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/pytorch/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "8259b4440964c0e67c5e41bc7aab3e9ae359b5c0da560120d20e02f86ea734e4",
+        "sha256_in_prefix": "8259b4440964c0e67c5e41bc7aab3e9ae359b5c0da560120d20e02f86ea734e4",
+        "size_in_bytes": 95
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/pytorch/nncg.py",
+        "path_type": "hardlink",
+        "sha256": "125b574ffe9d8b188a41ac87dfdd415e67a361c1cdf87bbea6045bb1d0d118ec",
+        "sha256_in_prefix": "125b574ffe9d8b188a41ac87dfdd415e67a361c1cdf87bbea6045bb1d0d118ec",
+        "size_in_bytes": 10863
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/pytorch/optimizers.py",
+        "path_type": "hardlink",
+        "sha256": "91fdcee5b7770d6d43711ed61e6876368f4b2f17e989ac7243722b82f66daa34",
+        "sha256_in_prefix": "91fdcee5b7770d6d43711ed61e6876368f4b2f17e989ac7243722b82f66daa34",
+        "size_in_bytes": 3865
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/tensorflow/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "8259b4440964c0e67c5e41bc7aab3e9ae359b5c0da560120d20e02f86ea734e4",
+        "sha256_in_prefix": "8259b4440964c0e67c5e41bc7aab3e9ae359b5c0da560120d20e02f86ea734e4",
+        "size_in_bytes": 95
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/tensorflow/optimizers.py",
+        "path_type": "hardlink",
+        "sha256": "385f9b68cdffdef519de49c5ec7084312bc974207f8ed67ac54748abe9126c0e",
+        "sha256_in_prefix": "385f9b68cdffdef519de49c5ec7084312bc974207f8ed67ac54748abe9126c0e",
+        "size_in_bytes": 1568
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/tensorflow/tfp_optimizer.py",
+        "path_type": "hardlink",
+        "sha256": "edbd73bbc3bb120c3fb8253e0ff3df75efaaab7578475de90cfd135fd642276a",
+        "sha256_in_prefix": "edbd73bbc3bb120c3fb8253e0ff3df75efaaab7578475de90cfd135fd642276a",
+        "size_in_bytes": 4934
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/tensorflow_compat_v1/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "8259b4440964c0e67c5e41bc7aab3e9ae359b5c0da560120d20e02f86ea734e4",
+        "sha256_in_prefix": "8259b4440964c0e67c5e41bc7aab3e9ae359b5c0da560120d20e02f86ea734e4",
+        "size_in_bytes": 95
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/tensorflow_compat_v1/optimizers.py",
+        "path_type": "hardlink",
+        "sha256": "f6afc42d4214baf8b68496387973a862d0840e3efcc083f2750d10a0410c84fe",
+        "sha256_in_prefix": "f6afc42d4214baf8b68496387973a862d0840e3efcc083f2750d10a0410c84fe",
+        "size_in_bytes": 3174
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/tensorflow_compat_v1/scipy_optimizer.py",
+        "path_type": "hardlink",
+        "sha256": "348105780bc42bd180969325c1ca4a5096265bd982034d1be7ee9da7e427de26",
+        "sha256_in_prefix": "348105780bc42bd180969325c1ca4a5096265bd982034d1be7ee9da7e427de26",
+        "size_in_bytes": 16816
+      },
+      {
+        "_path": "site-packages/deepxde/optimizers/tensorflow_compat_v1/tfp_optimizer.py",
+        "path_type": "hardlink",
+        "sha256": "dcd7b3357042e40e8aac6ff994913f02216643848309fe65316721b00429e504",
+        "sha256_in_prefix": "dcd7b3357042e40e8aac6ff994913f02216643848309fe65316721b00429e504",
+        "size_in_bytes": 6000
+      },
+      {
+        "_path": "site-packages/deepxde/real.py",
+        "path_type": "hardlink",
+        "sha256": "3366b4f6bac89e27f0e93fd8392ece00f5a6a30e0d97b0d85012999cc76f4d4e",
+        "sha256_in_prefix": "3366b4f6bac89e27f0e93fd8392ece00f5a6a30e0d97b0d85012999cc76f4d4e",
+        "size_in_bytes": 752
+      },
+      {
+        "_path": "site-packages/deepxde/utils/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "a941e0bdafc1b6b5e844259c7945e926c0f7b0e3706e3356c317eb6b0e2f8fe9",
+        "sha256_in_prefix": "a941e0bdafc1b6b5e844259c7945e926c0f7b0e3706e3356c317eb6b0e2f8fe9",
+        "size_in_bytes": 424
+      },
+      {
+        "_path": "site-packages/deepxde/utils/array_ops_compat.py",
+        "path_type": "hardlink",
+        "sha256": "5a6c87df374faac41f5b8795035f008dcd71ce06b31ff2fc465c794352bb8003",
+        "sha256_in_prefix": "5a6c87df374faac41f5b8795035f008dcd71ce06b31ff2fc465c794352bb8003",
+        "size_in_bytes": 1571
+      },
+      {
+        "_path": "site-packages/deepxde/utils/external.py",
+        "path_type": "hardlink",
+        "sha256": "69359dbd93644a68344eb4529cd15b76e48835b44243bd60ad8f0bad20aa827d",
+        "sha256_in_prefix": "69359dbd93644a68344eb4529cd15b76e48835b44243bd60ad8f0bad20aa827d",
+        "size_in_bytes": 13915
+      },
+      {
+        "_path": "site-packages/deepxde/utils/internal.py",
+        "path_type": "hardlink",
+        "sha256": "1e1a5f345bd4ef76b9e22a1a9de4abe2b0f4934d603ec3b118c3cb39aeb19351",
+        "sha256_in_prefix": "1e1a5f345bd4ef76b9e22a1a9de4abe2b0f4934d603ec3b118c3cb39aeb19351",
+        "size_in_bytes": 7084
+      },
+      {
+        "_path": "site-packages/deepxde/utils/jax.py",
+        "path_type": "hardlink",
+        "sha256": "221ba38a553a771b9770cdbab331a2db7f400fb07c4a2901650ed6f55faa3f35",
+        "sha256_in_prefix": "221ba38a553a771b9770cdbab331a2db7f400fb07c4a2901650ed6f55faa3f35",
+        "size_in_bytes": 24
+      },
+      {
+        "_path": "site-packages/deepxde/utils/paddle.py",
+        "path_type": "hardlink",
+        "sha256": "104d467735e70236a1cf376bf9a665d49cafb78fb354303caf980066904e0fb7",
+        "sha256_in_prefix": "104d467735e70236a1cf376bf9a665d49cafb78fb354303caf980066904e0fb7",
+        "size_in_bytes": 27
+      },
+      {
+        "_path": "site-packages/deepxde/utils/pytorch.py",
+        "path_type": "hardlink",
+        "sha256": "f21ad62790d258ea961abfe1f96f4bb306ee33646f757b8226e57ae0edb3ecca",
+        "sha256_in_prefix": "f21ad62790d258ea961abfe1f96f4bb306ee33646f757b8226e57ae0edb3ecca",
+        "size_in_bytes": 28
+      },
+      {
+        "_path": "site-packages/deepxde/utils/tensorflow.py",
+        "path_type": "hardlink",
+        "sha256": "6185a76c42ae6d0732ffadccf39fe750c01692dc03ed0780077065c686297297",
+        "sha256_in_prefix": "6185a76c42ae6d0732ffadccf39fe750c01692dc03ed0780077065c686297297",
+        "size_in_bytes": 31
+      },
+      {
+        "_path": "site-packages/deepxde/utils/tensorflow_compat_v1.py",
+        "path_type": "hardlink",
+        "sha256": "cba1a7e59867f5852b2cee16c175217ef50e56562cf3c01af4a068827c2334e0",
+        "sha256_in_prefix": "cba1a7e59867f5852b2cee16c175217ef50e56562cf3c01af4a068827c2334e0",
+        "size_in_bytes": 1010
+      },
+      {
+        "_path": "site-packages/deepxde/zcs/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "8ab88e2498fee4ae5f7f7d6e973f4907720d609d28fb1daa97b276120821b533",
+        "sha256_in_prefix": "8ab88e2498fee4ae5f7f7d6e973f4907720d609d28fb1daa97b276120821b533",
+        "size_in_bytes": 300
+      },
+      {
+        "_path": "site-packages/deepxde/zcs/gradient.py",
+        "path_type": "hardlink",
+        "sha256": "fbc1a6f2b258fea5d7986979af8b10b6c1a7cda4d88dd5a89a165008eb8f3638",
+        "sha256_in_prefix": "fbc1a6f2b258fea5d7986979af8b10b6c1a7cda4d88dd5a89a165008eb8f3638",
+        "size_in_bytes": 3711
+      },
+      {
+        "_path": "site-packages/deepxde/zcs/model.py",
+        "path_type": "hardlink",
+        "sha256": "98e450a56810b698225c031b139f2ef184ff61397e8d4dccdd1a3f4442735598",
+        "sha256_in_prefix": "98e450a56810b698225c031b139f2ef184ff61397e8d4dccdd1a3f4442735598",
+        "size_in_bytes": 11433
+      },
+      {
+        "_path": "site-packages/deepxde/zcs/operator.py",
+        "path_type": "hardlink",
+        "sha256": "094b912a9dc70f7dd56bc00b2a7a7e4058b6d97ce3f40e07c6920c3b9706ae2b",
+        "sha256_in_prefix": "094b912a9dc70f7dd56bc00b2a7a7e4058b6d97ce3f40e07c6920c3b9706ae2b",
+        "size_in_bytes": 1705
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/__pycache__/_version.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/__pycache__/backend.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/jax/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/jax/__pycache__/tensor.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/paddle/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/paddle/__pycache__/tensor.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/pytorch/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/pytorch/__pycache__/tensor.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/__pycache__/set_default_backend.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/tensorflow/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/tensorflow/__pycache__/tensor.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/tensorflow_compat_v1/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/tensorflow_compat_v1/__pycache__/tensor.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/backend/__pycache__/utils.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/__pycache__/callbacks.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/__pycache__/config.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/constraint.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/data.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/dataset.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/fpde.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/func_constraint.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/function.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/function_spaces.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/helper.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/ide.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/mf.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/pde.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/pde_operator.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/quadruple.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/sampler.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/data/__pycache__/triple.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/__pycache__/display.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/geometry/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/geometry/__pycache__/csg.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/geometry/__pycache__/geometry.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/geometry/__pycache__/geometry_1d.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/geometry/__pycache__/geometry_2d.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/geometry/__pycache__/geometry_3d.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/geometry/__pycache__/geometry_nd.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/geometry/__pycache__/pointcloud.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/geometry/__pycache__/sampler.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/geometry/__pycache__/timedomain.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/gradients/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/gradients/__pycache__/gradients.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/gradients/__pycache__/gradients_forward.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/gradients/__pycache__/gradients_reverse.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/gradients/__pycache__/jacobian.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/icbc/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/icbc/__pycache__/boundary_conditions.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/icbc/__pycache__/initial_conditions.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/__pycache__/losses.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/__pycache__/metrics.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/__pycache__/model.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/__pycache__/activations.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/__pycache__/deeponet_strategy.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/__pycache__/initializers.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/jax/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/jax/__pycache__/fnn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/jax/__pycache__/nn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/paddle/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/paddle/__pycache__/deeponet.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/paddle/__pycache__/fnn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/paddle/__pycache__/mfnn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/paddle/__pycache__/msffn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/paddle/__pycache__/nn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/pytorch/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/pytorch/__pycache__/deeponet.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/pytorch/__pycache__/fnn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/pytorch/__pycache__/mionet.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/pytorch/__pycache__/nn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/__pycache__/regularizers.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/tensorflow/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/tensorflow/__pycache__/deeponet.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/tensorflow/__pycache__/fnn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/tensorflow/__pycache__/nn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/deeponet.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/fnn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/mfnn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/mionet.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/msffn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/nn.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/nn/tensorflow_compat_v1/__pycache__/resnet.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/__pycache__/config.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/jax/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/jax/__pycache__/optimizers.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/paddle/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/paddle/__pycache__/optimizers.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/pytorch/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/pytorch/__pycache__/nncg.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/pytorch/__pycache__/optimizers.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/tensorflow/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/tensorflow/__pycache__/optimizers.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/tensorflow/__pycache__/tfp_optimizer.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/tensorflow_compat_v1/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/tensorflow_compat_v1/__pycache__/optimizers.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/tensorflow_compat_v1/__pycache__/scipy_optimizer.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/optimizers/tensorflow_compat_v1/__pycache__/tfp_optimizer.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/__pycache__/real.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/utils/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/utils/__pycache__/array_ops_compat.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/utils/__pycache__/external.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/utils/__pycache__/internal.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/utils/__pycache__/jax.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/utils/__pycache__/paddle.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/utils/__pycache__/pytorch.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/utils/__pycache__/tensorflow.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/utils/__pycache__/tensorflow_compat_v1.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/zcs/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/zcs/__pycache__/gradient.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/zcs/__pycache__/model.cpython-311.pyc",
+        "path_type": "pyc_file"
+      },
+      {
+        "_path": "lib/python3.11/site-packages/deepxde/zcs/__pycache__/operator.cpython-311.pyc",
+        "path_type": "pyc_file"
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "deepxde",
+  "sha256": "3cee54818a15967d234b4283bec1c66d6302177a95f675f3845b52a20d41ae8d",
+  "size": 132105,
+  "subdir": "noarch",
+  "timestamp": 1746798497000,
+  "url": "https://conda.anaconda.org/conda-forge/noarch/deepxde-1.14.0-pyh46bd161_0.conda",
+  "version": "1.14.0"
+}

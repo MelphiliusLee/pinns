@@ -1,0 +1,2273 @@
+{
+  "build": "py311_cpu",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/pytorch/osx-arm64",
+  "constrains": [
+    "cpuonly"
+  ],
+  "depends": [
+    "numpy",
+    "python >=3.11,<3.12.0a0",
+    "pytorch 2.5.1"
+  ],
+  "extracted_package_dir": "/opt/anaconda3/pkgs/torchaudio-2.5.1-py311_cpu",
+  "files": [
+    "lib/python3.11/site-packages/torchaudio-2.5.1-py3.11.egg-info/PKG-INFO",
+    "lib/python3.11/site-packages/torchaudio-2.5.1-py3.11.egg-info/SOURCES.txt",
+    "lib/python3.11/site-packages/torchaudio-2.5.1-py3.11.egg-info/dependency_links.txt",
+    "lib/python3.11/site-packages/torchaudio-2.5.1-py3.11.egg-info/not-zip-safe",
+    "lib/python3.11/site-packages/torchaudio-2.5.1-py3.11.egg-info/requires.txt",
+    "lib/python3.11/site-packages/torchaudio-2.5.1-py3.11.egg-info/top_level.txt",
+    "lib/python3.11/site-packages/torchaudio/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/__pycache__/kaldi_io.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/__pycache__/version.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_backend/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/backend.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/common.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/ffmpeg.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/soundfile.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/soundfile_backend.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/sox.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_backend/backend.py",
+    "lib/python3.11/site-packages/torchaudio/_backend/common.py",
+    "lib/python3.11/site-packages/torchaudio/_backend/ffmpeg.py",
+    "lib/python3.11/site-packages/torchaudio/_backend/soundfile.py",
+    "lib/python3.11/site-packages/torchaudio/_backend/soundfile_backend.py",
+    "lib/python3.11/site-packages/torchaudio/_backend/sox.py",
+    "lib/python3.11/site-packages/torchaudio/_backend/utils.py",
+    "lib/python3.11/site-packages/torchaudio/_extension/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/_extension/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_extension/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_extension/utils.py",
+    "lib/python3.11/site-packages/torchaudio/_internal/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/_internal/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_internal/__pycache__/module_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/_internal/module_utils.py",
+    "lib/python3.11/site-packages/torchaudio/backend/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/backend/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/backend/__pycache__/_no_backend.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/backend/__pycache__/_sox_io_backend.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/backend/__pycache__/common.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/backend/__pycache__/no_backend.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/backend/__pycache__/soundfile_backend.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/backend/__pycache__/sox_io_backend.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/backend/_no_backend.py",
+    "lib/python3.11/site-packages/torchaudio/backend/_sox_io_backend.py",
+    "lib/python3.11/site-packages/torchaudio/backend/common.py",
+    "lib/python3.11/site-packages/torchaudio/backend/no_backend.py",
+    "lib/python3.11/site-packages/torchaudio/backend/soundfile_backend.py",
+    "lib/python3.11/site-packages/torchaudio/backend/sox_io_backend.py",
+    "lib/python3.11/site-packages/torchaudio/compliance/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/compliance/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/compliance/__pycache__/kaldi.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/compliance/kaldi.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/cmuarctic.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/cmudict.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/commonvoice.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/dr_vctk.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/fluentcommands.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/gtzan.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/iemocap.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/librilight_limited.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/librimix.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/librispeech.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/librispeech_biasing.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/libritts.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/ljspeech.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/musdb_hq.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/quesst14.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/snips.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/speechcommands.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/tedlium.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/vctk.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/voxceleb1.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/yesno.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/datasets/cmuarctic.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/cmudict.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/commonvoice.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/dr_vctk.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/fluentcommands.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/gtzan.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/iemocap.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/librilight_limited.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/librimix.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/librispeech.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/librispeech_biasing.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/libritts.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/ljspeech.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/musdb_hq.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/quesst14.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/snips.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/speechcommands.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/tedlium.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/utils.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/vctk.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/voxceleb1.py",
+    "lib/python3.11/site-packages/torchaudio/datasets/yesno.py",
+    "lib/python3.11/site-packages/torchaudio/functional/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/functional/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/functional/__pycache__/_alignment.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/functional/__pycache__/filtering.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/functional/__pycache__/functional.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/functional/_alignment.py",
+    "lib/python3.11/site-packages/torchaudio/functional/filtering.py",
+    "lib/python3.11/site-packages/torchaudio/functional/functional.py",
+    "lib/python3.11/site-packages/torchaudio/io/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/io/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/io/__pycache__/_effector.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/io/__pycache__/_playback.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/io/_effector.py",
+    "lib/python3.11/site-packages/torchaudio/io/_playback.py",
+    "lib/python3.11/site-packages/torchaudio/kaldi_io.py",
+    "lib/python3.11/site-packages/torchaudio/lib/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/lib/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/lib/_torchaudio.so",
+    "lib/python3.11/site-packages/torchaudio/lib/_torchaudio_sox.so",
+    "lib/python3.11/site-packages/torchaudio/lib/libtorchaudio.so",
+    "lib/python3.11/site-packages/torchaudio/lib/libtorchaudio_sox.so",
+    "lib/python3.11/site-packages/torchaudio/models/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/models/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/__pycache__/_hdemucs.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/__pycache__/conformer.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/__pycache__/conv_tasnet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/__pycache__/deepspeech.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/__pycache__/emformer.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/__pycache__/rnnt.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/__pycache__/rnnt_decoder.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/__pycache__/tacotron2.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/__pycache__/wav2letter.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/__pycache__/wavernn.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/_hdemucs.py",
+    "lib/python3.11/site-packages/torchaudio/models/conformer.py",
+    "lib/python3.11/site-packages/torchaudio/models/conv_tasnet.py",
+    "lib/python3.11/site-packages/torchaudio/models/decoder/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/models/decoder/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/decoder/__pycache__/_ctc_decoder.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/decoder/__pycache__/_cuda_ctc_decoder.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/decoder/_ctc_decoder.py",
+    "lib/python3.11/site-packages/torchaudio/models/decoder/_cuda_ctc_decoder.py",
+    "lib/python3.11/site-packages/torchaudio/models/deepspeech.py",
+    "lib/python3.11/site-packages/torchaudio/models/emformer.py",
+    "lib/python3.11/site-packages/torchaudio/models/rnnt.py",
+    "lib/python3.11/site-packages/torchaudio/models/rnnt_decoder.py",
+    "lib/python3.11/site-packages/torchaudio/models/squim/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/models/squim/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/squim/__pycache__/objective.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/squim/__pycache__/subjective.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/squim/objective.py",
+    "lib/python3.11/site-packages/torchaudio/models/squim/subjective.py",
+    "lib/python3.11/site-packages/torchaudio/models/tacotron2.py",
+    "lib/python3.11/site-packages/torchaudio/models/wav2letter.py",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/__pycache__/components.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/__pycache__/model.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/__pycache__/wavlm_attention.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/components.py",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/model.py",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/utils/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/utils/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/utils/__pycache__/import_fairseq.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/utils/__pycache__/import_huggingface.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/utils/import_fairseq.py",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/utils/import_huggingface.py",
+    "lib/python3.11/site-packages/torchaudio/models/wav2vec2/wavlm_attention.py",
+    "lib/python3.11/site-packages/torchaudio/models/wavernn.py",
+    "lib/python3.11/site-packages/torchaudio/pipelines/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/pipelines/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/pipelines/__pycache__/_source_separation_pipeline.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/pipelines/__pycache__/_squim_pipeline.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/pipelines/__pycache__/rnnt_pipeline.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_source_separation_pipeline.py",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_squim_pipeline.py",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_tts/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_tts/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_tts/__pycache__/impl.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_tts/__pycache__/interface.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_tts/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_tts/impl.py",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_tts/interface.py",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_tts/utils.py",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/__pycache__/aligner.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/__pycache__/impl.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/aligner.py",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/impl.py",
+    "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/utils.py",
+    "lib/python3.11/site-packages/torchaudio/pipelines/rnnt_pipeline.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/datasets/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/datasets/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/datasets/__pycache__/musan.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/datasets/musan.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/functional/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/functional/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/functional/__pycache__/_dsp.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/functional/__pycache__/_rir.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/functional/__pycache__/functional.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/functional/_dsp.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/functional/_rir.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/functional/functional.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/_conformer_wav2vec2.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/_emformer_hubert.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/conv_emformer.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/hifi_gan.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/rnnt.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/rnnt_decoder.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/_conformer_wav2vec2.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/_emformer_hubert.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/conv_emformer.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/hifi_gan.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/rnnt.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/models/rnnt_decoder.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/pipelines/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/pipelines/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/pipelines/__pycache__/hifigan_pipeline.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/pipelines/__pycache__/rnnt_pipeline.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/pipelines/_vggish/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/pipelines/_vggish/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/pipelines/_vggish/__pycache__/_vggish_impl.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/pipelines/_vggish/__pycache__/_vggish_pipeline.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/pipelines/_vggish/_vggish_impl.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/pipelines/_vggish/_vggish_pipeline.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/pipelines/hifigan_pipeline.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/pipelines/rnnt_pipeline.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/transforms/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/prototype/transforms/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/transforms/__pycache__/_transforms.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/prototype/transforms/_transforms.py",
+    "lib/python3.11/site-packages/torchaudio/sox_effects/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/sox_effects/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/sox_effects/__pycache__/sox_effects.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/sox_effects/sox_effects.py",
+    "lib/python3.11/site-packages/torchaudio/transforms/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/transforms/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/transforms/__pycache__/_multi_channel.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/transforms/__pycache__/_transforms.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/transforms/_multi_channel.py",
+    "lib/python3.11/site-packages/torchaudio/transforms/_transforms.py",
+    "lib/python3.11/site-packages/torchaudio/utils/__init__.py",
+    "lib/python3.11/site-packages/torchaudio/utils/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/utils/__pycache__/download.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/utils/__pycache__/ffmpeg_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/utils/__pycache__/sox_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchaudio/utils/download.py",
+    "lib/python3.11/site-packages/torchaudio/utils/ffmpeg_utils.py",
+    "lib/python3.11/site-packages/torchaudio/utils/sox_utils.py",
+    "lib/python3.11/site-packages/torchaudio/version.py",
+    "lib/python3.11/site-packages/torio/__init__.py",
+    "lib/python3.11/site-packages/torio/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torio/_extension/__init__.py",
+    "lib/python3.11/site-packages/torio/_extension/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torio/_extension/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torio/_extension/utils.py",
+    "lib/python3.11/site-packages/torio/io/__init__.py",
+    "lib/python3.11/site-packages/torio/io/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torio/io/__pycache__/_streaming_media_decoder.cpython-311.pyc",
+    "lib/python3.11/site-packages/torio/io/__pycache__/_streaming_media_encoder.cpython-311.pyc",
+    "lib/python3.11/site-packages/torio/io/_streaming_media_decoder.py",
+    "lib/python3.11/site-packages/torio/io/_streaming_media_encoder.py",
+    "lib/python3.11/site-packages/torio/lib/__init__.py",
+    "lib/python3.11/site-packages/torio/lib/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torio/lib/_torio_ffmpeg4.so",
+    "lib/python3.11/site-packages/torio/lib/_torio_ffmpeg5.so",
+    "lib/python3.11/site-packages/torio/lib/_torio_ffmpeg6.so",
+    "lib/python3.11/site-packages/torio/lib/libtorio_ffmpeg4.so",
+    "lib/python3.11/site-packages/torio/lib/libtorio_ffmpeg5.so",
+    "lib/python3.11/site-packages/torio/lib/libtorio_ffmpeg6.so",
+    "lib/python3.11/site-packages/torio/utils/__init__.py",
+    "lib/python3.11/site-packages/torio/utils/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torio/utils/__pycache__/ffmpeg_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torio/utils/ffmpeg_utils.py"
+  ],
+  "fn": "torchaudio-2.5.1-py311_cpu.tar.bz2",
+  "license": "BSD",
+  "link": {
+    "source": "/opt/anaconda3/pkgs/torchaudio-2.5.1-py311_cpu",
+    "type": 1
+  },
+  "md5": "298754b9a4cc7b2bc5ce922d71f3c3a3",
+  "name": "torchaudio",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/torchaudio-2.5.1-py311_cpu.tar.bz2",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio-2.5.1-py3.11.egg-info/PKG-INFO",
+        "path_type": "hardlink",
+        "sha256": "2d4f08c2a9d99d95d3d1c95613cc8cf6c0f9891eb7f1a35480b832f17994aa08",
+        "sha256_in_prefix": "2d4f08c2a9d99d95d3d1c95613cc8cf6c0f9891eb7f1a35480b832f17994aa08",
+        "size_in_bytes": 6341
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio-2.5.1-py3.11.egg-info/SOURCES.txt",
+        "path_type": "hardlink",
+        "sha256": "97f9399adbc13913fcf02789f791b3e2526eda2076c99c6f5610761941be3932",
+        "sha256_in_prefix": "97f9399adbc13913fcf02789f791b3e2526eda2076c99c6f5610761941be3932",
+        "size_in_bytes": 5464
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio-2.5.1-py3.11.egg-info/dependency_links.txt",
+        "path_type": "hardlink",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "sha256_in_prefix": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "size_in_bytes": 1
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio-2.5.1-py3.11.egg-info/not-zip-safe",
+        "path_type": "hardlink",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "sha256_in_prefix": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "size_in_bytes": 1
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio-2.5.1-py3.11.egg-info/requires.txt",
+        "path_type": "hardlink",
+        "sha256": "6647b8314a965c8c1c888a358ad46dcd51955fdad5bc439a26fe0efd6aca8933",
+        "sha256_in_prefix": "6647b8314a965c8c1c888a358ad46dcd51955fdad5bc439a26fe0efd6aca8933",
+        "size_in_bytes": 6
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio-2.5.1-py3.11.egg-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "193d0c92d11b1caa0b9ef77eea28bbfdd84956fb21ba93ae8e4f38d017075385",
+        "sha256_in_prefix": "193d0c92d11b1caa0b9ef77eea28bbfdd84956fb21ba93ae8e4f38d017075385",
+        "size_in_bytes": 17
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5529d9eace1ee5c9408fb7fb6825c166df5a9ac91e5e0d63d7db71010050d88c",
+        "sha256_in_prefix": "5529d9eace1ee5c9408fb7fb6825c166df5a9ac91e5e0d63d7db71010050d88c",
+        "size_in_bytes": 892
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "708dfb94c618535ef678c9243cbfdc1fde4b853c73b002f926b40f9e668cf787",
+        "sha256_in_prefix": "708dfb94c618535ef678c9243cbfdc1fde4b853c73b002f926b40f9e668cf787",
+        "size_in_bytes": 1143
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/__pycache__/kaldi_io.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2d159365792891ed7e42d636c3bac07ddbce36ee2e1a9c72a779a33dc033e000",
+        "sha256_in_prefix": "2d159365792891ed7e42d636c3bac07ddbce36ee2e1a9c72a779a33dc033e000",
+        "size_in_bytes": 5818
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/__pycache__/version.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "937d3f14d6fc479b87c85adc935b73b0197e7e57fe7b4f728eec84f7a7e67b05",
+        "sha256_in_prefix": "937d3f14d6fc479b87c85adc935b73b0197e7e57fe7b4f728eec84f7a7e67b05",
+        "size_in_bytes": 243
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "eb331819a8c769a097504fd4ec7b862e9d1fa9cbe26008c165d14323813b0bed",
+        "sha256_in_prefix": "eb331819a8c769a097504fd4ec7b862e9d1fa9cbe26008c165d14323813b0bed",
+        "size_in_bytes": 1631
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a392e08730a9d2d3e6e92c1d881cdd62d3a35943af755c0bf61aa2f14aeab2a4",
+        "sha256_in_prefix": "a392e08730a9d2d3e6e92c1d881cdd62d3a35943af755c0bf61aa2f14aeab2a4",
+        "size_in_bytes": 2308
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/backend.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "340b45411c9dde463b507181172e6c6f7982e566463f0cd35aab726026d184b1",
+        "sha256_in_prefix": "340b45411c9dde463b507181172e6c6f7982e566463f0cd35aab726026d184b1",
+        "size_in_bytes": 3057
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/common.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "40198f13aaee00f288ce25983907b89ad9e3c0e6495bbe7ca662406ebba80071",
+        "sha256_in_prefix": "40198f13aaee00f288ce25983907b89ad9e3c0e6495bbe7ca662406ebba80071",
+        "size_in_bytes": 2329
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/ffmpeg.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8dc7ebc408a2bd1c6c4026f40756345ca0ed5a247148b67902f22d5856905add",
+        "sha256_in_prefix": "8dc7ebc408a2bd1c6c4026f40756345ca0ed5a247148b67902f22d5856905add",
+        "size_in_bytes": 13988
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/soundfile.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4ede7c223dfa1cc99ced45d86e231a3bd9e34f51255ff6d5b5dfaab719400269",
+        "sha256_in_prefix": "4ede7c223dfa1cc99ced45d86e231a3bd9e34f51255ff6d5b5dfaab719400269",
+        "size_in_bytes": 3191
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/soundfile_backend.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6a523b583e9c58bb86ef0985e7e0c93f89309df4af78d3e59183ba2009dc33df",
+        "sha256_in_prefix": "6a523b583e9c58bb86ef0985e7e0c93f89309df4af78d3e59183ba2009dc33df",
+        "size_in_bytes": 17609
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/sox.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e0a8433c85be70014efc8e5e7d711d5ad7154abf5abdf2e04c97445a7c3f1d6c",
+        "sha256_in_prefix": "e0a8433c85be70014efc8e5e7d711d5ad7154abf5abdf2e04c97445a7c3f1d6c",
+        "size_in_bytes": 4951
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9bbe09b1e3a991c1dfeea805cd888fb1d745111dd2a7e47603938267f5f6bec6",
+        "sha256_in_prefix": "9bbe09b1e3a991c1dfeea805cd888fb1d745111dd2a7e47603938267f5f6bec6",
+        "size_in_bytes": 16501
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/backend.py",
+        "path_type": "hardlink",
+        "sha256": "852adf65c8f914ccf1e59a70b9b37e2cb32f0456fb10dcb0ec7bd3ffaa556155",
+        "sha256_in_prefix": "852adf65c8f914ccf1e59a70b9b37e2cb32f0456fb10dcb0ec7bd3ffaa556155",
+        "size_in_bytes": 1565
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/common.py",
+        "path_type": "hardlink",
+        "sha256": "e79634af432c756ea0bd3393fd9cbad141855dceb40df749eeebf270928ade2b",
+        "sha256_in_prefix": "e79634af432c756ea0bd3393fd9cbad141855dceb40df749eeebf270928ade2b",
+        "size_in_bytes": 1783
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/ffmpeg.py",
+        "path_type": "hardlink",
+        "sha256": "a0bff08438e43ed1f3a3a1c92e210f9461ddaceab38e5bbcd60faf95a3644410",
+        "sha256_in_prefix": "a0bff08438e43ed1f3a3a1c92e210f9461ddaceab38e5bbcd60faf95a3644410",
+        "size_in_bytes": 11294
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/soundfile.py",
+        "path_type": "hardlink",
+        "sha256": "9f4129c3427dac16fcf715495935da0df6fde98173d3e8b6c5aad721d0ddf82c",
+        "sha256_in_prefix": "9f4129c3427dac16fcf715495935da0df6fde98173d3e8b6c5aad721d0ddf82c",
+        "size_in_bytes": 1703
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/soundfile_backend.py",
+        "path_type": "hardlink",
+        "sha256": "a891c41175357a00a43c9d98f6e25616f5615b702a0d9ef3ecfee69098c92563",
+        "sha256_in_prefix": "a891c41175357a00a43c9d98f6e25616f5615b702a0d9ef3ecfee69098c92563",
+        "size_in_bytes": 17376
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/sox.py",
+        "path_type": "hardlink",
+        "sha256": "a7fcbd6d72b3ffa1eda392ce446ac75d56d7352ee7b2f59473d8ae71b37eb420",
+        "sha256_in_prefix": "a7fcbd6d72b3ffa1eda392ce446ac75d56d7352ee7b2f59473d8ae71b37eb420",
+        "size_in_bytes": 3360
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_backend/utils.py",
+        "path_type": "hardlink",
+        "sha256": "43f46031a78a16fc0ea157567ddc272f40a6a50962fed9a2e303d0d91447c910",
+        "sha256_in_prefix": "43f46031a78a16fc0ea157567ddc272f40a6a50962fed9a2e303d0d91447c910",
+        "size_in_bytes": 13299
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_extension/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "9503c1f0aed54b15a6b5312232617ebbb595ab53b5d3fb799c482192309fe0ab",
+        "sha256_in_prefix": "9503c1f0aed54b15a6b5312232617ebbb595ab53b5d3fb799c482192309fe0ab",
+        "size_in_bytes": 2202
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_extension/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "45856e7b7130b0dd33a2fd66f7d5f0c39621ae5c5e32e8af408b6c454e6986d0",
+        "sha256_in_prefix": "45856e7b7130b0dd33a2fd66f7d5f0c39621ae5c5e32e8af408b6c454e6986d0",
+        "size_in_bytes": 2176
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_extension/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "09b76d23df6da2ace71899aa4b50f338534029ad04b482a2eaa44184a87461ef",
+        "sha256_in_prefix": "09b76d23df6da2ace71899aa4b50f338534029ad04b482a2eaa44184a87461ef",
+        "size_in_bytes": 8818
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_extension/utils.py",
+        "path_type": "hardlink",
+        "sha256": "e054c3eb1c1c48ba952772a6a71e5cbc9a75a0050a996c118f0bb1a5c6eb9b3c",
+        "sha256_in_prefix": "e054c3eb1c1c48ba952772a6a71e5cbc9a75a0050a996c118f0bb1a5c6eb9b3c",
+        "size_in_bytes": 6258
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_internal/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "82353c83d1e155df611eb1d724cd313a564be9c4fc92d3bad0c37c44723a65b0",
+        "sha256_in_prefix": "82353c83d1e155df611eb1d724cd313a564be9c4fc92d3bad0c37c44723a65b0",
+        "size_in_bytes": 241
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_internal/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d989b317eb826ad8546b34ce59c901ae72634d286bc923f3fca55d6345c788f5",
+        "sha256_in_prefix": "d989b317eb826ad8546b34ce59c901ae72634d286bc923f3fca55d6345c788f5",
+        "size_in_bytes": 465
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_internal/__pycache__/module_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5a3aab07321d7750da42010a9564220f6ad38339f595d9bd4a0e4b46438d064d",
+        "sha256_in_prefix": "5a3aab07321d7750da42010a9564220f6ad38339f595d9bd4a0e4b46438d064d",
+        "size_in_bytes": 6215
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/_internal/module_utils.py",
+        "path_type": "hardlink",
+        "sha256": "489afe452ea1b3ab89908571fd6670b053ca523b6e1ba96c7f0dee234508b431",
+        "sha256_in_prefix": "489afe452ea1b3ab89908571fd6670b053ca523b6e1ba96c7f0dee234508b431",
+        "size_in_bytes": 3562
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "00bf278ce2f98438481aae6d8d1c5f173657c507531a5cf982cf60e114e86e56",
+        "sha256_in_prefix": "00bf278ce2f98438481aae6d8d1c5f173657c507531a5cf982cf60e114e86e56",
+        "size_in_bytes": 281
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "af66ea85645b025c6490023bec1aba8fe79ce64b46e7979a0f99ed8911a98954",
+        "sha256_in_prefix": "af66ea85645b025c6490023bec1aba8fe79ce64b46e7979a0f99ed8911a98954",
+        "size_in_bytes": 324
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/__pycache__/_no_backend.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "997a709e4cecd39f5df3b2a14fcd9bdbf75554579cfb96116813c5c53044d8f5",
+        "sha256_in_prefix": "997a709e4cecd39f5df3b2a14fcd9bdbf75554579cfb96116813c5c53044d8f5",
+        "size_in_bytes": 1561
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/__pycache__/_sox_io_backend.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c63535ebdde776b67e3a91db2e00434079dbd3183429462a19b46ab807278314",
+        "sha256_in_prefix": "c63535ebdde776b67e3a91db2e00434079dbd3183429462a19b46ab807278314",
+        "size_in_bytes": 12707
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/__pycache__/common.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8d474874866326adfb502c879d329617bbab21c7d66e11d66fba4b61cc3e9660",
+        "sha256_in_prefix": "8d474874866326adfb502c879d329617bbab21c7d66e11d66fba4b61cc3e9660",
+        "size_in_bytes": 823
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/__pycache__/no_backend.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "15526b25427a98f2c3241f7b94d0e00d5a1171f047f2c115458f77d1dfdecede",
+        "sha256_in_prefix": "15526b25427a98f2c3241f7b94d0e00d5a1171f047f2c115458f77d1dfdecede",
+        "size_in_bytes": 838
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/__pycache__/soundfile_backend.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "868469c173261aa90e7154727f257b50e134111f943bad829c24001cc13d4a5e",
+        "sha256_in_prefix": "868469c173261aa90e7154727f257b50e134111f943bad829c24001cc13d4a5e",
+        "size_in_bytes": 866
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/__pycache__/sox_io_backend.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "242e513476bbc36b11e53177bce52432da2ed283ce0565f7aa7f83e3ae528362",
+        "sha256_in_prefix": "242e513476bbc36b11e53177bce52432da2ed283ce0565f7aa7f83e3ae528362",
+        "size_in_bytes": 846
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/_no_backend.py",
+        "path_type": "hardlink",
+        "sha256": "f52b376f804c15aa3929f76a87a4bc2522d4a180a875b3e03500a20c76cd8434",
+        "sha256_in_prefix": "f52b376f804c15aa3929f76a87a4bc2522d4a180a875b3e03500a20c76cd8434",
+        "size_in_bytes": 757
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/_sox_io_backend.py",
+        "path_type": "hardlink",
+        "sha256": "3e71fe0a5b223b2d1e90e4d8d51281f9c2fac6b4cfb6bce6b97197dee8004e9b",
+        "sha256_in_prefix": "3e71fe0a5b223b2d1e90e4d8d51281f9c2fac6b4cfb6bce6b97197dee8004e9b",
+        "size_in_bytes": 11456
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/common.py",
+        "path_type": "hardlink",
+        "sha256": "4ff898738bbf1337c887bcdb1bfc56d39d9fc893175171293df0ce68043ab006",
+        "sha256_in_prefix": "4ff898738bbf1337c887bcdb1bfc56d39d9fc893175171293df0ce68043ab006",
+        "size_in_bytes": 443
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/no_backend.py",
+        "path_type": "hardlink",
+        "sha256": "3c1110f6f146e6e56eae4b63c5102212a4ae549c489a73323d096dd2b791a4fd",
+        "sha256_in_prefix": "3c1110f6f146e6e56eae4b63c5102212a4ae549c489a73323d096dd2b791a4fd",
+        "size_in_bytes": 469
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/soundfile_backend.py",
+        "path_type": "hardlink",
+        "sha256": "d93ca1e72027ecb42a2b37aa5beaf1e28d906e6994ae87268778983e7b8076cd",
+        "sha256_in_prefix": "d93ca1e72027ecb42a2b37aa5beaf1e28d906e6994ae87268778983e7b8076cd",
+        "size_in_bytes": 499
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/backend/sox_io_backend.py",
+        "path_type": "hardlink",
+        "sha256": "5ec001e479116c8f7e5b69d7c7ec943143c93f609ae6c774f532f2c2b43637e1",
+        "sha256_in_prefix": "5ec001e479116c8f7e5b69d7c7ec943143c93f609ae6c774f532f2c2b43637e1",
+        "size_in_bytes": 477
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/compliance/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "86134e6d44b473e7d2f9532e74cef3977f82beea6f0839844a58a49ed48c9f98",
+        "sha256_in_prefix": "86134e6d44b473e7d2f9532e74cef3977f82beea6f0839844a58a49ed48c9f98",
+        "size_in_bytes": 48
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/compliance/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e80ea79cadb6fdfa9176052a7d2c7bfef89a440873d208b2f12fb0ee460341d8",
+        "sha256_in_prefix": "e80ea79cadb6fdfa9176052a7d2c7bfef89a440873d208b2f12fb0ee460341d8",
+        "size_in_bytes": 245
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/compliance/__pycache__/kaldi.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b881c9be60c4430f127cdc6ec5ab2adf94af7eb7e4b8fa279f3cdc56c5a548de",
+        "sha256_in_prefix": "b881c9be60c4430f127cdc6ec5ab2adf94af7eb7e4b8fa279f3cdc56c5a548de",
+        "size_in_bytes": 37601
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/compliance/kaldi.py",
+        "path_type": "hardlink",
+        "sha256": "5cbea1a584ddea748f6f68a621d794e13334e88d9faa1d40986f7af32f196d29",
+        "sha256_in_prefix": "5cbea1a584ddea748f6f68a621d794e13334e88d9faa1d40986f7af32f196d29",
+        "size_in_bytes": 36666
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "b5a46bdddb836842b53dfce3f4dd5d16e6695dfcbc7b8b8522d7098912c04304",
+        "sha256_in_prefix": "b5a46bdddb836842b53dfce3f4dd5d16e6695dfcbc7b8b8522d7098912c04304",
+        "size_in_bytes": 1171
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4a8c015e591ba0ebef2d3808042658d9d441e87d9a00e7c1cd7fbab836394bdc",
+        "sha256_in_prefix": "4a8c015e591ba0ebef2d3808042658d9d441e87d9a00e7c1cd7fbab836394bdc",
+        "size_in_bytes": 1616
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/cmuarctic.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3dc58d8bb81a7ef4666dd8fbcbb6e5f524fb7be6f48797f0c9fccdb2134ec297",
+        "sha256_in_prefix": "3dc58d8bb81a7ef4666dd8fbcbb6e5f524fb7be6f48797f0c9fccdb2134ec297",
+        "size_in_bytes": 9273
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/cmudict.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1d50af27b7e20553ad9e54ecb0f4710142f64ea7e8db14748f23ba1b56c59c00",
+        "sha256_in_prefix": "1d50af27b7e20553ad9e54ecb0f4710142f64ea7e8db14748f23ba1b56c59c00",
+        "size_in_bytes": 7700
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/commonvoice.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e24b64e46876fe07e23101f7e589126e3af853d935c8aa67427e3d73cad87d59",
+        "sha256_in_prefix": "e24b64e46876fe07e23101f7e589126e3af853d935c8aa67427e3d73cad87d59",
+        "size_in_bytes": 4607
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/dr_vctk.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "99cfc01703d4e288ca4ed966dd0412e32bc94bd4e4c3f6243f64b9fb5c7b52a0",
+        "sha256_in_prefix": "99cfc01703d4e288ca4ed966dd0412e32bc94bd4e4c3f6243f64b9fb5c7b52a0",
+        "size_in_bytes": 6419
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/fluentcommands.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6570063269930c1014dbed6b3538498906bb06371001aa0db4de6bfc433bc624",
+        "sha256_in_prefix": "6570063269930c1014dbed6b3538498906bb06371001aa0db4de6bfc433bc624",
+        "size_in_bytes": 5373
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/gtzan.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cb14db398c92f3e9f252121764e8ade7b1e0844242a473ab6eaee89ee7305f8b",
+        "sha256_in_prefix": "cb14db398c92f3e9f252121764e8ade7b1e0844242a473ab6eaee89ee7305f8b",
+        "size_in_bytes": 19820
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/iemocap.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3aaede156634b1c0206c3f79f3562dd9d820cae743038cccd117400315179b69",
+        "sha256_in_prefix": "3aaede156634b1c0206c3f79f3562dd9d820cae743038cccd117400315179b69",
+        "size_in_bytes": 6960
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/librilight_limited.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d54508702b655b22e8f1b910143ca395312298d576273c4cdfa91f146d2c5330",
+        "sha256_in_prefix": "d54508702b655b22e8f1b910143ca395312298d576273c4cdfa91f146d2c5330",
+        "size_in_bytes": 6949
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/librimix.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4784d8d61fce0ff638b1a9ef7deb9c5b2f063467931dcd4aba750562574f65e1",
+        "sha256_in_prefix": "4784d8d61fce0ff638b1a9ef7deb9c5b2f063467931dcd4aba750562574f65e1",
+        "size_in_bytes": 7693
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/librispeech.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ddc3d44a3a1663340896aa5464af63c0574a20503ef6f021108cc488fc728530",
+        "sha256_in_prefix": "ddc3d44a3a1663340896aa5464af63c0574a20503ef6f021108cc488fc728530",
+        "size_in_bytes": 9043
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/librispeech_biasing.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0bf1798967d65cbdcea76b9a44dd9fddb2b602adf01c510ce4543a16b7b6023c",
+        "sha256_in_prefix": "0bf1798967d65cbdcea76b9a44dd9fddb2b602adf01c510ce4543a16b7b6023c",
+        "size_in_bytes": 9758
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/libritts.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6fb8d56916b7243b79ddcd25d712c0497aa318ffe6f5cbccdc0447a100e2fceb",
+        "sha256_in_prefix": "6fb8d56916b7243b79ddcd25d712c0497aa318ffe6f5cbccdc0447a100e2fceb",
+        "size_in_bytes": 8027
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/ljspeech.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2e79ff4213a6978f9a3ccbd2a8a074b5b8563de64cc3438e66dd741541f22fa3",
+        "sha256_in_prefix": "2e79ff4213a6978f9a3ccbd2a8a074b5b8563de64cc3438e66dd741541f22fa3",
+        "size_in_bytes": 5238
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/musdb_hq.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "aa9954efe2ae9c2c3fe0a5d4d003f1ce102b9bb08e1121ee5c8fb4451184fd38",
+        "sha256_in_prefix": "aa9954efe2ae9c2c3fe0a5d4d003f1ce102b9bb08e1121ee5c8fb4451184fd38",
+        "size_in_bytes": 7602
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/quesst14.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "206b5976e66e1be95ad9fceaa6c6f50501ef81edb536d044728d33d439881e84",
+        "sha256_in_prefix": "206b5976e66e1be95ad9fceaa6c6f50501ef81edb536d044728d33d439881e84",
+        "size_in_bytes": 6859
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/snips.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2e077c4f2367e5770a680adac0682c2a02051b964f59fd9b2519dc79bbc8aacc",
+        "sha256_in_prefix": "2e077c4f2367e5770a680adac0682c2a02051b964f59fd9b2519dc79bbc8aacc",
+        "size_in_bytes": 7402
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/speechcommands.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "58afc70c610d6e8ebc22f23c8f62a94773863d15be357936258caf54099180ad",
+        "sha256_in_prefix": "58afc70c610d6e8ebc22f23c8f62a94773863d15be357936258caf54099180ad",
+        "size_in_bytes": 10943
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/tedlium.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9d67c44f9d4fb6682bfff652e32f17827fd9f04bfbd8090c92d90c09e7be6ecb",
+        "sha256_in_prefix": "9d67c44f9d4fb6682bfff652e32f17827fd9f04bfbd8090c92d90c09e7be6ecb",
+        "size_in_bytes": 11803
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "888dfb26bb9d75b76062d47a50a6b8ea1e9f27bf0df8febdba91d2ba37f953b4",
+        "sha256_in_prefix": "888dfb26bb9d75b76062d47a50a6b8ea1e9f27bf0df8febdba91d2ba37f953b4",
+        "size_in_bytes": 3309
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/vctk.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9e65e5ac116bbb949e2660a493405c741fbfe35810690972bfe95dd126276835",
+        "sha256_in_prefix": "9e65e5ac116bbb949e2660a493405c741fbfe35810690972bfe95dd126276835",
+        "size_in_bytes": 7773
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/voxceleb1.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5fb05ca94e75c0b24082bd4c00f42bf74b5cefec04d2476834315f8ef61342d9",
+        "sha256_in_prefix": "5fb05ca94e75c0b24082bd4c00f42bf74b5cefec04d2476834315f8ef61342d9",
+        "size_in_bytes": 16940
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/__pycache__/yesno.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b2e14b2b560df1e4abb63cb043b2b7395cd8adfef281d55425cf88a772fd598f",
+        "sha256_in_prefix": "b2e14b2b560df1e4abb63cb043b2b7395cd8adfef281d55425cf88a772fd598f",
+        "size_in_bytes": 5395
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/cmuarctic.py",
+        "path_type": "hardlink",
+        "sha256": "2808531d4277839452966b14e6609372fbad3829b73aa71ddfae37bb71cda888",
+        "sha256_in_prefix": "2808531d4277839452966b14e6609372fbad3829b73aa71ddfae37bb71cda888",
+        "size_in_bytes": 7097
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/cmudict.py",
+        "path_type": "hardlink",
+        "sha256": "f4e129343629caa784ca29c09f218853c15a9a90e3ef389238747024b225ab63",
+        "sha256_in_prefix": "f4e129343629caa784ca29c09f218853c15a9a90e3ef389238747024b225ab63",
+        "size_in_bytes": 5990
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/commonvoice.py",
+        "path_type": "hardlink",
+        "sha256": "f6485e7540a674490228f53afebf155b3e88d95749a246adbb3899e81c49319b",
+        "sha256_in_prefix": "f6485e7540a674490228f53afebf155b3e88d95749a246adbb3899e81c49319b",
+        "size_in_bytes": 2763
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/dr_vctk.py",
+        "path_type": "hardlink",
+        "sha256": "2a6e3eb4a9650209ce282baaeba6115a14e5356982ec3d17cf7740b6d451192a",
+        "sha256_in_prefix": "2a6e3eb4a9650209ce282baaeba6115a14e5356982ec3d17cf7740b6d451192a",
+        "size_in_bytes": 4377
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/fluentcommands.py",
+        "path_type": "hardlink",
+        "sha256": "bb7b643b8f8001a4d675b4508ba948bda778c76a656605ccdfd2a58c6b6646cc",
+        "sha256_in_prefix": "bb7b643b8f8001a4d675b4508ba948bda778c76a656605ccdfd2a58c6b6646cc",
+        "size_in_bytes": 3245
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/gtzan.py",
+        "path_type": "hardlink",
+        "sha256": "2397513ff406b90d63a17591c19c2dbe9c22db6b994dbf10666f4caf65b9e4c8",
+        "sha256_in_prefix": "2397513ff406b90d63a17591c19c2dbe9c22db6b994dbf10666f4caf65b9e4c8",
+        "size_in_bytes": 24357
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/iemocap.py",
+        "path_type": "hardlink",
+        "sha256": "5ff582a173b346a71645146852d6340250fd48971450e00221c81b5748abb78f",
+        "sha256_in_prefix": "5ff582a173b346a71645146852d6340250fd48971450e00221c81b5748abb78f",
+        "size_in_bytes": 4930
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/librilight_limited.py",
+        "path_type": "hardlink",
+        "sha256": "7c0c295f48443337b9695e7b04feeb8c12f046265adc08defcd5e2ff7a35eb00",
+        "sha256_in_prefix": "7c0c295f48443337b9695e7b04feeb8c12f046265adc08defcd5e2ff7a35eb00",
+        "size_in_bytes": 4179
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/librimix.py",
+        "path_type": "hardlink",
+        "sha256": "56d28e85fe9525cd72b160af52f87449bb633a45c90a198133f061a12920ff60",
+        "sha256_in_prefix": "56d28e85fe9525cd72b160af52f87449bb633a45c90a198133f061a12920ff60",
+        "size_in_bytes": 5116
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/librispeech.py",
+        "path_type": "hardlink",
+        "sha256": "ce4cc91567215ace0092d60023e8219961f865e27ce02d2e0e8f44d7fa538122",
+        "sha256_in_prefix": "ce4cc91567215ace0092d60023e8219961f865e27ce02d2e0e8f44d7fa538122",
+        "size_in_bytes": 6308
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/librispeech_biasing.py",
+        "path_type": "hardlink",
+        "sha256": "77ed36b72ad723e09219b5c115815c9ccff24fc5921800477e9362171c9a74bd",
+        "sha256_in_prefix": "77ed36b72ad723e09219b5c115815c9ccff24fc5921800477e9362171c9a74bd",
+        "size_in_bytes": 6958
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/libritts.py",
+        "path_type": "hardlink",
+        "sha256": "12d58ea020f3effa862d917961c65f9c768bc47e18f102429e8a5a7cb8aa167a",
+        "sha256_in_prefix": "12d58ea020f3effa862d917961c65f9c768bc47e18f102429e8a5a7cb8aa167a",
+        "size_in_bytes": 5870
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/ljspeech.py",
+        "path_type": "hardlink",
+        "sha256": "f7635e2d0b02d622a9a9f88c90a29b7090e9698759295755101409cded709b16",
+        "sha256_in_prefix": "f7635e2d0b02d622a9a9f88c90a29b7090e9698759295755101409cded709b16",
+        "size_in_bytes": 3494
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/musdb_hq.py",
+        "path_type": "hardlink",
+        "sha256": "4d82a3a5ab7a24aafd6e416a51e72eeff85176c8517d03f651b9276984774345",
+        "sha256_in_prefix": "4d82a3a5ab7a24aafd6e416a51e72eeff85176c8517d03f651b9276984774345",
+        "size_in_bytes": 5075
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/quesst14.py",
+        "path_type": "hardlink",
+        "sha256": "43219de1f312f36d004db3fc62006dbbb6d248ad3da70e5166496c3c9f097f46",
+        "sha256_in_prefix": "43219de1f312f36d004db3fc62006dbbb6d248ad3da70e5166496c3c9f097f46",
+        "size_in_bytes": 4455
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/snips.py",
+        "path_type": "hardlink",
+        "sha256": "59a614927185337ae72e494e8f96581d25f99a195ffc27b8a772c165d03dc897",
+        "sha256_in_prefix": "59a614927185337ae72e494e8f96581d25f99a195ffc27b8a772c165d03dc897",
+        "size_in_bytes": 5008
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/speechcommands.py",
+        "path_type": "hardlink",
+        "sha256": "70b4a089562542310eb983e915e02d7174868abada1f820ca0ff29f5622f5286",
+        "sha256_in_prefix": "70b4a089562542310eb983e915e02d7174868abada1f820ca0ff29f5622f5286",
+        "size_in_bytes": 7481
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/tedlium.py",
+        "path_type": "hardlink",
+        "sha256": "6bc1dfd90bce922eff72181770c005324fa98938e8764b5f9dcdc745b5152645",
+        "sha256_in_prefix": "6bc1dfd90bce922eff72181770c005324fa98938e8764b5f9dcdc745b5152645",
+        "size_in_bytes": 8698
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/utils.py",
+        "path_type": "hardlink",
+        "sha256": "41a234da539c7accba0e7be5a1fe017930c86e23aa51ca1510fc4be7f4fcbf05",
+        "sha256_in_prefix": "41a234da539c7accba0e7be5a1fe017930c86e23aa51ca1510fc4be7f4fcbf05",
+        "size_in_bytes": 1689
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/vctk.py",
+        "path_type": "hardlink",
+        "sha256": "b7047f9fc2f241c4fc03f1eb268331dd191a56b4575d90272155357741349e94",
+        "sha256_in_prefix": "b7047f9fc2f241c4fc03f1eb268331dd191a56b4575d90272155357741349e94",
+        "size_in_bytes": 5699
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/voxceleb1.py",
+        "path_type": "hardlink",
+        "sha256": "f6f5347ed078fb6bac3bc662114291fc841311d1e103433c97db1c5c235e867c",
+        "sha256_in_prefix": "f6f5347ed078fb6bac3bc662114291fc841311d1e103433c97db1c5c235e867c",
+        "size_in_bytes": 11725
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/datasets/yesno.py",
+        "path_type": "hardlink",
+        "sha256": "e2c81f31e4b1cfc1da44393a03650814ffb6d2adbd33010efebf03a04b5f6ef1",
+        "sha256_in_prefix": "e2c81f31e4b1cfc1da44393a03650814ffb6d2adbd33010efebf03a04b5f6ef1",
+        "size_in_bytes": 3026
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/functional/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "97e802d96c98e4239a6d4d25864512f049f0398744611ffadb7e0eca80088275",
+        "sha256_in_prefix": "97e802d96c98e4239a6d4d25864512f049f0398744611ffadb7e0eca80088275",
+        "size_in_bytes": 2357
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/functional/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f53763d3d121bd52b301585c43143b16a6160d4c75b31f3eefe6aeb328cafe07",
+        "sha256_in_prefix": "f53763d3d121bd52b301585c43143b16a6160d4c75b31f3eefe6aeb328cafe07",
+        "size_in_bytes": 2606
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/functional/__pycache__/_alignment.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5bc5cd10b09e13fd10dba89b822426d37642db681e480e8e681bceab0edb2172",
+        "sha256_in_prefix": "5bc5cd10b09e13fd10dba89b822426d37642db681e480e8e681bceab0edb2172",
+        "size_in_bytes": 6743
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/functional/__pycache__/filtering.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "158bf8dfc0fb2fe14313f4f96089e2e1e3d72c696cc0b9cccaeb351a612bca59",
+        "sha256_in_prefix": "158bf8dfc0fb2fe14313f4f96089e2e1e3d72c696cc0b9cccaeb351a612bca59",
+        "size_in_bytes": 74024
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/functional/__pycache__/functional.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bc753c768ee0a44a9bc319a55b8ce8221a3d07ada322cb9fa0052983fa7b5f19",
+        "sha256_in_prefix": "bc753c768ee0a44a9bc319a55b8ce8221a3d07ada322cb9fa0052983fa7b5f19",
+        "size_in_bytes": 115811
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/functional/_alignment.py",
+        "path_type": "hardlink",
+        "sha256": "c260dea215afba860e4580de211c67614854aafd6e09491a09960b10afebc948",
+        "sha256_in_prefix": "c260dea215afba860e4580de211c67614854aafd6e09491a09960b10afebc948",
+        "size_in_bytes": 4695
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/functional/filtering.py",
+        "path_type": "hardlink",
+        "sha256": "e5200fcfed2c8a85391185f856a3a76cf032b3c8ed3d2a459e9cdb5674e56723",
+        "sha256_in_prefix": "e5200fcfed2c8a85391185f856a3a76cf032b3c8ed3d2a459e9cdb5674e56723",
+        "size_in_bytes": 61445
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/functional/functional.py",
+        "path_type": "hardlink",
+        "sha256": "73caabde698f5cb8b8d0de0d08b7291ef41e508ba836d6ecce4b23b6bb82d798",
+        "sha256_in_prefix": "73caabde698f5cb8b8d0de0d08b7291ef41e508ba836d6ecce4b23b6bb82d798",
+        "size_in_bytes": 96006
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/io/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f2777ab3fc6e061e6257322f43ea8d95fa2bba4673b82c77e83caf0a61caef8f",
+        "sha256_in_prefix": "f2777ab3fc6e061e6257322f43ea8d95fa2bba4673b82c77e83caf0a61caef8f",
+        "size_in_bytes": 297
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/io/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "438d0db4148676f22bf496547dd4a7ef84b1e43503762814bf48e292c891b8bc",
+        "sha256_in_prefix": "438d0db4148676f22bf496547dd4a7ef84b1e43503762814bf48e292c891b8bc",
+        "size_in_bytes": 512
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/io/__pycache__/_effector.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e1c00cc70235cea7b266610a9c91bee87b498954f758a823bd206b365cd22740",
+        "sha256_in_prefix": "e1c00cc70235cea7b266610a9c91bee87b498954f758a823bd206b365cd22740",
+        "size_in_bytes": 15302
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/io/__pycache__/_playback.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d43a2fce6d202d7e32ecff5c3620861081abcb1ea332b3914bca36d5f124ba15",
+        "sha256_in_prefix": "d43a2fce6d202d7e32ecff5c3620861081abcb1ea332b3914bca36d5f124ba15",
+        "size_in_bytes": 3668
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/io/_effector.py",
+        "path_type": "hardlink",
+        "sha256": "00f0eb214d9b8b016c4959a1ad78de9667389dd7266f424bf87d7cf59a7af3d8",
+        "sha256_in_prefix": "00f0eb214d9b8b016c4959a1ad78de9667389dd7266f424bf87d7cf59a7af3d8",
+        "size_in_bytes": 11870
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/io/_playback.py",
+        "path_type": "hardlink",
+        "sha256": "ef42311ab18f908d61e2bcfcff4e121421ac6db19991389475185b3ce30b2e04",
+        "sha256_in_prefix": "ef42311ab18f908d61e2bcfcff4e121421ac6db19991389475185b3ce30b2e04",
+        "size_in_bytes": 2321
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/kaldi_io.py",
+        "path_type": "hardlink",
+        "sha256": "4f04b662048b949c0e5e334db0706e5f2c6129e28aa69b551cb055ed061909ab",
+        "sha256_in_prefix": "4f04b662048b949c0e5e334db0706e5f2c6129e28aa69b551cb055ed061909ab",
+        "size_in_bytes": 5073
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/lib/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/lib/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9b683a61acb53339b17e2b78426c85893ab7ee9fb3e9aa4cb3e01bb43e13820b",
+        "sha256_in_prefix": "9b683a61acb53339b17e2b78426c85893ab7ee9fb3e9aa4cb3e01bb43e13820b",
+        "size_in_bytes": 164
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/lib/_torchaudio.so",
+        "path_type": "hardlink",
+        "sha256": "cdc19b1f8571feb3d3e3aa895590a3f98f9a4b32e90904605210f9239aa26b66",
+        "sha256_in_prefix": "cdc19b1f8571feb3d3e3aa895590a3f98f9a4b32e90904605210f9239aa26b66",
+        "size_in_bytes": 174208
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/lib/_torchaudio_sox.so",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "prefix_placeholder": "/Users/ec2-user/runner/_work/_temp/conda_environment_11479468714/conda-bld/torchaudio_1729826384689/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "sha256": "2fbe1b2b3560cc7ee1748afaa3455134719b63182ea246bc19c65b3e55692298",
+        "sha256_in_prefix": "40d737f3f04bdaf96b73dc764a9e5bf29c26e21bbdeb0bcba73e4b714cd1f038",
+        "size_in_bytes": 302640
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/lib/libtorchaudio.so",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "prefix_placeholder": "/Users/ec2-user/runner/_work/_temp/conda_environment_11479468714/conda-bld/torchaudio_1729826384689/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "sha256": "a03b80f3f816903a9a02309d439306eb1441dddaf5e724e828c9fb42ec2417aa",
+        "sha256_in_prefix": "95845af3cfbcd6a71fc49642b05422adfe1c9a1231d6d09dc6791c769c8bc70b",
+        "size_in_bytes": 707456
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/lib/libtorchaudio_sox.so",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "prefix_placeholder": "/Users/ec2-user/runner/_work/_temp/conda_environment_11479468714/conda-bld/torchaudio_1729826384689/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "sha256": "e75342e5cb4c3db617d1080873035c3dee7250e3459f2c6ae69d27c12e13386d",
+        "sha256_in_prefix": "1214ce84af19722e51ed741676e97d9998061d274bebad897e0a19a27649a582",
+        "size_in_bytes": 156288
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "04d30d1aec29240151b1db701d843ab25182964ad44eedf5ffb99787b163795e",
+        "sha256_in_prefix": "04d30d1aec29240151b1db701d843ab25182964ad44eedf5ffb99787b163795e",
+        "size_in_bytes": 1995
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "dce60f60999c12178dca5dc02380433a71e75c8e0baf3f90f423a75f333cc870",
+        "sha256_in_prefix": "dce60f60999c12178dca5dc02380433a71e75c8e0baf3f90f423a75f333cc870",
+        "size_in_bytes": 2228
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/__pycache__/_hdemucs.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7855222bf17f91eee82cde16861e5ca797bfd5a76bf09e4a1588872c0e4f625d",
+        "sha256_in_prefix": "7855222bf17f91eee82cde16861e5ca797bfd5a76bf09e4a1588872c0e4f625d",
+        "size_in_bytes": 51229
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/__pycache__/conformer.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "575dc2d36f2ea98e6f86be26c84d0d27f92018c0273150d096d8d23803c28fef",
+        "sha256_in_prefix": "575dc2d36f2ea98e6f86be26c84d0d27f92018c0273150d096d8d23803c28fef",
+        "size_in_bytes": 14555
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/__pycache__/conv_tasnet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4e580ed3da7452ee84ea8d7eb086b9b3dfa754302911c54369185d4ff78f0998",
+        "sha256_in_prefix": "4e580ed3da7452ee84ea8d7eb086b9b3dfa754302911c54369185d4ff78f0998",
+        "size_in_bytes": 15046
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/__pycache__/deepspeech.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b25b4cdcdccde726230f18ba59012614d7759095676017984abab7f499f1a871",
+        "sha256_in_prefix": "b25b4cdcdccde726230f18ba59012614d7759095676017984abab7f499f1a871",
+        "size_in_bytes": 4889
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/__pycache__/emformer.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6947d00118c37eb0c21a3375987f7b8e6c1c17d242948c603d1ccb8beabb0599",
+        "sha256_in_prefix": "6947d00118c37eb0c21a3375987f7b8e6c1c17d242948c603d1ccb8beabb0599",
+        "size_in_bytes": 49472
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/__pycache__/rnnt.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "af084ca565406793b330a3b80ea0a90975babf4cad31da933b8dda1cf0807e50",
+        "sha256_in_prefix": "af084ca565406793b330a3b80ea0a90975babf4cad31da933b8dda1cf0807e50",
+        "size_in_bytes": 41850
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/__pycache__/rnnt_decoder.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "23bafc1bf0c43d29bb228a0eeff74e89853cfd8679f7e3d3318dfee8e68a055b",
+        "sha256_in_prefix": "23bafc1bf0c43d29bb228a0eeff74e89853cfd8679f7e3d3318dfee8e68a055b",
+        "size_in_bytes": 20576
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/__pycache__/tacotron2.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d66bbbde592b994b743a561ea948845248ee476263654e46cbe87d23f570ab69",
+        "sha256_in_prefix": "d66bbbde592b994b743a561ea948845248ee476263654e46cbe87d23f570ab69",
+        "size_in_bytes": 49919
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/__pycache__/wav2letter.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "14961415504e50f9c37f172b37d76687029037b4a62a285c22ef7b13ecec5d64",
+        "sha256_in_prefix": "14961415504e50f9c37f172b37d76687029037b4a62a285c22ef7b13ecec5d64",
+        "size_in_bytes": 4383
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/__pycache__/wavernn.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bc09b5223914ad7ad81e307247b21f7b4afd350741067c4f352ae1e1138a1fac",
+        "sha256_in_prefix": "bc09b5223914ad7ad81e307247b21f7b4afd350741067c4f352ae1e1138a1fac",
+        "size_in_bytes": 22921
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/_hdemucs.py",
+        "path_type": "hardlink",
+        "sha256": "54f9d0ef7940f657c0c518d9f3934218960fdfa98f3704e34be4d4e2a7a5bbf9",
+        "sha256_in_prefix": "54f9d0ef7940f657c0c518d9f3934218960fdfa98f3704e34be4d4e2a7a5bbf9",
+        "size_in_bytes": 38242
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/conformer.py",
+        "path_type": "hardlink",
+        "sha256": "e4871e53e8dc64aa1f9074d3a912a8cadb9b43be4ccd93eb3e57e42ec225c5e0",
+        "sha256_in_prefix": "e4871e53e8dc64aa1f9074d3a912a8cadb9b43be4ccd93eb3e57e42ec225c5e0",
+        "size_in_bytes": 10068
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/conv_tasnet.py",
+        "path_type": "hardlink",
+        "sha256": "bfe0c8fc48fd1420416d21fe4a9921dedceaf2b90185b40d03e5a9e7651fdf61",
+        "sha256_in_prefix": "bfe0c8fc48fd1420416d21fe4a9921dedceaf2b90185b40d03e5a9e7651fdf61",
+        "size_in_bytes": 12540
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/decoder/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e084bf0f241a81e876fee637604d5a0426041371c0ac215df1951f6e0c30f937",
+        "sha256_in_prefix": "e084bf0f241a81e876fee637604d5a0426041371c0ac215df1951f6e0c30f937",
+        "size_in_bytes": 1206
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/decoder/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "53e740e85118dfbd23dc6b0abc644af85ed21bfe21c975b2cfe76369581c8f37",
+        "sha256_in_prefix": "53e740e85118dfbd23dc6b0abc644af85ed21bfe21c975b2cfe76369581c8f37",
+        "size_in_bytes": 1841
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/decoder/__pycache__/_ctc_decoder.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3110c070f192eff5fa2a3eeae067fcb40a9b3a20ac83727929fa0dd268d12061",
+        "sha256_in_prefix": "3110c070f192eff5fa2a3eeae067fcb40a9b3a20ac83727929fa0dd268d12061",
+        "size_in_bytes": 25881
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/decoder/__pycache__/_cuda_ctc_decoder.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "811de9904b150f529c9d11a40e0083524fa9d3791a063b33084a1ef75d8209fe",
+        "sha256_in_prefix": "811de9904b150f529c9d11a40e0083524fa9d3791a063b33084a1ef75d8209fe",
+        "size_in_bytes": 10112
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/decoder/_ctc_decoder.py",
+        "path_type": "hardlink",
+        "sha256": "2b7812b06f61b54d3c7deeed292b8824f0c8b3baee639d2927778d74d8574956",
+        "sha256_in_prefix": "2b7812b06f61b54d3c7deeed292b8824f0c8b3baee639d2927778d74d8574956",
+        "size_in_bytes": 20082
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/decoder/_cuda_ctc_decoder.py",
+        "path_type": "hardlink",
+        "sha256": "aeda4dd59fd79e2d4b947807c7a8c9d496a9e139d0d2b45132fc0659afb19ef0",
+        "sha256_in_prefix": "aeda4dd59fd79e2d4b947807c7a8c9d496a9e139d0d2b45132fc0659afb19ef0",
+        "size_in_bytes": 7186
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/deepspeech.py",
+        "path_type": "hardlink",
+        "sha256": "9105b707a61c8d8baaef14735a3449146afb64dada63d80c6034f1208ec282d8",
+        "sha256_in_prefix": "9105b707a61c8d8baaef14735a3449146afb64dada63d80c6034f1208ec282d8",
+        "size_in_bytes": 2746
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/emformer.py",
+        "path_type": "hardlink",
+        "sha256": "9dc0de11c61e814988290a03068b9f5215568f8758a59017c4b5f4aa612ab750",
+        "sha256_in_prefix": "9dc0de11c61e814988290a03068b9f5215568f8758a59017c4b5f4aa612ab750",
+        "size_in_bytes": 37766
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/rnnt.py",
+        "path_type": "hardlink",
+        "sha256": "8f3eba9f00ddd6a193e8a411d656c0feeacf92dca07b0866d051fae93ecfdc49",
+        "sha256_in_prefix": "8f3eba9f00ddd6a193e8a411d656c0feeacf92dca07b0866d051fae93ecfdc49",
+        "size_in_bytes": 35541
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/rnnt_decoder.py",
+        "path_type": "hardlink",
+        "sha256": "230943b2ec35480fae091ad718c06a9b4e5ab8615285ad9b67ef013889a72b47",
+        "sha256_in_prefix": "230943b2ec35480fae091ad718c06a9b4e5ab8615285ad9b67ef013889a72b47",
+        "size_in_bytes": 12839
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/squim/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "6fdf2701a2f6f10e30de5aea77feb051dd009fec4d861267e138fca199734277",
+        "sha256_in_prefix": "6fdf2701a2f6f10e30de5aea77feb051dd009fec4d861267e138fca199734277",
+        "size_in_bytes": 346
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/squim/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cc1735044375b6baf8743eee7749e791554e1588323959c4cdb5772d6347b8c7",
+        "sha256_in_prefix": "cc1735044375b6baf8743eee7749e791554e1588323959c4cdb5772d6347b8c7",
+        "size_in_bytes": 517
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/squim/__pycache__/objective.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e19087f883bdaea6c34545e3e2fb740ada22aee383580ae1a1ad722354ec9b1a",
+        "sha256_in_prefix": "e19087f883bdaea6c34545e3e2fb740ada22aee383580ae1a1ad722354ec9b1a",
+        "size_in_bytes": 21052
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/squim/__pycache__/subjective.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "00d2c6f5e1e71dc61a3a3fa97f0e9a79cb1850694133f8c6f7f4081cfa1ec240",
+        "sha256_in_prefix": "00d2c6f5e1e71dc61a3a3fa97f0e9a79cb1850694133f8c6f7f4081cfa1ec240",
+        "size_in_bytes": 9340
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/squim/objective.py",
+        "path_type": "hardlink",
+        "sha256": "60f90459d0ccc9e3fb19c4743b350f1ebdb02a120a14c8f2e29798b000666509",
+        "sha256_in_prefix": "60f90459d0ccc9e3fb19c4743b350f1ebdb02a120a14c8f2e29798b000666509",
+        "size_in_bytes": 12289
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/squim/subjective.py",
+        "path_type": "hardlink",
+        "sha256": "374d2420b48f9b46a45b236cacd60a9878199a8a28f206f2526e4854b7fb6f1f",
+        "sha256_in_prefix": "374d2420b48f9b46a45b236cacd60a9878199a8a28f206f2526e4854b7fb6f1f",
+        "size_in_bytes": 5797
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/tacotron2.py",
+        "path_type": "hardlink",
+        "sha256": "162998846488f052b059bf3b08b938877c8a59ab425361ef166535b795949f81",
+        "sha256_in_prefix": "162998846488f052b059bf3b08b938877c8a59ab425361ef166535b795949f81",
+        "size_in_bytes": 45914
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2letter.py",
+        "path_type": "hardlink",
+        "sha256": "28d72ae29d2a646d81c1f75a92fed8c0b0af8bfc864fea81e1f27018cb854218",
+        "sha256_in_prefix": "28d72ae29d2a646d81c1f75a92fed8c0b0af8bfc864fea81e1f27018cb854218",
+        "size_in_bytes": 3278
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5a569fba457a1b0b92361d026627eb614b78579979f648ef197ec064da278df9",
+        "sha256_in_prefix": "5a569fba457a1b0b92361d026627eb614b78579979f648ef197ec064da278df9",
+        "size_in_bytes": 927
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "409b0552f97bb426edf476cf52b4696f711da02f97d956c1616733f943167770",
+        "sha256_in_prefix": "409b0552f97bb426edf476cf52b4696f711da02f97d956c1616733f943167770",
+        "size_in_bytes": 1085
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/__pycache__/components.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "30f8ccc20cc5ccebad0f255b0f9cf0d8c010e4d7b1677dbb863f423b1831179b",
+        "sha256_in_prefix": "30f8ccc20cc5ccebad0f255b0f9cf0d8c010e4d7b1677dbb863f423b1831179b",
+        "size_in_bytes": 60774
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/__pycache__/model.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e1556e6157a6b3b3ba0c7570cf73e9dab14e4b1489102cd7892b9c776bb95c1c",
+        "sha256_in_prefix": "e1556e6157a6b3b3ba0c7570cf73e9dab14e4b1489102cd7892b9c776bb95c1c",
+        "size_in_bytes": 57170
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/__pycache__/wavlm_attention.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c6195505bccf7583605a179cc2b5adbf78ed8ff96205146fbf54c2918eec9cfd",
+        "sha256_in_prefix": "c6195505bccf7583605a179cc2b5adbf78ed8ff96205146fbf54c2918eec9cfd",
+        "size_in_bytes": 12932
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/components.py",
+        "path_type": "hardlink",
+        "sha256": "0d1996f861d87fe25178283fd25d68bcd58906701abde3cedd2daf3d8fb5cdee",
+        "sha256_in_prefix": "0d1996f861d87fe25178283fd25d68bcd58906701abde3cedd2daf3d8fb5cdee",
+        "size_in_bytes": 47077
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/model.py",
+        "path_type": "hardlink",
+        "sha256": "67654de8a6c338e76ae49b4fee5c4f41e6f062ab312a6b3512ee088c326d65a4",
+        "sha256_in_prefix": "67654de8a6c338e76ae49b4fee5c4f41e6f062ab312a6b3512ee088c326d65a4",
+        "size_in_bytes": 60092
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/utils/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "aa631bcf81c03799041329787121a6fc9419238edb7b2878c22b7274f0bfaa7b",
+        "sha256_in_prefix": "aa631bcf81c03799041329787121a6fc9419238edb7b2878c22b7274f0bfaa7b",
+        "size_in_bytes": 181
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/utils/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "48f46f25a7721a288f99f95fe91e0ff7819a7a1a13aadf9ea34291a731e09ed9",
+        "sha256_in_prefix": "48f46f25a7721a288f99f95fe91e0ff7819a7a1a13aadf9ea34291a731e09ed9",
+        "size_in_bytes": 378
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/utils/__pycache__/import_fairseq.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f4e3b381be3640a5da2613a2555603a03b2cca1dc1202769f8fe3cb9362c8d6b",
+        "sha256_in_prefix": "f4e3b381be3640a5da2613a2555603a03b2cca1dc1202769f8fe3cb9362c8d6b",
+        "size_in_bytes": 12087
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/utils/__pycache__/import_huggingface.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "950882644603758de86b9968b6b6d5ae4767fcf0fae63bec8ecee33a78a082c3",
+        "sha256_in_prefix": "950882644603758de86b9968b6b6d5ae4767fcf0fae63bec8ecee33a78a082c3",
+        "size_in_bytes": 7882
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/utils/import_fairseq.py",
+        "path_type": "hardlink",
+        "sha256": "a02c06eaaa46d1b097b9ed95e7a7e30dc0bc700dab832e1bdcefe7bbf148f596",
+        "sha256_in_prefix": "a02c06eaaa46d1b097b9ed95e7a7e30dc0bc700dab832e1bdcefe7bbf148f596",
+        "size_in_bytes": 9198
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/utils/import_huggingface.py",
+        "path_type": "hardlink",
+        "sha256": "d675428a9a7e94e500ca5ffe3f5d370d62d47933998bd5ff7df5fdddb397c449",
+        "sha256_in_prefix": "d675428a9a7e94e500ca5ffe3f5d370d62d47933998bd5ff7df5fdddb397c449",
+        "size_in_bytes": 5946
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wav2vec2/wavlm_attention.py",
+        "path_type": "hardlink",
+        "sha256": "d4353fa64a0b09e1d0c12178949d3a71ecf43ec315a1737189828fd18bf4a854",
+        "sha256_in_prefix": "d4353fa64a0b09e1d0c12178949d3a71ecf43ec315a1737189828fd18bf4a854",
+        "size_in_bytes": 10844
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/models/wavernn.py",
+        "path_type": "hardlink",
+        "sha256": "e715326a8e60ebd8d15d7e1178d8b898ffda4d22289c93cfe9770faea2b26c49",
+        "sha256_in_prefix": "e715326a8e60ebd8d15d7e1178d8b898ffda4d22289c93cfe9770faea2b26c49",
+        "size_in_bytes": 15446
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5f2f0d9889cac1370d047c0b4d38c78eb7dccd12ee42af1aebb10db753935573",
+        "sha256_in_prefix": "5f2f0d9889cac1370d047c0b4d38c78eb7dccd12ee42af1aebb10db753935573",
+        "size_in_bytes": 2745
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5d64199111a47a31787b65bda2c10ebf545116b84fa3144d94de7811b9419783",
+        "sha256_in_prefix": "5d64199111a47a31787b65bda2c10ebf545116b84fa3144d94de7811b9419783",
+        "size_in_bytes": 2614
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/__pycache__/_source_separation_pipeline.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d204ba6e5437ad84be69362a7611e99111c467244d56a56f16b7b7f5e020ddf8",
+        "sha256_in_prefix": "d204ba6e5437ad84be69362a7611e99111c467244d56a56f16b7b7f5e020ddf8",
+        "size_in_bytes": 5305
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/__pycache__/_squim_pipeline.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1fd65cbd7d080a785f600d9d3def6c5227545b45b2b0f90cbb40a212ad69fab5",
+        "sha256_in_prefix": "1fd65cbd7d080a785f600d9d3def6c5227545b45b2b0f90cbb40a212ad69fab5",
+        "size_in_bytes": 7803
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/__pycache__/rnnt_pipeline.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "87a4a67d710aea740efb8900fc32bd40391ed43d12082ec4f51aa57929bbb6ac",
+        "sha256_in_prefix": "87a4a67d710aea740efb8900fc32bd40391ed43d12082ec4f51aa57929bbb6ac",
+        "size_in_bytes": 21618
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_source_separation_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "5b19e0075775dc7e4856ab3844fa922f9dd9198b09ded9df0a9c6073914d48e3",
+        "sha256_in_prefix": "5b19e0075775dc7e4856ab3844fa922f9dd9198b09ded9df0a9c6073914d48e3",
+        "size_in_bytes": 4224
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_squim_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "7828a64dea2a357f0b8a521034699bf14691b672c85dae0b352857163a1d7193",
+        "sha256_in_prefix": "7828a64dea2a357f0b8a521034699bf14691b672c85dae0b352857163a1d7193",
+        "size_in_bytes": 6280
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_tts/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "3cfee5f17cd5511a9e970b8c24581f382bf87efcd9ba70e2cbdd19425464bfb8",
+        "sha256_in_prefix": "3cfee5f17cd5511a9e970b8c24581f382bf87efcd9ba70e2cbdd19425464bfb8",
+        "size_in_bytes": 426
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_tts/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cfb887b12b75e3d4e6dec94560a14dc4bfadbf85386a629609fd24a5463fb3cd",
+        "sha256_in_prefix": "cfb887b12b75e3d4e6dec94560a14dc4bfadbf85386a629609fd24a5463fb3cd",
+        "size_in_bytes": 554
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_tts/__pycache__/impl.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "25d8488f88b237cfd28a4e1d07543dc239920da90fdb9c228484cc94d407b61f",
+        "sha256_in_prefix": "25d8488f88b237cfd28a4e1d07543dc239920da90fdb9c228484cc94d407b61f",
+        "size_in_bytes": 22231
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_tts/__pycache__/interface.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "00086633e70090108f5c2ede5f16e2b20693881fc00ba471438c322b41c5b604",
+        "sha256_in_prefix": "00086633e70090108f5c2ede5f16e2b20693881fc00ba471438c322b41c5b604",
+        "size_in_bytes": 12185
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_tts/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9eb1d3f58f4c1b8627b5f525bc62e1ac4e0d93e4100e73a2e6208b0c737b53c8",
+        "sha256_in_prefix": "9eb1d3f58f4c1b8627b5f525bc62e1ac4e0d93e4100e73a2e6208b0c737b53c8",
+        "size_in_bytes": 5542
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_tts/impl.py",
+        "path_type": "hardlink",
+        "sha256": "4e2838ff9b084c9003c3137979919e93b02d87ff9edec57c093339b7a5297945",
+        "sha256_in_prefix": "4e2838ff9b084c9003c3137979919e93b02d87ff9edec57c093339b7a5297945",
+        "size_in_bytes": 15374
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_tts/interface.py",
+        "path_type": "hardlink",
+        "sha256": "c94692d142b73d346bb985d15858a5ee5021afed62622c8168304b9849c93d44",
+        "sha256_in_prefix": "c94692d142b73d346bb985d15858a5ee5021afed62622c8168304b9849c93d44",
+        "size_in_bytes": 10224
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_tts/utils.py",
+        "path_type": "hardlink",
+        "sha256": "d2b2f2a05592efc9f98e7f400bdf69808c008da5d2c3e3156e3fe98d268e1e23",
+        "sha256_in_prefix": "d2b2f2a05592efc9f98e7f400bdf69808c008da5d2c3e3156e3fe98d268e1e23",
+        "size_in_bytes": 4616
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c12004a6f75634fb91755f8e35aea35982ab1bafe216448694b041bbf1068163",
+        "sha256_in_prefix": "c12004a6f75634fb91755f8e35aea35982ab1bafe216448694b041bbf1068163",
+        "size_in_bytes": 180
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/__pycache__/aligner.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cf19d393eded2b8ef078112d639778ff560c8fd079b347d1ffafc45dc24314a0",
+        "sha256_in_prefix": "cf19d393eded2b8ef078112d639778ff560c8fd079b347d1ffafc45dc24314a0",
+        "size_in_bytes": 6254
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/__pycache__/impl.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a7d76bf862f257c6e6db9b23ae15624eff5b5970d803a97748f694f5058b1daa",
+        "sha256_in_prefix": "a7d76bf862f257c6e6db9b23ae15624eff5b5970d803a97748f694f5058b1daa",
+        "size_in_bytes": 53180
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c55aa8a0e8713864299a886d4a5fb56eaa1955f1f5f30c1148b52c641ab1023a",
+        "sha256_in_prefix": "c55aa8a0e8713864299a886d4a5fb56eaa1955f1f5f30c1148b52c641ab1023a",
+        "size_in_bytes": 7214
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/aligner.py",
+        "path_type": "hardlink",
+        "sha256": "a48591810fa4758531b4bf1b75cd2a93dc018f046b1d8d6e4962f72f87b6bf1b",
+        "sha256_in_prefix": "a48591810fa4758531b4bf1b75cd2a93dc018f046b1d8d6e4962f72f87b6bf1b",
+        "size_in_bytes": 2709
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/impl.py",
+        "path_type": "hardlink",
+        "sha256": "cdd5c58f2b493b932f9c1fb76b283351414ac424e440653f397feb85487d7349",
+        "sha256_in_prefix": "cdd5c58f2b493b932f9c1fb76b283351414ac424e440653f397feb85487d7349",
+        "size_in_bytes": 65561
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/_wav2vec2/utils.py",
+        "path_type": "hardlink",
+        "sha256": "43cfdf58e4762439c7bb44d34661f346323704e25ad21188025d1c8ed00b82c4",
+        "sha256_in_prefix": "43cfdf58e4762439c7bb44d34661f346323704e25ad21188025d1c8ed00b82c4",
+        "size_in_bytes": 6971
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/pipelines/rnnt_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "432dfbcfbbfa7758cb38777aef36d1bb6d5d80be859a5d6b4ddee3e0997536c3",
+        "sha256_in_prefix": "432dfbcfbbfa7758cb38777aef36d1bb6d5d80be859a5d6b4ddee3e0997536c3",
+        "size_in_bytes": 13749
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e51f27b6c5206529dd0dae0fc6a606e4c5a9c70a37b66da9fe802a3deb52317d",
+        "sha256_in_prefix": "e51f27b6c5206529dd0dae0fc6a606e4c5a9c70a37b66da9fe802a3deb52317d",
+        "size_in_bytes": 170
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/datasets/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "19231ca760b291c05cfa4ae19474eb3e6e430af0c5c2703bffa1853421b0b1a4",
+        "sha256_in_prefix": "19231ca760b291c05cfa4ae19474eb3e6e430af0c5c2703bffa1853421b0b1a4",
+        "size_in_bytes": 47
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/datasets/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ed004f796de82497e3588ffb81483533977c3fa4e9f44b41674d73b80833c8cb",
+        "sha256_in_prefix": "ed004f796de82497e3588ffb81483533977c3fa4e9f44b41674d73b80833c8cb",
+        "size_in_bytes": 255
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/datasets/__pycache__/musan.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "646b51b8d8998f644e720c47b9382ae1521ade1c05be58d0c0d3a7022455632d",
+        "sha256_in_prefix": "646b51b8d8998f644e720c47b9382ae1521ade1c05be58d0c0d3a7022455632d",
+        "size_in_bytes": 3700
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/datasets/musan.py",
+        "path_type": "hardlink",
+        "sha256": "83af0f2090ad24cfe65caf2f9e02783d1cccaafa7e61284f2cdf6a4cc81e88ac",
+        "sha256_in_prefix": "83af0f2090ad24cfe65caf2f9e02783d1cccaafa7e61284f2cdf6a4cc81e88ac",
+        "size_in_bytes": 2096
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/functional/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "1a56e19c31dc37251675177747e013cd1906d855ec6ea8cbe7a3a9b724d7a5e7",
+        "sha256_in_prefix": "1a56e19c31dc37251675177747e013cd1906d855ec6ea8cbe7a3a9b724d7a5e7",
+        "size_in_bytes": 562
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/functional/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e01ab95a2b6da0ccd998da20e4be04f5ebba4041d405d186bf08dc2a8c2e17b8",
+        "sha256_in_prefix": "e01ab95a2b6da0ccd998da20e4be04f5ebba4041d405d186bf08dc2a8c2e17b8",
+        "size_in_bytes": 756
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/functional/__pycache__/_dsp.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "634315a121b64e3f40ba029ab9d10a2a7f95b7725bb948bb6fbdbe5cdf12e6e5",
+        "sha256_in_prefix": "634315a121b64e3f40ba029ab9d10a2a7f95b7725bb948bb6fbdbe5cdf12e6e5",
+        "size_in_bytes": 20321
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/functional/__pycache__/_rir.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e87a802ec6b48e95a7ebdb6e21747b370ac7d625f4a018f14b3391355dd4d341",
+        "sha256_in_prefix": "e87a802ec6b48e95a7ebdb6e21747b370ac7d625f4a018f14b3391355dd4d341",
+        "size_in_bytes": 21466
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/functional/__pycache__/functional.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "549b1d0a707903a108f312cc9109555144b4663c6d5959143a677c5fa8e9fdd6",
+        "sha256_in_prefix": "549b1d0a707903a108f312cc9109555144b4663c6d5959143a677c5fa8e9fdd6",
+        "size_in_bytes": 8642
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/functional/_dsp.py",
+        "path_type": "hardlink",
+        "sha256": "1f8219810623ae657a2136fb89ec77178ab0052143c8f6ddadbd1ee195db90c6",
+        "sha256_in_prefix": "1f8219810623ae657a2136fb89ec77178ab0052143c8f6ddadbd1ee195db90c6",
+        "size_in_bytes": 16638
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/functional/_rir.py",
+        "path_type": "hardlink",
+        "sha256": "93eb2f0d02b9e94d563698f874d531580ac189533bb19fc167df283a8a7834d8",
+        "sha256_in_prefix": "93eb2f0d02b9e94d563698f874d531580ac189533bb19fc167df283a8a7834d8",
+        "size_in_bytes": 17255
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/functional/functional.py",
+        "path_type": "hardlink",
+        "sha256": "c5df1941eebd52d97b1f30be543ca19e24b42be7667a7b7e67b16b1304eb7d89",
+        "sha256_in_prefix": "c5df1941eebd52d97b1f30be543ca19e24b42be7667a7b7e67b16b1304eb7d89",
+        "size_in_bytes": 6464
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ceb6afe5c81594ce75c6fa1c1a52f5d06a11dabe54b90ade9cf0e5611533bf8d",
+        "sha256_in_prefix": "ceb6afe5c81594ce75c6fa1c1a52f5d06a11dabe54b90ade9cf0e5611533bf8d",
+        "size_in_bytes": 1254
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bf129c70aafe9eeddc5504db9de14987138807eeb3804160a22f10b1b55054be",
+        "sha256_in_prefix": "bf129c70aafe9eeddc5504db9de14987138807eeb3804160a22f10b1b55054be",
+        "size_in_bytes": 1330
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/_conformer_wav2vec2.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6e47d9ac94474abb84f93ef64f809ea93d65f7a950899bbd833b2e9f571c79cb",
+        "sha256_in_prefix": "6e47d9ac94474abb84f93ef64f809ea93d65f7a950899bbd833b2e9f571c79cb",
+        "size_in_bytes": 33376
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/_emformer_hubert.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "558d7a8a171582d063e2a6494ddc65a0aba1c12cdd10f7eaf9847543d2f3abc2",
+        "sha256_in_prefix": "558d7a8a171582d063e2a6494ddc65a0aba1c12cdd10f7eaf9847543d2f3abc2",
+        "size_in_bytes": 16218
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/conv_emformer.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d410376358c0dfb05bbe42eb3f809e4ed0f679bcd0db1dca77f10e07dcd7fbe3",
+        "sha256_in_prefix": "d410376358c0dfb05bbe42eb3f809e4ed0f679bcd0db1dca77f10e07dcd7fbe3",
+        "size_in_bytes": 30204
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/hifi_gan.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2e45fe1ce5707687cf21c3c9e4c024f0335382fce28d6d1012c45688fe90484a",
+        "sha256_in_prefix": "2e45fe1ce5707687cf21c3c9e4c024f0335382fce28d6d1012c45688fe90484a",
+        "size_in_bytes": 15069
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/rnnt.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f084fccec40a816b43d8e7043f7b75f709345a603e69af96fb6c24e2f9204185",
+        "sha256_in_prefix": "f084fccec40a816b43d8e7043f7b75f709345a603e69af96fb6c24e2f9204185",
+        "size_in_bytes": 35546
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/__pycache__/rnnt_decoder.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f341c717e1bf17732ca8b23ebb3ce44795551a3038b658a2ca2afbfe173f0c5d",
+        "sha256_in_prefix": "f341c717e1bf17732ca8b23ebb3ce44795551a3038b658a2ca2afbfe173f0c5d",
+        "size_in_bytes": 25726
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/_conformer_wav2vec2.py",
+        "path_type": "hardlink",
+        "sha256": "27b649d1d3c814b8fd4723ec9ee4900bd63939527dc4be85e094b8e33b9af730",
+        "sha256_in_prefix": "27b649d1d3c814b8fd4723ec9ee4900bd63939527dc4be85e094b8e33b9af730",
+        "size_in_bytes": 29522
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/_emformer_hubert.py",
+        "path_type": "hardlink",
+        "sha256": "0f55a52f54b9c4dacde73396627cc6c9152d3d69c564e909a6b85b918967d1f3",
+        "sha256_in_prefix": "0f55a52f54b9c4dacde73396627cc6c9152d3d69c564e909a6b85b918967d1f3",
+        "size_in_bytes": 13498
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/conv_emformer.py",
+        "path_type": "hardlink",
+        "sha256": "b5d533f16c213659865e99a48b8be8660e67ae0ef8f718b6deb99faead974429",
+        "sha256_in_prefix": "b5d533f16c213659865e99a48b8be8660e67ae0ef8f718b6deb99faead974429",
+        "size_in_bytes": 23076
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/hifi_gan.py",
+        "path_type": "hardlink",
+        "sha256": "f99300ef6da1a1869b21b265dce1aa971ca186a00710bed4b131243b2cbcc392",
+        "sha256_in_prefix": "f99300ef6da1a1869b21b265dce1aa971ca186a00710bed4b131243b2cbcc392",
+        "size_in_bytes": 12480
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/rnnt.py",
+        "path_type": "hardlink",
+        "sha256": "313b17c461aff31388947ff384e79251d79d236f421c122c2743dcafc0fac8ad",
+        "sha256_in_prefix": "313b17c461aff31388947ff384e79251d79d236f421c122c2743dcafc0fac8ad",
+        "size_in_bytes": 30859
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/models/rnnt_decoder.py",
+        "path_type": "hardlink",
+        "sha256": "94869c0bba828ccc6302e047a60acf5e5348dde111a35d5f620684c0f0d3ee6b",
+        "sha256_in_prefix": "94869c0bba828ccc6302e047a60acf5e5348dde111a35d5f620684c0f0d3ee6b",
+        "size_in_bytes": 15735
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/pipelines/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ca8d7dc4abc85b75c3743a35f6d84648c90f46e47cc53c127b4a8c5843d2f5b1",
+        "sha256_in_prefix": "ca8d7dc4abc85b75c3743a35f6d84648c90f46e47cc53c127b4a8c5843d2f5b1",
+        "size_in_bytes": 382
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/pipelines/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0de91a2098d74c49aede83b2b32fb7caf28f4372259fa3646b04a49b39282a31",
+        "sha256_in_prefix": "0de91a2098d74c49aede83b2b32fb7caf28f4372259fa3646b04a49b39282a31",
+        "size_in_bytes": 568
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/pipelines/__pycache__/hifigan_pipeline.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5f5394f690860dcf4b1de24847eeaaf0e51330a145b309ecfd3f871a915d3056",
+        "sha256_in_prefix": "5f5394f690860dcf4b1de24847eeaaf0e51330a145b309ecfd3f871a915d3056",
+        "size_in_bytes": 11724
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/pipelines/__pycache__/rnnt_pipeline.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "37be8f9af2dc8b6b4376bc730ed11f2171a780d71ac25c1a1603fc53d354beb2",
+        "sha256_in_prefix": "37be8f9af2dc8b6b4376bc730ed11f2171a780d71ac25c1a1603fc53d354beb2",
+        "size_in_bytes": 2318
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/pipelines/_vggish/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ca2f473bfd78fd8585384bd03a14d76fd7aa17724627d16d339f89f9ade71270",
+        "sha256_in_prefix": "ca2f473bfd78fd8585384bd03a14d76fd7aa17724627d16d339f89f9ade71270",
+        "size_in_bytes": 89
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/pipelines/_vggish/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "219affa98c8dfe106c544f42264fa12c841c0e2b81fdf75b4a0f41ace461be85",
+        "sha256_in_prefix": "219affa98c8dfe106c544f42264fa12c841c0e2b81fdf75b4a0f41ace461be85",
+        "size_in_bytes": 313
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/pipelines/_vggish/__pycache__/_vggish_impl.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a33344cf9d213d59e6d4d395d522c1b610e9f871ef21b01e6ae6cdeb75a20682",
+        "sha256_in_prefix": "a33344cf9d213d59e6d4d395d522c1b610e9f871ef21b01e6ae6cdeb75a20682",
+        "size_in_bytes": 10751
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/pipelines/_vggish/__pycache__/_vggish_pipeline.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "57a30121954a914f425c0bc830451d71265827991c6f44bd0114e473fbe4a807",
+        "sha256_in_prefix": "57a30121954a914f425c0bc830451d71265827991c6f44bd0114e473fbe4a807",
+        "size_in_bytes": 4392
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/pipelines/_vggish/_vggish_impl.py",
+        "path_type": "hardlink",
+        "sha256": "12fa5b371e281e4ed9afb2d0a3e735f755d10cbba4963ddd64b8b62e0ae97bfd",
+        "sha256_in_prefix": "12fa5b371e281e4ed9afb2d0a3e735f755d10cbba4963ddd64b8b62e0ae97bfd",
+        "size_in_bytes": 8497
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/pipelines/_vggish/_vggish_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "338ec0f8a15aae073d3f16547aed33a9a66c21aa405785e126a8ff3f6207b3d8",
+        "sha256_in_prefix": "338ec0f8a15aae073d3f16547aed33a9a66c21aa405785e126a8ff3f6207b3d8",
+        "size_in_bytes": 2713
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/pipelines/hifigan_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "984993755067e74672cb2d21723a7e7c6bfda086ef2450580634a15e08c5be15",
+        "sha256_in_prefix": "984993755067e74672cb2d21723a7e7c6bfda086ef2450580634a15e08c5be15",
+        "size_in_bytes": 9654
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/pipelines/rnnt_pipeline.py",
+        "path_type": "hardlink",
+        "sha256": "df0c250a0deb79fce6b0003af57ba5151cb81888b1036107e59a856cd14a5e19",
+        "sha256_in_prefix": "df0c250a0deb79fce6b0003af57ba5151cb81888b1036107e59a856cd14a5e19",
+        "size_in_bytes": 2184
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/transforms/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d4f70ac5cf005a54919267214fa203603b1e3bb8ad598eee799ae57005199646",
+        "sha256_in_prefix": "d4f70ac5cf005a54919267214fa203603b1e3bb8ad598eee799ae57005199646",
+        "size_in_bytes": 225
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/transforms/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a4d31b29e5646d1b497d0d2bf254d5de562bb74a6352a8ddc33d3549dcaed113",
+        "sha256_in_prefix": "a4d31b29e5646d1b497d0d2bf254d5de562bb74a6352a8ddc33d3549dcaed113",
+        "size_in_bytes": 399
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/transforms/__pycache__/_transforms.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9daf366e45472dd76e016b90b4ae6d5bd5c4fd823eaca599befa118707034952",
+        "sha256_in_prefix": "9daf366e45472dd76e016b90b4ae6d5bd5c4fd823eaca599befa118707034952",
+        "size_in_bytes": 23672
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/prototype/transforms/_transforms.py",
+        "path_type": "hardlink",
+        "sha256": "2b6323c54ad3c659349ced0d709034edb0c2a05a25b1087e4da6c4f3878a0ba9",
+        "sha256_in_prefix": "2b6323c54ad3c659349ced0d709034edb0c2a05a25b1087e4da6c4f3878a0ba9",
+        "size_in_bytes": 19144
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/sox_effects/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "802c5d8b01cade576518279873d55ab495b91f2ce3588830fd2cff92ba7facec",
+        "sha256_in_prefix": "802c5d8b01cade576518279873d55ab495b91f2ce3588830fd2cff92ba7facec",
+        "size_in_bytes": 262
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/sox_effects/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9b3bac341d19eb1c7148d49b58b25ce5ab290fab2d7948246edc120e465cef34",
+        "sha256_in_prefix": "9b3bac341d19eb1c7148d49b58b25ce5ab290fab2d7948246edc120e465cef34",
+        "size_in_bytes": 435
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/sox_effects/__pycache__/sox_effects.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "67d118285e2fc01cac26a8e3f0bc9c75fcc96792f6669f2c58cd408ceb27c471",
+        "sha256_in_prefix": "67d118285e2fc01cac26a8e3f0bc9c75fcc96792f6669f2c58cd408ceb27c471",
+        "size_in_bytes": 12323
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/sox_effects/sox_effects.py",
+        "path_type": "hardlink",
+        "sha256": "edc1e93c5449fe966ea211cc9d7f49221895988246627b529a04fa407e4634c0",
+        "sha256_in_prefix": "edc1e93c5449fe966ea211cc9d7f49221895988246627b529a04fa407e4634c0",
+        "size_in_bytes": 10981
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/transforms/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "4e9d68e216a224057731125e9e6bc65c56e6b7e444e2a33fa5de94dc686886ac",
+        "sha256_in_prefix": "4e9d68e216a224057731125e9e6bc65c56e6b7e444e2a33fa5de94dc686886ac",
+        "size_in_bytes": 1270
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/transforms/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b0f59b82f2c715ac5c5dbb8f6fcb7fddf822f1bbd5e242d26f7347d0cca9af33",
+        "sha256_in_prefix": "b0f59b82f2c715ac5c5dbb8f6fcb7fddf822f1bbd5e242d26f7347d0cca9af33",
+        "size_in_bytes": 1560
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/transforms/__pycache__/_multi_channel.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "08d72442887948974cb30151c715fde6002cc6758d7acffedf6404ee13870af3",
+        "sha256_in_prefix": "08d72442887948974cb30151c715fde6002cc6758d7acffedf6404ee13870af3",
+        "size_in_bytes": 25585
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/transforms/__pycache__/_transforms.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3516f8c5a4c314d8858f6449555f826f7852774f51ea3974a0ee892a3279c465",
+        "sha256_in_prefix": "3516f8c5a4c314d8858f6449555f826f7852774f51ea3974a0ee892a3279c465",
+        "size_in_bytes": 108895
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/transforms/_multi_channel.py",
+        "path_type": "hardlink",
+        "sha256": "199dabaf016dd8ab521bb02dee44bd06a8752a6618c341f07149c48dcf805abf",
+        "sha256_in_prefix": "199dabaf016dd8ab521bb02dee44bd06a8752a6618c341f07149c48dcf805abf",
+        "size_in_bytes": 22221
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/transforms/_transforms.py",
+        "path_type": "hardlink",
+        "sha256": "407ac4b31c719b56cf779765b4f79370d3ac301bb411cc5ada87ba1885fe9ef9",
+        "sha256_in_prefix": "407ac4b31c719b56cf779765b4f79370d3ac301bb411cc5ada87ba1885fe9ef9",
+        "size_in_bytes": 86872
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/utils/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "342b5f7485310e2d6ed3369a9ac7126e25b36f19f64ce23e3071d638a5344674",
+        "sha256_in_prefix": "342b5f7485310e2d6ed3369a9ac7126e25b36f19f64ce23e3071d638a5344674",
+        "size_in_bytes": 174
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/utils/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2d2f823de1502e8db6884a7dbdab623e07e78a4a89568b7b0dfeca408a860287",
+        "sha256_in_prefix": "2d2f823de1502e8db6884a7dbdab623e07e78a4a89568b7b0dfeca408a860287",
+        "size_in_bytes": 395
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/utils/__pycache__/download.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d8659de4e78eb61787794af85e2fb2eb2172820b21baa0b3839b85d84af2e5bc",
+        "sha256_in_prefix": "d8659de4e78eb61787794af85e2fb2eb2172820b21baa0b3839b85d84af2e5bc",
+        "size_in_bytes": 4654
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/utils/__pycache__/ffmpeg_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "83690b5c04dadc61b1898e2352febfbe511b5a5470800c80f65b5e013bc6ec1d",
+        "sha256_in_prefix": "83690b5c04dadc61b1898e2352febfbe511b5a5470800c80f65b5e013bc6ec1d",
+        "size_in_bytes": 614
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/utils/__pycache__/sox_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f12e5c0f0e031d863471a7b65a96c246fd68ae089d8401b8e48eaa2b149921aa",
+        "sha256_in_prefix": "f12e5c0f0e031d863471a7b65a96c246fd68ae089d8401b8e48eaa2b149921aa",
+        "size_in_bytes": 3953
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/utils/download.py",
+        "path_type": "hardlink",
+        "sha256": "d8814a0f5aec581144df51d38b2520a44e72ec0261f3f0143dd73e6ed350b8ac",
+        "sha256_in_prefix": "d8814a0f5aec581144df51d38b2520a44e72ec0261f3f0143dd73e6ed350b8ac",
+        "size_in_bytes": 2882
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/utils/ffmpeg_utils.py",
+        "path_type": "hardlink",
+        "sha256": "dc8e9833de5e3723808362be79b132f648c1cc40eadff381aa0817ced3c80dc5",
+        "sha256_in_prefix": "dc8e9833de5e3723808362be79b132f648c1cc40eadff381aa0817ced3c80dc5",
+        "size_in_bytes": 319
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/utils/sox_utils.py",
+        "path_type": "hardlink",
+        "sha256": "5864a3fd17c42e9a25f14d973c0046b008ceef2acf1d2dff3201e4c7ba076105",
+        "sha256_in_prefix": "5864a3fd17c42e9a25f14d973c0046b008ceef2acf1d2dff3201e4c7ba076105",
+        "size_in_bytes": 2421
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchaudio/version.py",
+        "path_type": "hardlink",
+        "sha256": "7f86d7b9123866e3e2854bb59a0d48cac975b8319340adf640fb4a1c173cfe88",
+        "sha256_in_prefix": "7f86d7b9123866e3e2854bb59a0d48cac975b8319340adf640fb4a1c173cfe88",
+        "size_in_bytes": 79
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "697f6cd17007c478445c4d5a910b7be0167470c5038013e16981d01f59426d74",
+        "sha256_in_prefix": "697f6cd17007c478445c4d5a910b7be0167470c5038013e16981d01f59426d74",
+        "size_in_bytes": 111
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "db8a4dd4b2e609e5a8ffb13b9b5e046bca0a90a86bc1d3a6d3aa3bc12c68a16d",
+        "sha256_in_prefix": "db8a4dd4b2e609e5a8ffb13b9b5e046bca0a90a86bc1d3a6d3aa3bc12c68a16d",
+        "size_in_bytes": 307
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/_extension/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ab98e378e852af3aa7d164c4c2bc7ad45af5dda0a36fb2100831ac06a01d1845",
+        "sha256_in_prefix": "ab98e378e852af3aa7d164c4c2bc7ad45af5dda0a36fb2100831ac06a01d1845",
+        "size_in_bytes": 313
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/_extension/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "dea5fc1b60a166e0c0454d116678f3b0268b144d6eb6fcbef3d511177cedf1bf",
+        "sha256_in_prefix": "dea5fc1b60a166e0c0454d116678f3b0268b144d6eb6fcbef3d511177cedf1bf",
+        "size_in_bytes": 590
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/_extension/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "168bb664379521dc84286ed07e3efb03827c24b27d9272c9814f5132811b5cf2",
+        "sha256_in_prefix": "168bb664379521dc84286ed07e3efb03827c24b27d9272c9814f5132811b5cf2",
+        "size_in_bytes": 7569
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/_extension/utils.py",
+        "path_type": "hardlink",
+        "sha256": "92d1342ffcfe445d6a9292d51a0746e031061dad999faba890e026c02ec4befa",
+        "sha256_in_prefix": "92d1342ffcfe445d6a9292d51a0746e031061dad999faba890e026c02ec4befa",
+        "size_in_bytes": 4904
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/io/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c73ed11249327d1840012cd50807e836bb85b40188c7523efaeb0f01adad330c",
+        "sha256_in_prefix": "c73ed11249327d1840012cd50807e836bb85b40188c7523efaeb0f01adad330c",
+        "size_in_bytes": 226
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/io/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bb0a10de77a1c3318437bd517571a5bae891edd0c748fcc18b489291d18066c3",
+        "sha256_in_prefix": "bb0a10de77a1c3318437bd517571a5bae891edd0c748fcc18b489291d18066c3",
+        "size_in_bytes": 405
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/io/__pycache__/_streaming_media_decoder.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "df3ae2ac7306c96e5e20683e22660283e587e52af41dfea4108f6cb4fb57edc4",
+        "sha256_in_prefix": "df3ae2ac7306c96e5e20683e22660283e587e52af41dfea4108f6cb4fb57edc4",
+        "size_in_bytes": 38420
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/io/__pycache__/_streaming_media_encoder.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5f2ec903e615340d211483a365d0107236b84ee14f4952b748319a01d3d60cf8",
+        "sha256_in_prefix": "5f2ec903e615340d211483a365d0107236b84ee14f4952b748319a01d3d60cf8",
+        "size_in_bytes": 22493
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/io/_streaming_media_decoder.py",
+        "path_type": "hardlink",
+        "sha256": "bd2ca5116001fc95ce5bed04d67d330ccdd0dd57f58dcd7e08da5d512b35dd75",
+        "sha256_in_prefix": "bd2ca5116001fc95ce5bed04d67d330ccdd0dd57f58dcd7e08da5d512b35dd75",
+        "size_in_bytes": 34376
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/io/_streaming_media_encoder.py",
+        "path_type": "hardlink",
+        "sha256": "ad24d8987762ed13c9e983e003218985b42f9f899cc4b7a6de7967affa29853b",
+        "sha256_in_prefix": "ad24d8987762ed13c9e983e003218985b42f9f899cc4b7a6de7967affa29853b",
+        "size_in_bytes": 19722
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/lib/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/lib/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f2d524217aba248a373edadb5f9ef440a6167dba39766e5e7b0fa7294b591737",
+        "sha256_in_prefix": "f2d524217aba248a373edadb5f9ef440a6167dba39766e5e7b0fa7294b591737",
+        "size_in_bytes": 159
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/lib/_torio_ffmpeg4.so",
+        "path_type": "hardlink",
+        "sha256": "dd9dbd2697fee4511b174cf991edbb6f9a7eded1a5a7d3747d970aa855842c26",
+        "sha256_in_prefix": "dd9dbd2697fee4511b174cf991edbb6f9a7eded1a5a7d3747d970aa855842c26",
+        "size_in_bytes": 504208
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/lib/_torio_ffmpeg5.so",
+        "path_type": "hardlink",
+        "sha256": "34041e97303a912d7ef68370f8f07fe9cf407a056d806741fff247485f3c9338",
+        "sha256_in_prefix": "34041e97303a912d7ef68370f8f07fe9cf407a056d806741fff247485f3c9338",
+        "size_in_bytes": 504208
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/lib/_torio_ffmpeg6.so",
+        "path_type": "hardlink",
+        "sha256": "7e2d9f1d2da1ceb0a2c9d7722ea9e3d1d7ac29d8b3eaa3b722815323ee7c06e4",
+        "sha256_in_prefix": "7e2d9f1d2da1ceb0a2c9d7722ea9e3d1d7ac29d8b3eaa3b722815323ee7c06e4",
+        "size_in_bytes": 504208
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/lib/libtorio_ffmpeg4.so",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "prefix_placeholder": "/Users/ec2-user/runner/_work/_temp/conda_environment_11479468714/conda-bld/torchaudio_1729826384689/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "sha256": "8c1af28659ccad9a43d7f4739e83b780b37bdb6794b86cfcfb95b66beadac690",
+        "sha256_in_prefix": "150a18db7141cb83936894e00b3960cf0c6c9d84a9f3def826c32f55d562d0d3",
+        "size_in_bytes": 500272
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/lib/libtorio_ffmpeg5.so",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "prefix_placeholder": "/Users/ec2-user/runner/_work/_temp/conda_environment_11479468714/conda-bld/torchaudio_1729826384689/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "sha256": "4e8b76a5042df0b892eaef210079af41cfdbadf36c29dcca037cf7daac34cec6",
+        "sha256_in_prefix": "2b2370995f508f0bd0f2b422a4c544795d11b25ce7e12067930f9ed62784d696",
+        "size_in_bytes": 500272
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/lib/libtorio_ffmpeg6.so",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "prefix_placeholder": "/Users/ec2-user/runner/_work/_temp/conda_environment_11479468714/conda-bld/torchaudio_1729826384689/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehol",
+        "sha256": "30eb57e3efcb2d43ce52d2cff3d976719db05721294c3b9dafb428f139d1e1d4",
+        "sha256_in_prefix": "52086e34eb3bab6c8a378ce2db2fe86d74e51af926fdd1fbde3e402d8c95d320",
+        "size_in_bytes": 500272
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/utils/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "49c1ed9e89edca6443367f6a1080b49deb9ee667c6f36ca107c6f011339bd19e",
+        "sha256_in_prefix": "49c1ed9e89edca6443367f6a1080b49deb9ee667c6f36ca107c6f011339bd19e",
+        "size_in_bytes": 56
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/utils/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d2dcc06e5e9b282346b6481809f1198654faf2d8521b6d03bca2572d9c862160",
+        "sha256_in_prefix": "d2dcc06e5e9b282346b6481809f1198654faf2d8521b6d03bca2572d9c862160",
+        "size_in_bytes": 240
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/utils/__pycache__/ffmpeg_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1e082abb1ceb0a70716d321be80e90e6838e02860fd35e3d330a4917bf9571df",
+        "sha256_in_prefix": "1e082abb1ceb0a70716d321be80e90e6838e02860fd35e3d330a4917bf9571df",
+        "size_in_bytes": 10451
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torio/utils/ffmpeg_utils.py",
+        "path_type": "hardlink",
+        "sha256": "26c3f6a6d8d0004e14ed9fc249ab90287fe4ef6c1dbba9eb04c7cd1e5f692174",
+        "sha256_in_prefix": "26c3f6a6d8d0004e14ed9fc249ab90287fe4ef6c1dbba9eb04c7cd1e5f692174",
+        "size_in_bytes": 8026
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "torchaudio",
+  "sha256": "87e56f84b7a8321d308ed3e2b912133f6e6245f98ff34c25b23727bac09efa57",
+  "size": 5187484,
+  "subdir": "osx-arm64",
+  "timestamp": 1729826661000,
+  "url": "https://conda.anaconda.org/pytorch/osx-arm64/torchaudio-2.5.1-py311_cpu.tar.bz2",
+  "version": "2.5.1"
+}

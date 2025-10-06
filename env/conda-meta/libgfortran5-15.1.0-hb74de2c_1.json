@@ -1,0 +1,87 @@
+{
+  "build": "hb74de2c_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "constrains": [
+    "libgfortran 15.1.0"
+  ],
+  "depends": [
+    "llvm-openmp >=8.0.0"
+  ],
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libgfortran5-15.1.0-hb74de2c_1",
+  "files": [
+    "lib/libgcc_s.1.1.dylib",
+    "lib/libgfortran.5.dylib",
+    "lib/libgfortran.dylib",
+    "lib/libgomp.1.dylib",
+    "lib/libgomp.dylib",
+    "lib/libquadmath.0.dylib",
+    "lib/libquadmath.dylib"
+  ],
+  "fn": "libgfortran5-15.1.0-hb74de2c_1.conda",
+  "license": "GPL-3.0-only WITH GCC-exception-3.1",
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libgfortran5-15.1.0-hb74de2c_1",
+    "type": 1
+  },
+  "md5": "4281bd1c654cb4f5cab6392b3330451f",
+  "name": "libgfortran5",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libgfortran5-15.1.0-hb74de2c_1.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "lib/libgcc_s.1.1.dylib",
+        "path_type": "hardlink",
+        "sha256": "04a5fb925b3b6184eebf0bb6c8c09ca1518ebf3c1dfe054554bb869818026dab",
+        "sha256_in_prefix": "04a5fb925b3b6184eebf0bb6c8c09ca1518ebf3c1dfe054554bb869818026dab",
+        "size_in_bytes": 181936
+      },
+      {
+        "_path": "lib/libgfortran.5.dylib",
+        "path_type": "hardlink",
+        "sha256": "099f6925f9ead9177e60f0a2b2cdca1e955d6cd2f06ec7fcd660bbcfd7e78fcc",
+        "sha256_in_prefix": "099f6925f9ead9177e60f0a2b2cdca1e955d6cd2f06ec7fcd660bbcfd7e78fcc",
+        "size_in_bytes": 2012672
+      },
+      {
+        "_path": "lib/libgfortran.dylib",
+        "path_type": "softlink",
+        "sha256": "099f6925f9ead9177e60f0a2b2cdca1e955d6cd2f06ec7fcd660bbcfd7e78fcc",
+        "size_in_bytes": 2012672
+      },
+      {
+        "_path": "lib/libgomp.1.dylib",
+        "path_type": "softlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "lib/libgomp.dylib",
+        "path_type": "softlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0
+      },
+      {
+        "_path": "lib/libquadmath.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "57bf5b2792a1e7af7ed16d21b584e53de99a3badb41d38f922524d6c6e7f86ad",
+        "sha256_in_prefix": "57bf5b2792a1e7af7ed16d21b584e53de99a3badb41d38f922524d6c6e7f86ad",
+        "size_in_bytes": 304976
+      },
+      {
+        "_path": "lib/libquadmath.dylib",
+        "path_type": "softlink",
+        "sha256": "57bf5b2792a1e7af7ed16d21b584e53de99a3badb41d38f922524d6c6e7f86ad",
+        "size_in_bytes": 304976
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "1f8f5b2fdd0d2559d0f3bade8da8f57e9ee9b54685bd6081c6d6d9a2b0239b41",
+  "size": 759679,
+  "subdir": "osx-arm64",
+  "timestamp": 1756238772000,
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libgfortran5-15.1.0-hb74de2c_1.conda",
+  "version": "15.1.0"
+}

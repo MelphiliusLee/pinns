@@ -1,0 +1,80 @@
+{
+  "build": "h7cfbb63_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "constrains": [
+    "openmp 15.0.7|15.0.7.*"
+  ],
+  "depends": [],
+  "extracted_package_dir": "/opt/anaconda3/pkgs/llvm-openmp-15.0.7-h7cfbb63_0",
+  "files": [
+    "include/omp-tools.h",
+    "include/omp.h",
+    "include/ompt.h",
+    "lib/clang/15.0.7/include/omp.h",
+    "lib/libiomp5.dylib",
+    "lib/libomp.dylib"
+  ],
+  "fn": "llvm-openmp-15.0.7-h7cfbb63_0.conda",
+  "license": "Apache-2.0 WITH LLVM-exception",
+  "link": {
+    "source": "/opt/anaconda3/pkgs/llvm-openmp-15.0.7-h7cfbb63_0",
+    "type": 1
+  },
+  "md5": "358164e15a9320f11b84a53fb8d8e446",
+  "name": "llvm-openmp",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/llvm-openmp-15.0.7-h7cfbb63_0.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "include/omp-tools.h",
+        "path_type": "hardlink",
+        "sha256": "0132e7f08838a2d4c4d257cf0290c7b9d84c695fef90dd70c14a1b7127433c13",
+        "sha256_in_prefix": "0132e7f08838a2d4c4d257cf0290c7b9d84c695fef90dd70c14a1b7127433c13",
+        "size_in_bytes": 49347
+      },
+      {
+        "_path": "include/omp.h",
+        "path_type": "hardlink",
+        "sha256": "f89e27f907b6017cdb65657f2131d4ca2bf79ce797ed2b90c1386a7c91c80f4a",
+        "sha256_in_prefix": "f89e27f907b6017cdb65657f2131d4ca2bf79ce797ed2b90c1386a7c91c80f4a",
+        "size_in_bytes": 23548
+      },
+      {
+        "_path": "include/ompt.h",
+        "path_type": "hardlink",
+        "sha256": "0132e7f08838a2d4c4d257cf0290c7b9d84c695fef90dd70c14a1b7127433c13",
+        "sha256_in_prefix": "0132e7f08838a2d4c4d257cf0290c7b9d84c695fef90dd70c14a1b7127433c13",
+        "size_in_bytes": 49347
+      },
+      {
+        "_path": "lib/clang/15.0.7/include/omp.h",
+        "path_type": "hardlink",
+        "sha256": "f89e27f907b6017cdb65657f2131d4ca2bf79ce797ed2b90c1386a7c91c80f4a",
+        "sha256_in_prefix": "f89e27f907b6017cdb65657f2131d4ca2bf79ce797ed2b90c1386a7c91c80f4a",
+        "size_in_bytes": 23548
+      },
+      {
+        "_path": "lib/libiomp5.dylib",
+        "path_type": "softlink",
+        "sha256": "2558d7ac7b683576df463b3b168ec9b5a6dedfa613d0d148c335ff52b4140922",
+        "size_in_bytes": 778480
+      },
+      {
+        "_path": "lib/libomp.dylib",
+        "path_type": "hardlink",
+        "sha256": "2558d7ac7b683576df463b3b168ec9b5a6dedfa613d0d148c335ff52b4140922",
+        "sha256_in_prefix": "2558d7ac7b683576df463b3b168ec9b5a6dedfa613d0d148c335ff52b4140922",
+        "size_in_bytes": 778480
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "6cc4cf021fc1f06df3b97598bf9583fe7a04fad6a4eef9882558f7932f362bc0",
+  "size": 263326,
+  "subdir": "osx-arm64",
+  "timestamp": 1673584823000,
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/llvm-openmp-15.0.7-h7cfbb63_0.conda",
+  "version": "15.0.7"
+}

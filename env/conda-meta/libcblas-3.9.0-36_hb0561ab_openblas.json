@@ -1,0 +1,51 @@
+{
+  "build": "36_hb0561ab_openblas",
+  "build_number": 36,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "constrains": [
+    "liblapack 3.9.0 36*_openblas",
+    "liblapacke 3.9.0 36*_openblas",
+    "blas 2.136 openblas"
+  ],
+  "depends": [
+    "libblas 3.9.0 36_h51639a9_openblas"
+  ],
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libcblas-3.9.0-36_hb0561ab_openblas",
+  "files": [
+    "lib/libcblas.3.dylib",
+    "lib/libcblas.dylib"
+  ],
+  "fn": "libcblas-3.9.0-36_hb0561ab_openblas.conda",
+  "license": "BSD-3-Clause",
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libcblas-3.9.0-36_hb0561ab_openblas",
+    "type": 1
+  },
+  "md5": "46aefc2fcef5f1f128d0549cb0fad584",
+  "name": "libcblas",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libcblas-3.9.0-36_hb0561ab_openblas.conda",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "lib/libcblas.3.dylib",
+        "path_type": "softlink",
+        "sha256": "c3fa4641b2b694fc99d2040519392fda5903b9ecbfd1c841548c7b887933fc26",
+        "size_in_bytes": 13330768
+      },
+      {
+        "_path": "lib/libcblas.dylib",
+        "path_type": "softlink",
+        "sha256": "c3fa4641b2b694fc99d2040519392fda5903b9ecbfd1c841548c7b887933fc26",
+        "size_in_bytes": 13330768
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "ee8b3386c9fe8668eb9013ffea5c60f7546d0d298931f7ec0637b08d796029de",
+  "size": 17717,
+  "subdir": "osx-arm64",
+  "timestamp": 1758397731000,
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libcblas-3.9.0-36_hb0561ab_openblas.conda",
+  "version": "3.9.0"
+}

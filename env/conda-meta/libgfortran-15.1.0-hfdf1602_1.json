@@ -1,0 +1,31 @@
+{
+  "build": "hfdf1602_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "constrains": [],
+  "depends": [
+    "libgfortran5 15.1.0 hb74de2c_1"
+  ],
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libgfortran-15.1.0-hfdf1602_1",
+  "files": [],
+  "fn": "libgfortran-15.1.0-hfdf1602_1.conda",
+  "license": "GPL-3.0-only WITH GCC-exception-3.1",
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libgfortran-15.1.0-hfdf1602_1",
+    "type": 1
+  },
+  "md5": "c98207b6e2b1a309abab696d229f163e",
+  "name": "libgfortran",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libgfortran-15.1.0-hfdf1602_1.conda",
+  "paths_data": {
+    "paths": [],
+    "paths_version": 1
+  },
+  "requested_spec": "None",
+  "sha256": "981e3fac416e80b007a2798d6c1d4357ebebeb72a039aca1fb3a7effe9dcae86",
+  "size": 134383,
+  "subdir": "osx-arm64",
+  "timestamp": 1756239485000,
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libgfortran-15.1.0-hfdf1602_1.conda",
+  "version": "15.1.0"
+}

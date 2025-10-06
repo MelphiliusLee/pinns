@@ -1,0 +1,13 @@
+prefix=/Users/melphiliuslee/Desktop/Senior!/pinns/env
+exec_prefix=/Users/melphiliuslee/Desktop/Senior!/pinns/env
+libdir=/Users/melphiliuslee/Desktop/Senior!/pinns/env/lib
+includedir=/Users/melphiliuslee/Desktop/Senior!/pinns/env/include
+
+Name: FreeType 2
+URL: https://freetype.org
+Description: A free, high-quality, and portable font engine.
+Version: 26.4.20
+Requires: 
+Libs: -L/Users/melphiliuslee/Desktop/Senior!/pinns/env/lib -lfreetype
+Libs.private: 
+Cflags: -I${includedir}/freetype2

@@ -1,0 +1,3070 @@
+{
+  "build": "py311_cpu",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/pytorch/osx-arm64",
+  "constrains": [
+    "cpuonly"
+  ],
+  "depends": [
+    "libjpeg-turbo",
+    "libpng",
+    "libwebp",
+    "numpy >=1.23.5",
+    "pillow >=5.3.0,!=8.3.*",
+    "python >=3.11,<3.12.0a0",
+    "pytorch 2.5.1",
+    "requests"
+  ],
+  "extracted_package_dir": "/opt/anaconda3/pkgs/torchvision-0.20.1-py311_cpu",
+  "files": [
+    "lib/python3.11/site-packages/torchvision-0.20.1-py3.11.egg-info/PKG-INFO",
+    "lib/python3.11/site-packages/torchvision-0.20.1-py3.11.egg-info/SOURCES.txt",
+    "lib/python3.11/site-packages/torchvision-0.20.1-py3.11.egg-info/dependency_links.txt",
+    "lib/python3.11/site-packages/torchvision-0.20.1-py3.11.egg-info/not-zip-safe",
+    "lib/python3.11/site-packages/torchvision-0.20.1-py3.11.egg-info/requires.txt",
+    "lib/python3.11/site-packages/torchvision-0.20.1-py3.11.egg-info/top_level.txt",
+    "lib/python3.11/site-packages/torchvision/_C.so",
+    "lib/python3.11/site-packages/torchvision/__init__.py",
+    "lib/python3.11/site-packages/torchvision/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/__pycache__/_internally_replaced_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/__pycache__/_meta_registrations.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/__pycache__/_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/__pycache__/extension.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/__pycache__/version.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/_internally_replaced_utils.py",
+    "lib/python3.11/site-packages/torchvision/_meta_registrations.py",
+    "lib/python3.11/site-packages/torchvision/_utils.py",
+    "lib/python3.11/site-packages/torchvision/datasets/__init__.py",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/_optical_flow.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/_stereo_matching.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/caltech.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/celeba.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/cifar.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/cityscapes.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/clevr.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/coco.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/country211.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/dtd.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/eurosat.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/fakedata.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/fer2013.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/fgvc_aircraft.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/flickr.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/flowers102.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/folder.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/food101.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/gtsrb.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/hmdb51.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/imagenet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/imagenette.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/inaturalist.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/kinetics.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/kitti.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/lfw.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/lsun.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/mnist.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/moving_mnist.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/omniglot.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/oxford_iiit_pet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/pcam.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/phototour.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/places365.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/rendered_sst2.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/sbd.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/sbu.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/semeion.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/stanford_cars.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/stl10.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/sun397.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/svhn.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/ucf101.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/usps.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/video_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/vision.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/voc.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/__pycache__/widerface.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/_optical_flow.py",
+    "lib/python3.11/site-packages/torchvision/datasets/_stereo_matching.py",
+    "lib/python3.11/site-packages/torchvision/datasets/caltech.py",
+    "lib/python3.11/site-packages/torchvision/datasets/celeba.py",
+    "lib/python3.11/site-packages/torchvision/datasets/cifar.py",
+    "lib/python3.11/site-packages/torchvision/datasets/cityscapes.py",
+    "lib/python3.11/site-packages/torchvision/datasets/clevr.py",
+    "lib/python3.11/site-packages/torchvision/datasets/coco.py",
+    "lib/python3.11/site-packages/torchvision/datasets/country211.py",
+    "lib/python3.11/site-packages/torchvision/datasets/dtd.py",
+    "lib/python3.11/site-packages/torchvision/datasets/eurosat.py",
+    "lib/python3.11/site-packages/torchvision/datasets/fakedata.py",
+    "lib/python3.11/site-packages/torchvision/datasets/fer2013.py",
+    "lib/python3.11/site-packages/torchvision/datasets/fgvc_aircraft.py",
+    "lib/python3.11/site-packages/torchvision/datasets/flickr.py",
+    "lib/python3.11/site-packages/torchvision/datasets/flowers102.py",
+    "lib/python3.11/site-packages/torchvision/datasets/folder.py",
+    "lib/python3.11/site-packages/torchvision/datasets/food101.py",
+    "lib/python3.11/site-packages/torchvision/datasets/gtsrb.py",
+    "lib/python3.11/site-packages/torchvision/datasets/hmdb51.py",
+    "lib/python3.11/site-packages/torchvision/datasets/imagenet.py",
+    "lib/python3.11/site-packages/torchvision/datasets/imagenette.py",
+    "lib/python3.11/site-packages/torchvision/datasets/inaturalist.py",
+    "lib/python3.11/site-packages/torchvision/datasets/kinetics.py",
+    "lib/python3.11/site-packages/torchvision/datasets/kitti.py",
+    "lib/python3.11/site-packages/torchvision/datasets/lfw.py",
+    "lib/python3.11/site-packages/torchvision/datasets/lsun.py",
+    "lib/python3.11/site-packages/torchvision/datasets/mnist.py",
+    "lib/python3.11/site-packages/torchvision/datasets/moving_mnist.py",
+    "lib/python3.11/site-packages/torchvision/datasets/omniglot.py",
+    "lib/python3.11/site-packages/torchvision/datasets/oxford_iiit_pet.py",
+    "lib/python3.11/site-packages/torchvision/datasets/pcam.py",
+    "lib/python3.11/site-packages/torchvision/datasets/phototour.py",
+    "lib/python3.11/site-packages/torchvision/datasets/places365.py",
+    "lib/python3.11/site-packages/torchvision/datasets/rendered_sst2.py",
+    "lib/python3.11/site-packages/torchvision/datasets/samplers/__init__.py",
+    "lib/python3.11/site-packages/torchvision/datasets/samplers/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/samplers/__pycache__/clip_sampler.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/datasets/samplers/clip_sampler.py",
+    "lib/python3.11/site-packages/torchvision/datasets/sbd.py",
+    "lib/python3.11/site-packages/torchvision/datasets/sbu.py",
+    "lib/python3.11/site-packages/torchvision/datasets/semeion.py",
+    "lib/python3.11/site-packages/torchvision/datasets/stanford_cars.py",
+    "lib/python3.11/site-packages/torchvision/datasets/stl10.py",
+    "lib/python3.11/site-packages/torchvision/datasets/sun397.py",
+    "lib/python3.11/site-packages/torchvision/datasets/svhn.py",
+    "lib/python3.11/site-packages/torchvision/datasets/ucf101.py",
+    "lib/python3.11/site-packages/torchvision/datasets/usps.py",
+    "lib/python3.11/site-packages/torchvision/datasets/utils.py",
+    "lib/python3.11/site-packages/torchvision/datasets/video_utils.py",
+    "lib/python3.11/site-packages/torchvision/datasets/vision.py",
+    "lib/python3.11/site-packages/torchvision/datasets/voc.py",
+    "lib/python3.11/site-packages/torchvision/datasets/widerface.py",
+    "lib/python3.11/site-packages/torchvision/extension.py",
+    "lib/python3.11/site-packages/torchvision/image.so",
+    "lib/python3.11/site-packages/torchvision/io/__init__.py",
+    "lib/python3.11/site-packages/torchvision/io/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/io/__pycache__/_load_gpu_decoder.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/io/__pycache__/_video_opt.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/io/__pycache__/image.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/io/__pycache__/video.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/io/__pycache__/video_reader.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/io/_load_gpu_decoder.py",
+    "lib/python3.11/site-packages/torchvision/io/_video_opt.py",
+    "lib/python3.11/site-packages/torchvision/io/image.py",
+    "lib/python3.11/site-packages/torchvision/io/video.py",
+    "lib/python3.11/site-packages/torchvision/io/video_reader.py",
+    "lib/python3.11/site-packages/torchvision/models/__init__.py",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/_api.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/_meta.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/alexnet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/convnext.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/densenet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/efficientnet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/feature_extraction.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/googlenet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/inception.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/maxvit.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/mnasnet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/mobilenet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/mobilenetv2.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/mobilenetv3.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/regnet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/resnet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/shufflenetv2.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/squeezenet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/swin_transformer.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/vgg.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/__pycache__/vision_transformer.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/_api.py",
+    "lib/python3.11/site-packages/torchvision/models/_meta.py",
+    "lib/python3.11/site-packages/torchvision/models/_utils.py",
+    "lib/python3.11/site-packages/torchvision/models/alexnet.py",
+    "lib/python3.11/site-packages/torchvision/models/convnext.py",
+    "lib/python3.11/site-packages/torchvision/models/densenet.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/__init__.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/anchor_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/backbone_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/faster_rcnn.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/fcos.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/generalized_rcnn.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/image_list.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/keypoint_rcnn.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/mask_rcnn.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/retinanet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/roi_heads.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/rpn.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/ssd.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/ssdlite.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/transform.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/detection/_utils.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/anchor_utils.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/backbone_utils.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/faster_rcnn.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/fcos.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/generalized_rcnn.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/image_list.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/keypoint_rcnn.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/mask_rcnn.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/retinanet.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/roi_heads.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/rpn.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/ssd.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/ssdlite.py",
+    "lib/python3.11/site-packages/torchvision/models/detection/transform.py",
+    "lib/python3.11/site-packages/torchvision/models/efficientnet.py",
+    "lib/python3.11/site-packages/torchvision/models/feature_extraction.py",
+    "lib/python3.11/site-packages/torchvision/models/googlenet.py",
+    "lib/python3.11/site-packages/torchvision/models/inception.py",
+    "lib/python3.11/site-packages/torchvision/models/maxvit.py",
+    "lib/python3.11/site-packages/torchvision/models/mnasnet.py",
+    "lib/python3.11/site-packages/torchvision/models/mobilenet.py",
+    "lib/python3.11/site-packages/torchvision/models/mobilenetv2.py",
+    "lib/python3.11/site-packages/torchvision/models/mobilenetv3.py",
+    "lib/python3.11/site-packages/torchvision/models/optical_flow/__init__.py",
+    "lib/python3.11/site-packages/torchvision/models/optical_flow/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/optical_flow/__pycache__/_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/optical_flow/__pycache__/raft.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/optical_flow/_utils.py",
+    "lib/python3.11/site-packages/torchvision/models/optical_flow/raft.py",
+    "lib/python3.11/site-packages/torchvision/models/quantization/__init__.py",
+    "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/googlenet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/inception.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/mobilenet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/mobilenetv2.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/mobilenetv3.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/resnet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/shufflenetv2.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/quantization/googlenet.py",
+    "lib/python3.11/site-packages/torchvision/models/quantization/inception.py",
+    "lib/python3.11/site-packages/torchvision/models/quantization/mobilenet.py",
+    "lib/python3.11/site-packages/torchvision/models/quantization/mobilenetv2.py",
+    "lib/python3.11/site-packages/torchvision/models/quantization/mobilenetv3.py",
+    "lib/python3.11/site-packages/torchvision/models/quantization/resnet.py",
+    "lib/python3.11/site-packages/torchvision/models/quantization/shufflenetv2.py",
+    "lib/python3.11/site-packages/torchvision/models/quantization/utils.py",
+    "lib/python3.11/site-packages/torchvision/models/regnet.py",
+    "lib/python3.11/site-packages/torchvision/models/resnet.py",
+    "lib/python3.11/site-packages/torchvision/models/segmentation/__init__.py",
+    "lib/python3.11/site-packages/torchvision/models/segmentation/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/segmentation/__pycache__/_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/segmentation/__pycache__/deeplabv3.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/segmentation/__pycache__/fcn.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/segmentation/__pycache__/lraspp.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/segmentation/_utils.py",
+    "lib/python3.11/site-packages/torchvision/models/segmentation/deeplabv3.py",
+    "lib/python3.11/site-packages/torchvision/models/segmentation/fcn.py",
+    "lib/python3.11/site-packages/torchvision/models/segmentation/lraspp.py",
+    "lib/python3.11/site-packages/torchvision/models/shufflenetv2.py",
+    "lib/python3.11/site-packages/torchvision/models/squeezenet.py",
+    "lib/python3.11/site-packages/torchvision/models/swin_transformer.py",
+    "lib/python3.11/site-packages/torchvision/models/vgg.py",
+    "lib/python3.11/site-packages/torchvision/models/video/__init__.py",
+    "lib/python3.11/site-packages/torchvision/models/video/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/video/__pycache__/mvit.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/video/__pycache__/resnet.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/video/__pycache__/s3d.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/video/__pycache__/swin_transformer.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/models/video/mvit.py",
+    "lib/python3.11/site-packages/torchvision/models/video/resnet.py",
+    "lib/python3.11/site-packages/torchvision/models/video/s3d.py",
+    "lib/python3.11/site-packages/torchvision/models/video/swin_transformer.py",
+    "lib/python3.11/site-packages/torchvision/models/vision_transformer.py",
+    "lib/python3.11/site-packages/torchvision/ops/__init__.py",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/_box_convert.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/_register_onnx_ops.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/boxes.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/ciou_loss.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/deform_conv.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/diou_loss.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/drop_block.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/feature_pyramid_network.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/focal_loss.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/giou_loss.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/misc.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/poolers.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/ps_roi_align.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/ps_roi_pool.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/roi_align.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/roi_pool.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/__pycache__/stochastic_depth.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/ops/_box_convert.py",
+    "lib/python3.11/site-packages/torchvision/ops/_register_onnx_ops.py",
+    "lib/python3.11/site-packages/torchvision/ops/_utils.py",
+    "lib/python3.11/site-packages/torchvision/ops/boxes.py",
+    "lib/python3.11/site-packages/torchvision/ops/ciou_loss.py",
+    "lib/python3.11/site-packages/torchvision/ops/deform_conv.py",
+    "lib/python3.11/site-packages/torchvision/ops/diou_loss.py",
+    "lib/python3.11/site-packages/torchvision/ops/drop_block.py",
+    "lib/python3.11/site-packages/torchvision/ops/feature_pyramid_network.py",
+    "lib/python3.11/site-packages/torchvision/ops/focal_loss.py",
+    "lib/python3.11/site-packages/torchvision/ops/giou_loss.py",
+    "lib/python3.11/site-packages/torchvision/ops/misc.py",
+    "lib/python3.11/site-packages/torchvision/ops/poolers.py",
+    "lib/python3.11/site-packages/torchvision/ops/ps_roi_align.py",
+    "lib/python3.11/site-packages/torchvision/ops/ps_roi_pool.py",
+    "lib/python3.11/site-packages/torchvision/ops/roi_align.py",
+    "lib/python3.11/site-packages/torchvision/ops/roi_pool.py",
+    "lib/python3.11/site-packages/torchvision/ops/stochastic_depth.py",
+    "lib/python3.11/site-packages/torchvision/transforms/__init__.py",
+    "lib/python3.11/site-packages/torchvision/transforms/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/__pycache__/_functional_pil.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/__pycache__/_functional_tensor.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/__pycache__/_functional_video.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/__pycache__/_presets.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/__pycache__/_transforms_video.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/__pycache__/autoaugment.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/__pycache__/functional.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/__pycache__/transforms.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/_functional_pil.py",
+    "lib/python3.11/site-packages/torchvision/transforms/_functional_tensor.py",
+    "lib/python3.11/site-packages/torchvision/transforms/_functional_video.py",
+    "lib/python3.11/site-packages/torchvision/transforms/_presets.py",
+    "lib/python3.11/site-packages/torchvision/transforms/_transforms_video.py",
+    "lib/python3.11/site-packages/torchvision/transforms/autoaugment.py",
+    "lib/python3.11/site-packages/torchvision/transforms/functional.py",
+    "lib/python3.11/site-packages/torchvision/transforms/transforms.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__init__.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_augment.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_auto_augment.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_color.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_container.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_deprecated.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_geometry.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_meta.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_misc.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_temporal.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_transform.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_type_conversion.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/_augment.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/_auto_augment.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/_color.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/_container.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/_deprecated.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/_geometry.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/_meta.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/_misc.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/_temporal.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/_transform.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/_type_conversion.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/_utils.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__init__.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_augment.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_color.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_deprecated.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_geometry.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_meta.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_misc.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_temporal.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_type_conversion.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_utils.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_augment.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_color.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_deprecated.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_geometry.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_meta.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_misc.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_temporal.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_type_conversion.py",
+    "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_utils.py",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/__init__.py",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/__init__.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_bounding_boxes.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_dataset_wrapper.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_image.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_mask.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_torch_function_helpers.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_tv_tensor.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_video.cpython-311.pyc",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/_bounding_boxes.py",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/_dataset_wrapper.py",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/_image.py",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/_mask.py",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/_torch_function_helpers.py",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/_tv_tensor.py",
+    "lib/python3.11/site-packages/torchvision/tv_tensors/_video.py",
+    "lib/python3.11/site-packages/torchvision/utils.py",
+    "lib/python3.11/site-packages/torchvision/version.py"
+  ],
+  "fn": "torchvision-0.20.1-py311_cpu.tar.bz2",
+  "license": "BSD",
+  "link": {
+    "source": "/opt/anaconda3/pkgs/torchvision-0.20.1-py311_cpu",
+    "type": 1
+  },
+  "md5": "1a5a09ff81b568f99f6fb364ac6d0cad",
+  "name": "torchvision",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/torchvision-0.20.1-py311_cpu.tar.bz2",
+  "paths_data": {
+    "paths": [
+      {
+        "_path": "lib/python3.11/site-packages/torchvision-0.20.1-py3.11.egg-info/PKG-INFO",
+        "path_type": "hardlink",
+        "sha256": "d536cb8a750bf85d728348ab231e84cf2eaa03bdd20d2a8be7ca89d735d51c3f",
+        "sha256_in_prefix": "d536cb8a750bf85d728348ab231e84cf2eaa03bdd20d2a8be7ca89d735d51c3f",
+        "size_in_bytes": 6050
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision-0.20.1-py3.11.egg-info/SOURCES.txt",
+        "path_type": "hardlink",
+        "sha256": "0d5755338de8b99a3cca1ee2245d77a1acc9da3e8b0295c272912f4d9620ab55",
+        "sha256_in_prefix": "0d5755338de8b99a3cca1ee2245d77a1acc9da3e8b0295c272912f4d9620ab55",
+        "size_in_bytes": 15380
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision-0.20.1-py3.11.egg-info/dependency_links.txt",
+        "path_type": "hardlink",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "sha256_in_prefix": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "size_in_bytes": 1
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision-0.20.1-py3.11.egg-info/not-zip-safe",
+        "path_type": "hardlink",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "sha256_in_prefix": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "size_in_bytes": 1
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision-0.20.1-py3.11.egg-info/requires.txt",
+        "path_type": "hardlink",
+        "sha256": "0212fc9743acd534ba16fcba495bcac83860fe5374da0a97204cb657970cdb6b",
+        "sha256_in_prefix": "0212fc9743acd534ba16fcba495bcac83860fe5374da0a97204cb657970cdb6b",
+        "size_in_bytes": 71
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision-0.20.1-py3.11.egg-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "b9c259a1a96e056f411984f84ee084eb3a1963f26e48fdf4c1b0e1f88469c545",
+        "sha256_in_prefix": "b9c259a1a96e056f411984f84ee084eb3a1963f26e48fdf4c1b0e1f88469c545",
+        "size_in_bytes": 12
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/_C.so",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "prefix_placeholder": "/Users/ec2-user/runner/_work/_temp/conda_environment_11479432494/conda-bld/torchvision_1729685120347/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "sha256": "761173427622809eb87878c923e6fcfd71a0da5b74253d6192e1f69442a9c4e6",
+        "sha256_in_prefix": "dc1b944651a137e4958db3638329274c530ccff310351232dffbe12b108a2d97",
+        "size_in_bytes": 1336720
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ee2c9f4110cf1203db48c42601607329ac1f19709fa91c152f8d95eb53437a73",
+        "sha256_in_prefix": "ee2c9f4110cf1203db48c42601607329ac1f19709fa91c152f8d95eb53437a73",
+        "size_in_bytes": 3534
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e9b5ac5209d0839a64ea614630f77ba5d6b59213152634eb30da91e888825a1e",
+        "sha256_in_prefix": "e9b5ac5209d0839a64ea614630f77ba5d6b59213152634eb30da91e888825a1e",
+        "size_in_bytes": 4508
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/__pycache__/_internally_replaced_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "995f6ac8c69ea5becc7abf9449dbc5bed451f697807a34667adbadd345967464",
+        "sha256_in_prefix": "995f6ac8c69ea5becc7abf9449dbc5bed451f697807a34667adbadd345967464",
+        "size_in_bytes": 2420
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/__pycache__/_meta_registrations.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4a5996e08c2d08d434333f45ff8da9881ab700ee73c7e6542a0dd16f1718d479",
+        "sha256_in_prefix": "4a5996e08c2d08d434333f45ff8da9881ab700ee73c7e6542a0dd16f1718d479",
+        "size_in_bytes": 12485
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/__pycache__/_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ad40389fe400b2a26d32959db406d53a50de93b9c49771a631d9bad79bf320b7",
+        "sha256_in_prefix": "ad40389fe400b2a26d32959db406d53a50de93b9c49771a631d9bad79bf320b7",
+        "size_in_bytes": 2270
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/__pycache__/extension.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8f56945c7868b2163efee074508e8a09aa93a78e4849ee356926acd989413c12",
+        "sha256_in_prefix": "8f56945c7868b2163efee074508e8a09aa93a78e4849ee356926acd989413c12",
+        "size_in_bytes": 4030
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "08491e2b13a1b164df46df80565fb6a4aa3e542bacd39150214d3b9785e87110",
+        "sha256_in_prefix": "08491e2b13a1b164df46df80565fb6a4aa3e542bacd39150214d3b9785e87110",
+        "size_in_bytes": 37832
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/__pycache__/version.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "67e27e960ea8556c20bd6e307b2d3696df451436931f0b4690aa4e4279a146d5",
+        "sha256_in_prefix": "67e27e960ea8556c20bd6e307b2d3696df451436931f0b4690aa4e4279a146d5",
+        "size_in_bytes": 431
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/_internally_replaced_utils.py",
+        "path_type": "hardlink",
+        "sha256": "ebbcd25073a7e89c1d9cc5107211e0a4d2c2b56410f5d245a55fce527f106ffc",
+        "sha256_in_prefix": "ebbcd25073a7e89c1d9cc5107211e0a4d2c2b56410f5d245a55fce527f106ffc",
+        "size_in_bytes": 1389
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/_meta_registrations.py",
+        "path_type": "hardlink",
+        "sha256": "9641065bad5f294ac64a1d22385b19d591ec908b52d4427d3a8d947ccf8ebd0f",
+        "sha256_in_prefix": "9641065bad5f294ac64a1d22385b19d591ec908b52d4427d3a8d947ccf8ebd0f",
+        "size_in_bytes": 7208
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "e9358ad0919a65542ba1f802029e68c7ad7f350136808c21628b8a40c893689f",
+        "sha256_in_prefix": "e9358ad0919a65542ba1f802029e68c7ad7f350136808c21628b8a40c893689f",
+        "size_in_bytes": 934
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0074a85fc2e4588b7b4469490e693ae290ef996aba18287e0fb5f0136977f360",
+        "sha256_in_prefix": "0074a85fc2e4588b7b4469490e693ae290ef996aba18287e0fb5f0136977f360",
+        "size_in_bytes": 3587
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "fe0d3219fafe9a913d131c8e6383ea6e7b93dbc8b2934ecf85b06e6ab621ddf2",
+        "sha256_in_prefix": "fe0d3219fafe9a913d131c8e6383ea6e7b93dbc8b2934ecf85b06e6ab621ddf2",
+        "size_in_bytes": 4382
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/_optical_flow.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e1b095c55b22682cd20f5e10e107138e8e556046a0fbf622477668130c75198d",
+        "sha256_in_prefix": "e1b095c55b22682cd20f5e10e107138e8e556046a0fbf622477668130c75198d",
+        "size_in_bytes": 27763
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/_stereo_matching.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6816bf12a24116a2b4792f1c311cb0569495a0893d6a0e1a2f19e05326d76b90",
+        "sha256_in_prefix": "6816bf12a24116a2b4792f1c311cb0569495a0893d6a0e1a2f19e05326d76b90",
+        "size_in_bytes": 59271
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/caltech.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "93acccc56268b39790bd38d7ac001e881a3e2ecfac38bea6eefdd02c84db5ee2",
+        "sha256_in_prefix": "93acccc56268b39790bd38d7ac001e881a3e2ecfac38bea6eefdd02c84db5ee2",
+        "size_in_bytes": 13508
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/celeba.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "18a2e2369d55880e69aee240b49dd68062a87a9000f2c7ca5cbcf786ed7dbc41",
+        "sha256_in_prefix": "18a2e2369d55880e69aee240b49dd68062a87a9000f2c7ca5cbcf786ed7dbc41",
+        "size_in_bytes": 11965
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/cifar.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ee5d9eb6d5d7d24a1b74ee69ebe6225a80ea1842ea9257b89e6e8140176f2536",
+        "sha256_in_prefix": "ee5d9eb6d5d7d24a1b74ee69ebe6225a80ea1842ea9257b89e6e8140176f2536",
+        "size_in_bytes": 9023
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/cityscapes.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ddbda8c292a89e99efbaeca89222ef26283dcdc188ff317f7a119143616afd10",
+        "sha256_in_prefix": "ddbda8c292a89e99efbaeca89222ef26283dcdc188ff317f7a119143616afd10",
+        "size_in_bytes": 14239
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/clevr.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f589d584e45772081a3dee14decea5bdd3f5e7594b61b260b10e67d127dad9d5",
+        "sha256_in_prefix": "f589d584e45772081a3dee14decea5bdd3f5e7594b61b260b10e67d127dad9d5",
+        "size_in_bytes": 6555
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/coco.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a73492e0337cf615a387942d86d60cfb24e8a8f8197de6368eb5c9ea549e6dd0",
+        "sha256_in_prefix": "a73492e0337cf615a387942d86d60cfb24e8a8f8197de6368eb5c9ea549e6dd0",
+        "size_in_bytes": 7068
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/country211.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "af15b7686e599107b14c3943a9a425d37735b19ec14fffde62d32a9bbac30be8",
+        "sha256_in_prefix": "af15b7686e599107b14c3943a9a425d37735b19ec14fffde62d32a9bbac30be8",
+        "size_in_bytes": 3981
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/dtd.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "981c79c3e811b3faae3e298981f17cb38753164f00f7f496ad87f2c31380d4d9",
+        "sha256_in_prefix": "981c79c3e811b3faae3e298981f17cb38753164f00f7f496ad87f2c31380d4d9",
+        "size_in_bytes": 7191
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/eurosat.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e604f56fb447f0e0b8210d4fcb15eb9286507a4e88da767175aeeec47d69f226",
+        "sha256_in_prefix": "e604f56fb447f0e0b8210d4fcb15eb9286507a4e88da767175aeeec47d69f226",
+        "size_in_bytes": 3981
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/fakedata.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "329ce94a07ff4fd0df1565fdc9bc5648868b7f5fb4388808b9da11ca8fb39dc6",
+        "sha256_in_prefix": "329ce94a07ff4fd0df1565fdc9bc5648868b7f5fb4388808b9da11ca8fb39dc6",
+        "size_in_bytes": 3834
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/fer2013.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f0b965c63c0d196ac2b5270a14a811c307c5ac1d5e12e31d056d3bfe6b18f86b",
+        "sha256_in_prefix": "f0b965c63c0d196ac2b5270a14a811c307c5ac1d5e12e31d056d3bfe6b18f86b",
+        "size_in_bytes": 7634
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/fgvc_aircraft.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d88f725313bd4b3221aea5c78337b058f1663685c9ec5d185230869bb1c64a18",
+        "sha256_in_prefix": "d88f725313bd4b3221aea5c78337b058f1663685c9ec5d185230869bb1c64a18",
+        "size_in_bytes": 7636
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/flickr.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4de54ef7110472fd093a4ddd4f781c9c8362b07f8b47881be42cd383309c03aa",
+        "sha256_in_prefix": "4de54ef7110472fd093a4ddd4f781c9c8362b07f8b47881be42cd383309c03aa",
+        "size_in_bytes": 9350
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/flowers102.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "10a195a0c64db90e99579c1d77d578d413cbdc50038fa2cae2d2c5944dd435ee",
+        "sha256_in_prefix": "10a195a0c64db90e99579c1d77d578d413cbdc50038fa2cae2d2c5944dd435ee",
+        "size_in_bytes": 7236
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/folder.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cb661692afa4741ab42f645d26d2e18044d6a3d11552909bfefb1d6799cb3d98",
+        "sha256_in_prefix": "cb661692afa4741ab42f645d26d2e18044d6a3d11552909bfefb1d6799cb3d98",
+        "size_in_bytes": 17330
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/food101.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a5bb3ee7f89db2fa81edff954251ded71a9268ec506c071e30b415a082ae9910",
+        "sha256_in_prefix": "a5bb3ee7f89db2fa81edff954251ded71a9268ec506c071e30b415a082ae9910",
+        "size_in_bytes": 6948
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/gtsrb.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "fe0e74cf9ee5ebad1ef6152061315c96b1f814073e75f32f2d706273b777f9f0",
+        "sha256_in_prefix": "fe0e74cf9ee5ebad1ef6152061315c96b1f814073e75f32f2d706273b777f9f0",
+        "size_in_bytes": 6021
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/hmdb51.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e7b5e22645343403ef53f4f970ae53459381bc214ffb2cab51002ee23098c7c2",
+        "sha256_in_prefix": "e7b5e22645343403ef53f4f970ae53459381bc214ffb2cab51002ee23098c7c2",
+        "size_in_bytes": 8135
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/imagenet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d893bf9237785615be86c9ae8417e1e308fe440f136a274eee4c5604105e1c49",
+        "sha256_in_prefix": "d893bf9237785615be86c9ae8417e1e308fe440f136a274eee4c5604105e1c49",
+        "size_in_bytes": 16828
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/imagenette.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "818942857fdd244a8c31a5fdba3057ec65787f0f1a464282a1089b4c9de18c35",
+        "sha256_in_prefix": "818942857fdd244a8c31a5fdba3057ec65787f0f1a464282a1089b4c9de18c35",
+        "size_in_bytes": 6999
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/inaturalist.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2f2d5a62d4c0431cc66e6133a8e2d0ed63e67101812b5e8c707adab99ec5000f",
+        "sha256_in_prefix": "2f2d5a62d4c0431cc66e6133a8e2d0ed63e67101812b5e8c707adab99ec5000f",
+        "size_in_bytes": 14297
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/kinetics.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b91f55af568a383df93ef9230729fd4806a3ea1ce92d48b3a657d1619d813ea4",
+        "sha256_in_prefix": "b91f55af568a383df93ef9230729fd4806a3ea1ce92d48b3a657d1619d813ea4",
+        "size_in_bytes": 14698
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/kitti.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1fd2993d8faba6faca9153258aa54a91afed0cbb0ea18ff5cb18777b9c77c63b",
+        "sha256_in_prefix": "1fd2993d8faba6faca9153258aa54a91afed0cbb0ea18ff5cb18777b9c77c63b",
+        "size_in_bytes": 9355
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/lfw.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ee9356762709046f7039c8e2c354be7399ccba82815b4b14748b4ae1820fd199",
+        "sha256_in_prefix": "ee9356762709046f7039c8e2c354be7399ccba82815b4b14748b4ae1820fd199",
+        "size_in_bytes": 18784
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/lsun.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cfe5bb94ce6a24937d67ed6f05868a6077ece2113735a2b075f01f88ffee1c69",
+        "sha256_in_prefix": "cfe5bb94ce6a24937d67ed6f05868a6077ece2113735a2b075f01f88ffee1c69",
+        "size_in_bytes": 10288
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/mnist.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8ed8f9c49639a8ec83c3b60f78ce666ff51d3320c0cf09d6fbd09376f325962c",
+        "sha256_in_prefix": "8ed8f9c49639a8ec83c3b60f78ce666ff51d3320c0cf09d6fbd09376f325962c",
+        "size_in_bytes": 33420
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/moving_mnist.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b3546676fc6d7c7042cf94878665e03e1edba2cb789bc712a2efda3827d81801",
+        "sha256_in_prefix": "b3546676fc6d7c7042cf94878665e03e1edba2cb789bc712a2efda3827d81801",
+        "size_in_bytes": 6009
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/omniglot.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "11d9d4e41b24dbb6ac59f9028c5d436c7e332261e2bb50a367920d1ad95cdf8d",
+        "sha256_in_prefix": "11d9d4e41b24dbb6ac59f9028c5d436c7e332261e2bb50a367920d1ad95cdf8d",
+        "size_in_bytes": 7298
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/oxford_iiit_pet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5c3acb8ef1f6d54d707385c75a61fafa2799c3b22f1b8a8f0db26facbf587758",
+        "sha256_in_prefix": "5c3acb8ef1f6d54d707385c75a61fafa2799c3b22f1b8a8f0db26facbf587758",
+        "size_in_bytes": 9973
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/pcam.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f1f225b0e81986e0abd06ab4289af3504509a95d7fc9a21daac7672a10b74fc7",
+        "sha256_in_prefix": "f1f225b0e81986e0abd06ab4289af3504509a95d7fc9a21daac7672a10b74fc7",
+        "size_in_bytes": 7840
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/phototour.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b31a1833de4bf0ae0f7863dcda319fd021ddce559de8fb3c62f1215c4ee6c5c4",
+        "sha256_in_prefix": "b31a1833de4bf0ae0f7863dcda319fd021ddce559de8fb3c62f1215c4ee6c5c4",
+        "size_in_bytes": 13420
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/places365.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cb371e8175688448565a72758c3387886803fc6e22f2f087c143589b553fb821",
+        "sha256_in_prefix": "cb371e8175688448565a72758c3387886803fc6e22f2f087c143589b553fb821",
+        "size_in_bytes": 12283
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/rendered_sst2.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c65539fbb656439e483a7ef5ce99a71b7c709cf9afc29ffa6c1d01751dee8e54",
+        "sha256_in_prefix": "c65539fbb656439e483a7ef5ce99a71b7c709cf9afc29ffa6c1d01751dee8e54",
+        "size_in_bytes": 5806
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/sbd.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9d05e15d64f165a05fc8cd2b314f0a8e4c9d1d490c9c6d7158acc9f974917c0d",
+        "sha256_in_prefix": "9d05e15d64f165a05fc8cd2b314f0a8e4c9d1d490c9c6d7158acc9f974917c0d",
+        "size_in_bytes": 9502
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/sbu.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3a2516691cf88aee1c2d8f14f8933196a07afa5fecdbe73e03c6eb0985eb108d",
+        "sha256_in_prefix": "3a2516691cf88aee1c2d8f14f8933196a07afa5fecdbe73e03c6eb0985eb108d",
+        "size_in_bytes": 6642
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/semeion.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "82c16c637d82022f1078fb987283d758480af34a8c252e954d91aa6d1d84baad",
+        "sha256_in_prefix": "82c16c637d82022f1078fb987283d758480af34a8c252e954d91aa6d1d84baad",
+        "size_in_bytes": 5147
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/stanford_cars.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "28eba55677108e764670d5c214f2b269102c15fe4fc15e8116aa787db2b6522d",
+        "sha256_in_prefix": "28eba55677108e764670d5c214f2b269102c15fe4fc15e8116aa787db2b6522d",
+        "size_in_bytes": 6886
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/stl10.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6db60791315a7554a245a9a11f46671995788856ef17ec0695a4ca3f5f14acbe",
+        "sha256_in_prefix": "6db60791315a7554a245a9a11f46671995788856ef17ec0695a4ca3f5f14acbe",
+        "size_in_bytes": 11924
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/sun397.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "462ed8eaea512517e43dd5a9238d8161ef89eb45aeed6612d560a91a25848a25",
+        "sha256_in_prefix": "462ed8eaea512517e43dd5a9238d8161ef89eb45aeed6612d560a91a25848a25",
+        "size_in_bytes": 5606
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/svhn.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e717e4793e60d68204f6180422fc528a0cbd5f3935f1e44868334b649557c0b8",
+        "sha256_in_prefix": "e717e4793e60d68204f6180422fc528a0cbd5f3935f1e44868334b649557c0b8",
+        "size_in_bytes": 6659
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/ucf101.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c577c2ce2f76ee8a9cf51480d08d6e280ae857256205ac1e77285146fcd37da1",
+        "sha256_in_prefix": "c577c2ce2f76ee8a9cf51480d08d6e280ae857256205ac1e77285146fcd37da1",
+        "size_in_bytes": 8467
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/usps.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2f4b4a0208146b6e5b3b5ec35c9390d369db22a5627f3439994c08931e73c6e3",
+        "sha256_in_prefix": "2f4b4a0208146b6e5b3b5ec35c9390d369db22a5627f3439994c08931e73c6e3",
+        "size_in_bytes": 6125
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "932a732bda0b3c85e5951cc016af2461f0ecef180b00e400727529eeebeb8907",
+        "sha256_in_prefix": "932a732bda0b3c85e5951cc016af2461f0ecef180b00e400727529eeebeb8907",
+        "size_in_bytes": 27162
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/video_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d8cb40dd309802567ef119fd07de59cd2f30e1ae9e100d8d30776121a4073a93",
+        "sha256_in_prefix": "d8cb40dd309802567ef119fd07de59cd2f30e1ae9e100d8d30776121a4073a93",
+        "size_in_bytes": 22480
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/vision.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a2379a0f6b3ca20b0f836d75a6102c7038c660e7db7b8d789fa3fa97a7ccbcee",
+        "sha256_in_prefix": "a2379a0f6b3ca20b0f836d75a6102c7038c660e7db7b8d789fa3fa97a7ccbcee",
+        "size_in_bytes": 7555
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/voc.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "de6040e78b999738de040fb0c0dd229176e2f8f00cddc81c3f07306189a4ec00",
+        "sha256_in_prefix": "de6040e78b999738de040fb0c0dd229176e2f8f00cddc81c3f07306189a4ec00",
+        "size_in_bytes": 13804
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/__pycache__/widerface.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "76eb56f93a8ed96d1ed9c568b8923eda588c79642ad1cb8b28e3f386d19b78df",
+        "sha256_in_prefix": "76eb56f93a8ed96d1ed9c568b8923eda588c79642ad1cb8b28e3f386d19b78df",
+        "size_in_bytes": 11482
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/_optical_flow.py",
+        "path_type": "hardlink",
+        "sha256": "a119bfeab941a49ca2f5dd8879389e6c7b2c0c45d00ca10a1b0dd9a8d54332b8",
+        "sha256_in_prefix": "a119bfeab941a49ca2f5dd8879389e6c7b2c0c45d00ca10a1b0dd9a8d54332b8",
+        "size_in_bytes": 19697
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/_stereo_matching.py",
+        "path_type": "hardlink",
+        "sha256": "7f5b00926c8a2a616dcafaf0e28b04964311eefba90fc804a7c636ad0e1bb450",
+        "sha256_in_prefix": "7f5b00926c8a2a616dcafaf0e28b04964311eefba90fc804a7c636ad0e1bb450",
+        "size_in_bytes": 49112
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/caltech.py",
+        "path_type": "hardlink",
+        "sha256": "e96f1aaed6d7021a7b96893c2c3871dbc439f8c92ea64c949a67354535c00a74",
+        "sha256_in_prefix": "e96f1aaed6d7021a7b96893c2c3871dbc439f8c92ea64c949a67354535c00a74",
+        "size_in_bytes": 8933
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/celeba.py",
+        "path_type": "hardlink",
+        "sha256": "05f31fa204390e4cdd6d931717ba82ecf312004638a3e8de1104d829d1accde4",
+        "sha256_in_prefix": "05f31fa204390e4cdd6d931717ba82ecf312004638a3e8de1104d829d1accde4",
+        "size_in_bytes": 8470
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/cifar.py",
+        "path_type": "hardlink",
+        "sha256": "9b030104352ed74144d52b21b5041a43ae634addd7787e38ae491a51437f51c1",
+        "sha256_in_prefix": "9b030104352ed74144d52b21b5041a43ae634addd7787e38ae491a51437f51c1",
+        "size_in_bytes": 5850
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/cityscapes.py",
+        "path_type": "hardlink",
+        "sha256": "87ab97f5df3ce86f3aff39b53a4fcdcfcefac00ee80b9d2a0d67d04e7f04aca0",
+        "sha256_in_prefix": "87ab97f5df3ce86f3aff39b53a4fcdcfcefac00ee80b9d2a0d67d04e7f04aca0",
+        "size_in_bytes": 10321
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/clevr.py",
+        "path_type": "hardlink",
+        "sha256": "630d9d4e57a9f84453cc8b0a1cf18bf5c6e517cf261a545ca06a0119a7355d9d",
+        "sha256_in_prefix": "630d9d4e57a9f84453cc8b0a1cf18bf5c6e517cf261a545ca06a0119a7355d9d",
+        "size_in_bytes": 3460
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/coco.py",
+        "path_type": "hardlink",
+        "sha256": "6667e9eb266059c0f15cb0ec85c4e7c4368a0bac6f62c6ac3dc061fe3f44f66e",
+        "sha256_in_prefix": "6667e9eb266059c0f15cb0ec85c4e7c4368a0bac6f62c6ac3dc061fe3f44f66e",
+        "size_in_bytes": 4180
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/country211.py",
+        "path_type": "hardlink",
+        "sha256": "4ff588b28c7a55ee82c661709f1e9b5f72a42f2d71cc109b00505c1aa1d5602f",
+        "sha256_in_prefix": "4ff588b28c7a55ee82c661709f1e9b5f72a42f2d71cc109b00505c1aa1d5602f",
+        "size_in_bytes": 2436
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/dtd.py",
+        "path_type": "hardlink",
+        "sha256": "73a1ad9cd778c63e01084e7618c6979e7f809d99bbca7f5885af08c1be71842a",
+        "sha256_in_prefix": "73a1ad9cd778c63e01084e7618c6979e7f809d99bbca7f5885af08c1be71842a",
+        "size_in_bytes": 4019
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/eurosat.py",
+        "path_type": "hardlink",
+        "sha256": "9ca043958698ba9c2e82145e0c3ed9fc41ff5954eaa92c864418e72239af5149",
+        "sha256_in_prefix": "9ca043958698ba9c2e82145e0c3ed9fc41ff5954eaa92c864418e72239af5149",
+        "size_in_bytes": 2307
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/fakedata.py",
+        "path_type": "hardlink",
+        "sha256": "80a98de95c90cd68e37843e92cfc5bf62e035b05be32d19525f65ff2ec07832a",
+        "sha256_in_prefix": "80a98de95c90cd68e37843e92cfc5bf62e035b05be32d19525f65ff2ec07832a",
+        "size_in_bytes": 2447
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/fer2013.py",
+        "path_type": "hardlink",
+        "sha256": "7ff663dd07f7db1f1ec39759bbc034deea61dc8e0052f9a665a6da2e14d23275",
+        "sha256_in_prefix": "7ff663dd07f7db1f1ec39759bbc034deea61dc8e0052f9a665a6da2e14d23275",
+        "size_in_bytes": 5118
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/fgvc_aircraft.py",
+        "path_type": "hardlink",
+        "sha256": "6393fb4ac60b7970eec72ed51d54f1f53603287968c6dc65c53e0904381bbd78",
+        "sha256_in_prefix": "6393fb4ac60b7970eec72ed51d54f1f53603287968c6dc65c53e0904381bbd78",
+        "size_in_bytes": 4626
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/flickr.py",
+        "path_type": "hardlink",
+        "sha256": "adc6f246561df9dfef456f6a98e3df5f56ca06016ee0d6c5faa96576ab7699c5",
+        "sha256_in_prefix": "adc6f246561df9dfef456f6a98e3df5f56ca06016ee0d6c5faa96576ab7699c5",
+        "size_in_bytes": 5431
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/flowers102.py",
+        "path_type": "hardlink",
+        "sha256": "49d3d742d1c0799e48a1dd31c8ad97abb9f410d03a608a045057d1aa206ed50d",
+        "sha256_in_prefix": "49d3d742d1c0799e48a1dd31c8ad97abb9f410d03a608a045057d1aa206ed50d",
+        "size_in_bytes": 4641
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/folder.py",
+        "path_type": "hardlink",
+        "sha256": "6e1ec9bf404ea61064298c43f81a205167b113d448ac647414b339311db86863",
+        "sha256_in_prefix": "6e1ec9bf404ea61064298c43f81a205167b113d448ac647414b339311db86863",
+        "size_in_bytes": 12919
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/food101.py",
+        "path_type": "hardlink",
+        "sha256": "d6f6db6da848f8ba7dc724b2e5bb274b9d13795f77a2f7ac488a2d6346acb70d",
+        "sha256_in_prefix": "d6f6db6da848f8ba7dc724b2e5bb274b9d13795f77a2f7ac488a2d6346acb70d",
+        "size_in_bytes": 3752
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/gtsrb.py",
+        "path_type": "hardlink",
+        "sha256": "d27e8640818fb8a53bc80d2d4a9880035524b684a1136bf3780d84aa14192be4",
+        "sha256_in_prefix": "d27e8640818fb8a53bc80d2d4a9880035524b684a1136bf3780d84aa14192be4",
+        "size_in_bytes": 3785
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/hmdb51.py",
+        "path_type": "hardlink",
+        "sha256": "942d7a40d1ef6ca912f107e055d841bd2c0dd9e2d115405434bd36d6792f81d7",
+        "sha256_in_prefix": "942d7a40d1ef6ca912f107e055d841bd2c0dd9e2d115405434bd36d6792f81d7",
+        "size_in_bytes": 5971
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/imagenet.py",
+        "path_type": "hardlink",
+        "sha256": "92596684bb143e09bcf2bc30d23f8e6846be8aecc6832bb8f6aea0a61a572e30",
+        "sha256_in_prefix": "92596684bb143e09bcf2bc30d23f8e6846be8aecc6832bb8f6aea0a61a572e30",
+        "size_in_bytes": 8691
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/imagenette.py",
+        "path_type": "hardlink",
+        "sha256": "cf3831d9c5919030abcd7f77a9b86fe1f39d9e0bbc597a534fa33464283f02c1",
+        "sha256_in_prefix": "cf3831d9c5919030abcd7f77a9b86fe1f39d9e0bbc597a534fa33464283f02c1",
+        "size_in_bytes": 4456
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/inaturalist.py",
+        "path_type": "hardlink",
+        "sha256": "f05e37c889d1c38438c808d66a5c2180321892fcc7b5606243f32d0742729f88",
+        "sha256_in_prefix": "f05e37c889d1c38438c808d66a5c2180321892fcc7b5606243f32d0742729f88",
+        "size_in_bytes": 10161
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/kinetics.py",
+        "path_type": "hardlink",
+        "sha256": "2652c4ace528ece41ffe5a7ebd44b6c8db5f3f9bf13208e5fa89cf2e3dad7dfc",
+        "sha256_in_prefix": "2652c4ace528ece41ffe5a7ebd44b6c8db5f3f9bf13208e5fa89cf2e3dad7dfc",
+        "size_in_bytes": 10416
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/kitti.py",
+        "path_type": "hardlink",
+        "sha256": "f2609271635c7b439d1b76fabd6089191dfbd02c9d6cad88cbc5bde837ec9742",
+        "sha256_in_prefix": "f2609271635c7b439d1b76fabd6089191dfbd02c9d6cad88cbc5bde837ec9742",
+        "size_in_bytes": 5637
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/lfw.py",
+        "path_type": "hardlink",
+        "sha256": "edcc222f43e09e74b6776093b1ef0b2f698ea28fdeade9aaa2cc989871138b02",
+        "sha256_in_prefix": "edcc222f43e09e74b6776093b1ef0b2f698ea28fdeade9aaa2cc989871138b02",
+        "size_in_bytes": 10560
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/lsun.py",
+        "path_type": "hardlink",
+        "sha256": "480c33393bb4710afb4dfa3e893d21213f7cea50b03972ac21061c7123c34c18",
+        "sha256_in_prefix": "480c33393bb4710afb4dfa3e893d21213f7cea50b03972ac21061c7123c34c18",
+        "size_in_bytes": 5728
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/mnist.py",
+        "path_type": "hardlink",
+        "sha256": "ca65c60897e9d15dd82ec306c35e4e7ebcbefcdc266ef6979e9d77789ebb1900",
+        "sha256_in_prefix": "ca65c60897e9d15dd82ec306c35e4e7ebcbefcdc266ef6979e9d77789ebb1900",
+        "size_in_bytes": 21718
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/moving_mnist.py",
+        "path_type": "hardlink",
+        "sha256": "eb2093655808956cb67fd6cd96b023a545abc9e2e885a5ae3746d184c740111c",
+        "sha256_in_prefix": "eb2093655808956cb67fd6cd96b023a545abc9e2e885a5ae3746d184c740111c",
+        "size_in_bytes": 3644
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/omniglot.py",
+        "path_type": "hardlink",
+        "sha256": "6f63131b54d5c6addd93601205d1cbbb9bb12c19d3e25a6049eafc93dbae42ae",
+        "sha256_in_prefix": "6f63131b54d5c6addd93601205d1cbbb9bb12c19d3e25a6049eafc93dbae42ae",
+        "size_in_bytes": 4151
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/oxford_iiit_pet.py",
+        "path_type": "hardlink",
+        "sha256": "b7899ed3a0308c38d24c813b7fcd1516e1b121218714fcfa0784a7dee3ab081c",
+        "sha256_in_prefix": "b7899ed3a0308c38d24c813b7fcd1516e1b121218714fcfa0784a7dee3ab081c",
+        "size_in_bytes": 5519
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/pcam.py",
+        "path_type": "hardlink",
+        "sha256": "51bed45ab02e7c8ccb5cdf29e82ba7b7ba2c9c708d4cbfacc43984306ca9ab64",
+        "sha256_in_prefix": "51bed45ab02e7c8ccb5cdf29e82ba7b7ba2c9c708d4cbfacc43984306ca9ab64",
+        "size_in_bytes": 5285
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/phototour.py",
+        "path_type": "hardlink",
+        "sha256": "e128dd83ed5d1e4e4c7b92aef86ef9cd27a4d2fb340aa9294148061742b323ce",
+        "sha256_in_prefix": "e128dd83ed5d1e4e4c7b92aef86ef9cd27a4d2fb340aa9294148061742b323ce",
+        "size_in_bytes": 8037
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/places365.py",
+        "path_type": "hardlink",
+        "sha256": "add92d81f640416b57c29b4c79736c373de6a9fb6668dec3a8ca961f479389c6",
+        "sha256_in_prefix": "add92d81f640416b57c29b4c79736c373de6a9fb6668dec3a8ca961f479389c6",
+        "size_in_bytes": 7259
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/rendered_sst2.py",
+        "path_type": "hardlink",
+        "sha256": "d8d4622f7235843ace74d965b9b750fa043e52769aa9bda62c05c6e3f24be706",
+        "sha256_in_prefix": "d8d4622f7235843ace74d965b9b750fa043e52769aa9bda62c05c6e3f24be706",
+        "size_in_bytes": 3597
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/samplers/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5b566d42918b1ba6a81f2968d6df0f12c1c85685b0b28e5b48593d27329f1fc8",
+        "sha256_in_prefix": "5b566d42918b1ba6a81f2968d6df0f12c1c85685b0b28e5b48593d27329f1fc8",
+        "size_in_bytes": 161
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/samplers/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5e88bd36daec45f903746dd3347002b1c263c40371bda06eb4ea9ce61a18ddf7",
+        "sha256_in_prefix": "5e88bd36daec45f903746dd3347002b1c263c40371bda06eb4ea9ce61a18ddf7",
+        "size_in_bytes": 350
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/samplers/__pycache__/clip_sampler.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cab627ddae3a672f0f38830c160cb75369ae8cebc51688c5728055a9fffaf7c7",
+        "sha256_in_prefix": "cab627ddae3a672f0f38830c160cb75369ae8cebc51688c5728055a9fffaf7c7",
+        "size_in_bytes": 10528
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/samplers/clip_sampler.py",
+        "path_type": "hardlink",
+        "sha256": "d7e9376f14e81a9065a82e3e8b2543820b688c0ef4d4d7e55b49c144b2b6eed4",
+        "sha256_in_prefix": "d7e9376f14e81a9065a82e3e8b2543820b688c0ef4d4d7e55b49c144b2b6eed4",
+        "size_in_bytes": 6244
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/sbd.py",
+        "path_type": "hardlink",
+        "sha256": "069a303043b7fc8c498328ebb4437b5d22c02a5ace3558421abda4257b53233b",
+        "sha256_in_prefix": "069a303043b7fc8c498328ebb4437b5d22c02a5ace3558421abda4257b53233b",
+        "size_in_bytes": 5414
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/sbu.py",
+        "path_type": "hardlink",
+        "sha256": "2c530fa047ae7fbc34001a5ebe7200ba8c674cbfa7d45d72cc156d076cfb9b4f",
+        "sha256_in_prefix": "2c530fa047ae7fbc34001a5ebe7200ba8c674cbfa7d45d72cc156d076cfb9b4f",
+        "size_in_bytes": 4143
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/semeion.py",
+        "path_type": "hardlink",
+        "sha256": "e862bd2d6459830385400eb25717b957b22c6cceb8f87e2c9987cf06ab981a16",
+        "sha256_in_prefix": "e862bd2d6459830385400eb25717b957b22c6cceb8f87e2c9987cf06ab981a16",
+        "size_in_bytes": 3148
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/stanford_cars.py",
+        "path_type": "hardlink",
+        "sha256": "5a098fbcc47e64ea70f88579dd477670dbe79c2d6b1d40e5faca02252cc43f56",
+        "sha256_in_prefix": "5a098fbcc47e64ea70f88579dd477670dbe79c2d6b1d40e5faca02252cc43f56",
+        "size_in_bytes": 4517
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/stl10.py",
+        "path_type": "hardlink",
+        "sha256": "d2b511d1ccc981b8a57c9e7b2fcaafc2c49da2312106cc6d5cb37377110924f7",
+        "sha256_in_prefix": "d2b511d1ccc981b8a57c9e7b2fcaafc2c49da2312106cc6d5cb37377110924f7",
+        "size_in_bytes": 7293
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/sun397.py",
+        "path_type": "hardlink",
+        "sha256": "abfa9f6bfaddc7819492547da081c28100b425429731ced4b9d4eaeb251e24f4",
+        "sha256_in_prefix": "abfa9f6bfaddc7819492547da081c28100b425429731ced4b9d4eaeb251e24f4",
+        "size_in_bytes": 2783
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/svhn.py",
+        "path_type": "hardlink",
+        "sha256": "564f153bbe095146991ef7a3be45890519e693ece9987c2392c3026680435837",
+        "sha256_in_prefix": "564f153bbe095146991ef7a3be45890519e693ece9987c2392c3026680435837",
+        "size_in_bytes": 4828
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/ucf101.py",
+        "path_type": "hardlink",
+        "sha256": "b3bac797baa89d8ecf9e611969cfceda0989508545cf237155bbcc63b218fc8a",
+        "sha256_in_prefix": "b3bac797baa89d8ecf9e611969cfceda0989508545cf237155bbcc63b218fc8a",
+        "size_in_bytes": 5533
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/usps.py",
+        "path_type": "hardlink",
+        "sha256": "ec83fec4d6542503626ee6d2a1d2609e9509942bcd7bea6b77c047b2b6f3491d",
+        "sha256_in_prefix": "ec83fec4d6542503626ee6d2a1d2609e9509942bcd7bea6b77c047b2b6f3491d",
+        "size_in_bytes": 3500
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/utils.py",
+        "path_type": "hardlink",
+        "sha256": "3893ff74aa00335831e8e5128cb427c1100de03445331fa20072c3c4145eb2ba",
+        "sha256_in_prefix": "3893ff74aa00335831e8e5128cb427c1100de03445331fa20072c3c4145eb2ba",
+        "size_in_bytes": 16355
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/video_utils.py",
+        "path_type": "hardlink",
+        "sha256": "d781afcc2462eed6df782ab7d4c37d5cfffaf9b7dec114abbf06af3b854115d9",
+        "sha256_in_prefix": "d781afcc2462eed6df782ab7d4c37d5cfffaf9b7dec114abbf06af3b854115d9",
+        "size_in_bytes": 17213
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/vision.py",
+        "path_type": "hardlink",
+        "sha256": "c7c02e4ea101c300681e6924583e88922f28e4b33169cdb286bcc81410e0a1d1",
+        "sha256_in_prefix": "c7c02e4ea101c300681e6924583e88922f28e4b33169cdb286bcc81410e0a1d1",
+        "size_in_bytes": 4249
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/voc.py",
+        "path_type": "hardlink",
+        "sha256": "2e17506af9fbfa7ab5df37fd1c87e3358c4f0dae5269350381ac837bcb8b7d97",
+        "sha256_in_prefix": "2e17506af9fbfa7ab5df37fd1c87e3358c4f0dae5269350381ac837bcb8b7d97",
+        "size_in_bytes": 8835
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/datasets/widerface.py",
+        "path_type": "hardlink",
+        "sha256": "7fbd31b2f0f3f8f18b500d9e5053fac12a9b680ff0b34104ad43c5be39c9ef01",
+        "sha256_in_prefix": "7fbd31b2f0f3f8f18b500d9e5053fac12a9b680ff0b34104ad43c5be39c9ef01",
+        "size_in_bytes": 8323
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/extension.py",
+        "path_type": "hardlink",
+        "sha256": "6160435117c21574a646f5e2da2120d8bd2169f376f919f26e922687d24052d4",
+        "sha256_in_prefix": "6160435117c21574a646f5e2da2120d8bd2169f376f919f26e922687d24052d4",
+        "size_in_bytes": 3141
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/image.so",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "prefix_placeholder": "/Users/ec2-user/runner/_work/_temp/conda_environment_11479432494/conda-bld/torchvision_1729685120347/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "sha256": "82a5f8cef0d6217e317c95fd72ad0ae4e9a526f4d940929822846f602df2e77a",
+        "sha256_in_prefix": "91369c7f97b701fe0a27efd4480de6cdc222ba3b7325d6ee3eada52af1c4964f",
+        "size_in_bytes": 232048
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/io/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "18cc2366e8a0f8b58fb9f6a60a5c25e44a45ab47c4c5aecc5da6e468c12e687b",
+        "sha256_in_prefix": "18cc2366e8a0f8b58fb9f6a60a5c25e44a45ab47c4c5aecc5da6e468c12e687b",
+        "size_in_bytes": 1625
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/io/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d9d4013207e195a578ca7ebddeb548253f85395c517b749d7ad5ebf58ea69298",
+        "sha256_in_prefix": "d9d4013207e195a578ca7ebddeb548253f85395c517b749d7ad5ebf58ea69298",
+        "size_in_bytes": 1895
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/io/__pycache__/_load_gpu_decoder.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f352222f58ed2153f88089c47d1c0b3ed57c45c329a31d17aea7165054eedd1c",
+        "sha256_in_prefix": "f352222f58ed2153f88089c47d1c0b3ed57c45c329a31d17aea7165054eedd1c",
+        "size_in_bytes": 441
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/io/__pycache__/_video_opt.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "09e601372f6d545348effbc69a40ae70cb62cdf4f6abbfc31fc85471d34cb7ec",
+        "sha256_in_prefix": "09e601372f6d545348effbc69a40ae70cb62cdf4f6abbfc31fc85471d34cb7ec",
+        "size_in_bytes": 23912
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/io/__pycache__/image.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "299c09907f6fa302f8be1e5c35476b6745ec851f1fb35056de221192426b3f60",
+        "sha256_in_prefix": "299c09907f6fa302f8be1e5c35476b6745ec851f1fb35056de221192426b3f60",
+        "size_in_bytes": 24860
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/io/__pycache__/video.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ccc05c7816b20351b8e8a19284aa7c16fe9f4ff74b85de140c8f207f896b25b4",
+        "sha256_in_prefix": "ccc05c7816b20351b8e8a19284aa7c16fe9f4ff74b85de140c8f207f896b25b4",
+        "size_in_bytes": 21771
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/io/__pycache__/video_reader.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8f29a04ca736de629353c45e807e6e9e004c78f758ff3e6afe9175f9178b6dea",
+        "sha256_in_prefix": "8f29a04ca736de629353c45e807e6e9e004c78f758ff3e6afe9175f9178b6dea",
+        "size_in_bytes": 15418
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/io/_load_gpu_decoder.py",
+        "path_type": "hardlink",
+        "sha256": "09cf1e3fadb4a8f0c5734ab6a9df9562d8f1b6c8053e33a083b674e115d1ce25",
+        "sha256_in_prefix": "09cf1e3fadb4a8f0c5734ab6a9df9562d8f1b6c8053e33a083b674e115d1ce25",
+        "size_in_bytes": 178
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/io/_video_opt.py",
+        "path_type": "hardlink",
+        "sha256": "a16d95becd777daf67a296f83adde7fd53623940a7e593cb4271fc5dff3ef358",
+        "sha256_in_prefix": "a16d95becd777daf67a296f83adde7fd53623940a7e593cb4271fc5dff3ef358",
+        "size_in_bytes": 20456
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/io/image.py",
+        "path_type": "hardlink",
+        "sha256": "2a8a31752d8ebf6fe69db20e9d86d2254dd28cf32f634724e8d2886778569de4",
+        "sha256_in_prefix": "2a8a31752d8ebf6fe69db20e9d86d2254dd28cf32f634724e8d2886778569de4",
+        "size_in_bytes": 17714
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/io/video.py",
+        "path_type": "hardlink",
+        "sha256": "00630aaf1cc66f6292b65a1694495889d554beedeb467619c9017ad8c1572a09",
+        "sha256_in_prefix": "00630aaf1cc66f6292b65a1694495889d554beedeb467619c9017ad8c1572a09",
+        "size_in_bytes": 16779
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/io/video_reader.py",
+        "path_type": "hardlink",
+        "sha256": "788d3dc75bee52c6ed2faae7c9e8aff3de32f0403d6df7496a4575cd663306d4",
+        "sha256_in_prefix": "788d3dc75bee52c6ed2faae7c9e8aff3de32f0403d6df7496a4575cd663306d4",
+        "size_in_bytes": 11689
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "03c1903c4d5b977a141e9b83f4d0f9dc3579e7b20f638e39f4534b5bab155c62",
+        "sha256_in_prefix": "03c1903c4d5b977a141e9b83f4d0f9dc3579e7b20f638e39f4534b5bab155c62",
+        "size_in_bytes": 865
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9fdf1f85acf27db2be8cf9b82754acf6c41d7cd0462ee2663e1bbed520e8db9c",
+        "sha256_in_prefix": "9fdf1f85acf27db2be8cf9b82754acf6c41d7cd0462ee2663e1bbed520e8db9c",
+        "size_in_bytes": 1060
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/_api.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7a0d3c1fbbfc2c2c0a803c69ca20ed7ac8e4b8c93e5a64832431fa1eeeadb54c",
+        "sha256_in_prefix": "7a0d3c1fbbfc2c2c0a803c69ca20ed7ac8e4b8c93e5a64832431fa1eeeadb54c",
+        "size_in_bytes": 14174
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/_meta.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2d43ce82c8e731c310e1bc703f45424d928e784193ca12fd473d0634baab01b6",
+        "sha256_in_prefix": "2d43ce82c8e731c310e1bc703f45424d928e784193ca12fd473d0634baab01b6",
+        "size_in_bytes": 19528
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "726635b270099a212a7b4afb4e1b60c7ca34371d5ab82af52e0cc14ed08f1cef",
+        "sha256_in_prefix": "726635b270099a212a7b4afb4e1b60c7ca34371d5ab82af52e0cc14ed08f1cef",
+        "size_in_bytes": 14202
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/alexnet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f631a7cf36e3cc9b592151a6d0170601a9a4e0f5e9e8d816081acb86dd1a0604",
+        "sha256_in_prefix": "f631a7cf36e3cc9b592151a6d0170601a9a4e0f5e9e8d816081acb86dd1a0604",
+        "size_in_bytes": 6791
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/convnext.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8e0124a1d0b109734e96ff9d1b2867e31ddd2e1f9692d352f3521122580a9eb7",
+        "sha256_in_prefix": "8e0124a1d0b109734e96ff9d1b2867e31ddd2e1f9692d352f3521122580a9eb7",
+        "size_in_bytes": 20431
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/densenet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9358c0463cced06d1f483c41bb37d4f9b5ebb1753f6999b97afa440a9590cd30",
+        "sha256_in_prefix": "9358c0463cced06d1f483c41bb37d4f9b5ebb1753f6999b97afa440a9590cd30",
+        "size_in_bytes": 22615
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/efficientnet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3e52bef5cef9ec9ae306d6816d0f34d196c05809b5111771e7e800d0b637cdcf",
+        "sha256_in_prefix": "3e52bef5cef9ec9ae306d6816d0f34d196c05809b5111771e7e800d0b637cdcf",
+        "size_in_bytes": 45041
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/feature_extraction.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0200cfb223f092675c9b7736d3e25b4cfa3688dcd039066faf1c8751748b578b",
+        "sha256_in_prefix": "0200cfb223f092675c9b7736d3e25b4cfa3688dcd039066faf1c8751748b578b",
+        "size_in_bytes": 31248
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/googlenet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "edf01b12cce145ae8df7d606d0d2cc1bb309c2ed389855354c18827aac920fbf",
+        "sha256_in_prefix": "edf01b12cce145ae8df7d606d0d2cc1bb309c2ed389855354c18827aac920fbf",
+        "size_in_bytes": 18487
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/inception.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "064fc799ece6d5f38502284560c048c597f8e1a48f7e217a23302d23b550686d",
+        "sha256_in_prefix": "064fc799ece6d5f38502284560c048c597f8e1a48f7e217a23302d23b550686d",
+        "size_in_bytes": 27913
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/maxvit.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "69a2028bbb37d2805e5f79325837d7fb21f1dc7dce1374e07dbe82561bbfc8f6",
+        "sha256_in_prefix": "69a2028bbb37d2805e5f79325837d7fb21f1dc7dce1374e07dbe82561bbfc8f6",
+        "size_in_bytes": 38882
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/mnasnet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a432dbec6731d62b4e186b78298eb27de74ce7a417c7155cd6a5e02f17b76512",
+        "sha256_in_prefix": "a432dbec6731d62b4e186b78298eb27de74ce7a417c7155cd6a5e02f17b76512",
+        "size_in_bytes": 21862
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/mobilenet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "472ab610c2e0605e2e2136933bc12ee5ed11bac50f8188e7648f43cf32fd91d3",
+        "sha256_in_prefix": "472ab610c2e0605e2e2136933bc12ee5ed11bac50f8188e7648f43cf32fd91d3",
+        "size_in_bytes": 350
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/mobilenetv2.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "90a48e55acdec1d4abbbca2ce7e5d3b46a045bacee56fa0f301a17552f74f2d9",
+        "sha256_in_prefix": "90a48e55acdec1d4abbbca2ce7e5d3b46a045bacee56fa0f301a17552f74f2d9",
+        "size_in_bytes": 12324
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/mobilenetv3.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f8a6d9a3fe643be17879aaed329d27e631c75e5f830bc29f3354ab376fb6f9db",
+        "sha256_in_prefix": "f8a6d9a3fe643be17879aaed329d27e631c75e5f830bc29f3354ab376fb6f9db",
+        "size_in_bytes": 19578
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/regnet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b379f1ebc9639086abcb4dc9fd630e42b8fe55dfb2b1781c1d74923cae713e39",
+        "sha256_in_prefix": "b379f1ebc9639086abcb4dc9fd630e42b8fe55dfb2b1781c1d74923cae713e39",
+        "size_in_bytes": 57172
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/resnet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0b85006040deaaf84c3dc6b98871c2ec4777cf5169fabb8cd4eeeb77d71a8e3b",
+        "sha256_in_prefix": "0b85006040deaaf84c3dc6b98871c2ec4777cf5169fabb8cd4eeeb77d71a8e3b",
+        "size_in_bytes": 39376
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/shufflenetv2.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6f448efe944c9f4412e464465ab2c3f44ca685a01cb5ed593d1a49b125d1ad72",
+        "sha256_in_prefix": "6f448efe944c9f4412e464465ab2c3f44ca685a01cb5ed593d1a49b125d1ad72",
+        "size_in_bytes": 18979
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/squeezenet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "663de604af45438fab112f30b08717caf5807ada5d9aa2392a3c89a3869b3a91",
+        "sha256_in_prefix": "663de604af45438fab112f30b08717caf5807ada5d9aa2392a3c89a3869b3a91",
+        "size_in_bytes": 12069
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/swin_transformer.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "38a6f8be5aae18d2f064f8ea8912ed35f6b53e0ca05e70c0f99d08424b134f26",
+        "sha256_in_prefix": "38a6f8be5aae18d2f064f8ea8912ed35f6b53e0ca05e70c0f99d08424b134f26",
+        "size_in_bytes": 48946
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/vgg.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "03fc55389f7b16f5cf6c30fee8f676d7ec367b74d7ff76e4f3bbb5848050b128",
+        "sha256_in_prefix": "03fc55389f7b16f5cf6c30fee8f676d7ec367b74d7ff76e4f3bbb5848050b128",
+        "size_in_bytes": 22457
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/__pycache__/vision_transformer.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "17e7a91a539104109487eb2a1f9e604435d317eb26cfdb0f9791190e3dfb975f",
+        "sha256_in_prefix": "17e7a91a539104109487eb2a1f9e604435d317eb26cfdb0f9791190e3dfb975f",
+        "size_in_bytes": 33402
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/_api.py",
+        "path_type": "hardlink",
+        "sha256": "b882099f15f5cd830da5dbc9d21692ab5e7f5e547542d78564161501db4485e8",
+        "sha256_in_prefix": "b882099f15f5cd830da5dbc9d21692ab5e7f5e547542d78564161501db4485e8",
+        "size_in_bytes": 10054
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/_meta.py",
+        "path_type": "hardlink",
+        "sha256": "7eaa5e401b1ff441186e602943c4342cac8cf7f505c238ab7882399b00dbc096",
+        "sha256_in_prefix": "7eaa5e401b1ff441186e602943c4342cac8cf7f505c238ab7882399b00dbc096",
+        "size_in_bytes": 28875
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "4bcb830fb99a35e7f2f9f116ea6a73f1d154ebc69c2b51f137492dd6aa64903a",
+        "sha256_in_prefix": "4bcb830fb99a35e7f2f9f116ea6a73f1d154ebc69c2b51f137492dd6aa64903a",
+        "size_in_bytes": 10893
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/alexnet.py",
+        "path_type": "hardlink",
+        "sha256": "76f0592d51fad133931c234d9168344c52edb89e46861ff15cdef7af7572ab9f",
+        "sha256_in_prefix": "76f0592d51fad133931c234d9168344c52edb89e46861ff15cdef7af7572ab9f",
+        "size_in_bytes": 4488
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/convnext.py",
+        "path_type": "hardlink",
+        "sha256": "b4fef7b47faeb3a87629275570fca9117f48ce4e65b2bf362ac193d799a3e0d1",
+        "sha256_in_prefix": "b4fef7b47faeb3a87629275570fca9117f48ce4e65b2bf362ac193d799a3e0d1",
+        "size_in_bytes": 15326
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/densenet.py",
+        "path_type": "hardlink",
+        "sha256": "39912c1c9c3bea4392446e132a12f2ee53c6b06122c72ea59479290bcb2748ea",
+        "sha256_in_prefix": "39912c1c9c3bea4392446e132a12f2ee53c6b06122c72ea59479290bcb2748ea",
+        "size_in_bytes": 16825
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "270626fdf4c63bf15e460e1e4ce40bc103d9f650bd8e1799f90128260a8a4e38",
+        "sha256_in_prefix": "270626fdf4c63bf15e460e1e4ce40bc103d9f650bd8e1799f90128260a8a4e38",
+        "size_in_bytes": 168
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9ddb83318122ed23aaff92356957b9fa4cc5626936686fd0e0861c2dde0b3e96",
+        "sha256_in_prefix": "9ddb83318122ed23aaff92356957b9fa4cc5626936686fd0e0861c2dde0b3e96",
+        "size_in_bytes": 391
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bdbce1b56fd003ba7e79f32f935e3b603838125ec7c8be19ec933478a7a85383",
+        "sha256_in_prefix": "bdbce1b56fd003ba7e79f32f935e3b603838125ec7c8be19ec933478a7a85383",
+        "size_in_bytes": 28303
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/anchor_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cefdfbe9ec6660772f8aad8d0aac3da75666c66878e7f3e2d52c18cc97b45e8c",
+        "sha256_in_prefix": "cefdfbe9ec6660772f8aad8d0aac3da75666c66878e7f3e2d52c18cc97b45e8c",
+        "size_in_bytes": 18442
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/backbone_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4549109b6ca3ae10c1dd32bbbd5f6ad76b5c75db2fa1744cbfa08152323be31c",
+        "sha256_in_prefix": "4549109b6ca3ae10c1dd32bbbd5f6ad76b5c75db2fa1744cbfa08152323be31c",
+        "size_in_bytes": 13879
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/faster_rcnn.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "92e1b8c1bb16e58a246810b9ed394580c9b869e728feb5224bc0d38bd6eec3da",
+        "sha256_in_prefix": "92e1b8c1bb16e58a246810b9ed394580c9b869e728feb5224bc0d38bd6eec3da",
+        "size_in_bytes": 39074
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/fcos.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2be385f49e0ab8551b9a7d987f048d2edc2ca9ecbbff3fc42f96d090c98765a6",
+        "sha256_in_prefix": "2be385f49e0ab8551b9a7d987f048d2edc2ca9ecbbff3fc42f96d090c98765a6",
+        "size_in_bytes": 42601
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/generalized_rcnn.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c84d35a8ca6ff7bc58bef1e890bfb843a169a2ba877e11367c91b02c8ff294fc",
+        "sha256_in_prefix": "c84d35a8ca6ff7bc58bef1e890bfb843a169a2ba877e11367c91b02c8ff294fc",
+        "size_in_bytes": 6262
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/image_list.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8557b0adc6136120a30aac714a6c781e3eb80926db7e1167c3a46c097c03b4f2",
+        "sha256_in_prefix": "8557b0adc6136120a30aac714a6c781e3eb80926db7e1167c3a46c097c03b4f2",
+        "size_in_bytes": 1622
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/keypoint_rcnn.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "ef0ab45d321a7b0de4145fde5c95a76e925dc0921cf36a2ee5427099dd219c0c",
+        "sha256_in_prefix": "ef0ab45d321a7b0de4145fde5c95a76e925dc0921cf36a2ee5427099dd219c0c",
+        "size_in_bytes": 23563
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/mask_rcnn.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "92d6cac3c54a92eccd568d7835064403984b34a3c38e8fb3c13e5564067eae60",
+        "sha256_in_prefix": "92d6cac3c54a92eccd568d7835064403984b34a3c38e8fb3c13e5564067eae60",
+        "size_in_bytes": 28009
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/retinanet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "84b90154520616668caef9ef1d086043351dd8d61ee58900a12a2d3bd94dbaee",
+        "sha256_in_prefix": "84b90154520616668caef9ef1d086043351dd8d61ee58900a12a2d3bd94dbaee",
+        "size_in_bytes": 42630
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/roi_heads.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "859e7c77a87f0cdabb7276aeb9fa6ded01bcb2d64b45edaa51422aa89b5a546e",
+        "sha256_in_prefix": "859e7c77a87f0cdabb7276aeb9fa6ded01bcb2d64b45edaa51422aa89b5a546e",
+        "size_in_bytes": 45621
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/rpn.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a850b85905c561c3b1d6628d738160085a37114ed18da2d6fabd7209bc22f551",
+        "sha256_in_prefix": "a850b85905c561c3b1d6628d738160085a37114ed18da2d6fabd7209bc22f551",
+        "size_in_bytes": 20109
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/ssd.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "50ad47b11311ec3dff7dfc173d2b8d174127f9fb555273582f4b56c887dffe1c",
+        "sha256_in_prefix": "50ad47b11311ec3dff7dfc173d2b8d174127f9fb555273582f4b56c887dffe1c",
+        "size_in_bytes": 37170
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/ssdlite.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0215953feccd532fc89df335e0dbda30aad44dcffabbcbac6005d30a03dfd3b0",
+        "sha256_in_prefix": "0215953feccd532fc89df335e0dbda30aad44dcffabbcbac6005d30a03dfd3b0",
+        "size_in_bytes": 18167
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/__pycache__/transform.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "bf0bf3ddf80c4a9366400c296e445e9033d7faf1cc007131fb476401840e43ba",
+        "sha256_in_prefix": "bf0bf3ddf80c4a9366400c296e445e9033d7faf1cc007131fb476401840e43ba",
+        "size_in_bytes": 19575
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "db2dc5438179c9784533b5485a6bbfef41692a0663c5d4ffb9c7f36308b76544",
+        "sha256_in_prefix": "db2dc5438179c9784533b5485a6bbfef41692a0663c5d4ffb9c7f36308b76544",
+        "size_in_bytes": 22127
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/anchor_utils.py",
+        "path_type": "hardlink",
+        "sha256": "f08c75569de2da48091abe9eb227b7af0d3fc808edad44af2d754a3daa19790a",
+        "sha256_in_prefix": "f08c75569de2da48091abe9eb227b7af0d3fc808edad44af2d754a3daa19790a",
+        "size_in_bytes": 11859
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/backbone_utils.py",
+        "path_type": "hardlink",
+        "sha256": "e05cb3a1c47a612edc1b92094cc4700b8e2dba96d740303f46effcaaa6a3bb62",
+        "sha256_in_prefix": "e05cb3a1c47a612edc1b92094cc4700b8e2dba96d740303f46effcaaa6a3bb62",
+        "size_in_bytes": 10548
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/faster_rcnn.py",
+        "path_type": "hardlink",
+        "sha256": "f039de80b2999ebf10fb3af3193effa5e21cfe4fd1d6ad628c31f99f53f78101",
+        "sha256_in_prefix": "f039de80b2999ebf10fb3af3193effa5e21cfe4fd1d6ad628c31f99f53f78101",
+        "size_in_bytes": 36979
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/fcos.py",
+        "path_type": "hardlink",
+        "sha256": "f2bf0c6b2bd431e4ca7c3a336b81f2ebb0a18118252f3046e984b9a8d7bce2c3",
+        "sha256_in_prefix": "f2bf0c6b2bd431e4ca7c3a336b81f2ebb0a18118252f3046e984b9a8d7bce2c3",
+        "size_in_bytes": 34235
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/generalized_rcnn.py",
+        "path_type": "hardlink",
+        "sha256": "e3e0e9f15c7e4a30c3499ed3b19d75ae692f107df7e9a2ee48e944457890edfb",
+        "sha256_in_prefix": "e3e0e9f15c7e4a30c3499ed3b19d75ae692f107df7e9a2ee48e944457890edfb",
+        "size_in_bytes": 4743
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/image_list.py",
+        "path_type": "hardlink",
+        "sha256": "494277c4c9fed7173a8af61950d21d581877447f710fc12d09da6c5e73c8fe23",
+        "sha256_in_prefix": "494277c4c9fed7173a8af61950d21d581877447f710fc12d09da6c5e73c8fe23",
+        "size_in_bytes": 783
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/keypoint_rcnn.py",
+        "path_type": "hardlink",
+        "sha256": "e07c7046ba7c9497ddca2f0adde06ae2fb2d6d1acbf1b65cd87861fa95478ec2",
+        "sha256_in_prefix": "e07c7046ba7c9497ddca2f0adde06ae2fb2d6d1acbf1b65cd87861fa95478ec2",
+        "size_in_bytes": 21947
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/mask_rcnn.py",
+        "path_type": "hardlink",
+        "sha256": "5f51904b7d78a8ecb8b820a9ecc3df1fa5b5d88c9d4705beb430a60a70751468",
+        "sha256_in_prefix": "5f51904b7d78a8ecb8b820a9ecc3df1fa5b5d88c9d4705beb430a60a70751468",
+        "size_in_bytes": 26713
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/retinanet.py",
+        "path_type": "hardlink",
+        "sha256": "d7b43445daaaba00121150c625fafc9420fad738c4a83e57c70419026654676e",
+        "sha256_in_prefix": "d7b43445daaaba00121150c625fafc9420fad738c4a83e57c70419026654676e",
+        "size_in_bytes": 37300
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/roi_heads.py",
+        "path_type": "hardlink",
+        "sha256": "521f7de74c5950499e8f00f6a514612afa8d5746d8fc6d8e9bcc860b611d0c38",
+        "sha256_in_prefix": "521f7de74c5950499e8f00f6a514612afa8d5746d8fc6d8e9bcc860b611d0c38",
+        "size_in_bytes": 33822
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/rpn.py",
+        "path_type": "hardlink",
+        "sha256": "ee36ea3e92de9671826f9167fa6b945de645f444369e1139af668d02e47d5743",
+        "sha256_in_prefix": "ee36ea3e92de9671826f9167fa6b945de645f444369e1139af668d02e47d5743",
+        "size_in_bytes": 15838
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/ssd.py",
+        "path_type": "hardlink",
+        "sha256": "b5bb2055b443dfa5ab8e4644078c62d5fbce5d3eb6af2d29f06fd277e8f90ab6",
+        "sha256_in_prefix": "b5bb2055b443dfa5ab8e4644078c62d5fbce5d3eb6af2d29f06fd277e8f90ab6",
+        "size_in_bytes": 28979
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/ssdlite.py",
+        "path_type": "hardlink",
+        "sha256": "f27c8451838d5187b7d7d26981ebca11f8ebfc5c42803354f203b27ee6772f77",
+        "sha256_in_prefix": "f27c8451838d5187b7d7d26981ebca11f8ebfc5c42803354f203b27ee6772f77",
+        "size_in_bytes": 13219
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/detection/transform.py",
+        "path_type": "hardlink",
+        "sha256": "31ad020ef2c23259373314b76ac5dc0f1ad2a2c44b69c68ba62f93df82d79b50",
+        "sha256_in_prefix": "31ad020ef2c23259373314b76ac5dc0f1ad2a2c44b69c68ba62f93df82d79b50",
+        "size_in_bytes": 12189
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/efficientnet.py",
+        "path_type": "hardlink",
+        "sha256": "e2ac9ea17918185c94b010edf13ca00d8c9c30cb75ce11b007f9783e6a0fbf88",
+        "sha256_in_prefix": "e2ac9ea17918185c94b010edf13ca00d8c9c30cb75ce11b007f9783e6a0fbf88",
+        "size_in_bytes": 43090
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/feature_extraction.py",
+        "path_type": "hardlink",
+        "sha256": "443e016bfe853ca455059b35228dde6c0d4ffa2652ed3edf9716393163cf96fe",
+        "sha256_in_prefix": "443e016bfe853ca455059b35228dde6c0d4ffa2652ed3edf9716393163cf96fe",
+        "size_in_bytes": 26339
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/googlenet.py",
+        "path_type": "hardlink",
+        "sha256": "9e2ed5952256dbfcc6d00771c79e9fb8de6de3223abd138102e02ed3af95e1fd",
+        "sha256_in_prefix": "9e2ed5952256dbfcc6d00771c79e9fb8de6de3223abd138102e02ed3af95e1fd",
+        "size_in_bytes": 12806
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/inception.py",
+        "path_type": "hardlink",
+        "sha256": "89facb12bcce546faf97040e3172d7e723207291f1090435ecbed669c9f94214",
+        "sha256_in_prefix": "89facb12bcce546faf97040e3172d7e723207291f1090435ecbed669c9f94214",
+        "size_in_bytes": 18851
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/maxvit.py",
+        "path_type": "hardlink",
+        "sha256": "ffc2fc806e686f60c26496e29f2f353f57c100c98e70e29b4e781c90fcbcc531",
+        "sha256_in_prefix": "ffc2fc806e686f60c26496e29f2f353f57c100c98e70e29b4e781c90fcbcc531",
+        "size_in_bytes": 32053
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/mnasnet.py",
+        "path_type": "hardlink",
+        "sha256": "87d8d8d53ba96828598fd9219d7c9afe5e0ed5ec545a158e3829a124208898a7",
+        "sha256_in_prefix": "87d8d8d53ba96828598fd9219d7c9afe5e0ed5ec545a158e3829a124208898a7",
+        "size_in_bytes": 17574
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/mobilenet.py",
+        "path_type": "hardlink",
+        "sha256": "952455c70d932f72c507009a76fcaf1fa9f71b3a944e72b6fab857dcc3a04abb",
+        "sha256_in_prefix": "952455c70d932f72c507009a76fcaf1fa9f71b3a944e72b6fab857dcc3a04abb",
+        "size_in_bytes": 211
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/mobilenetv2.py",
+        "path_type": "hardlink",
+        "sha256": "bfd711040a7bfc2ff9d091648c667496ebee878e680988189f7ee9706d942fca",
+        "sha256_in_prefix": "bfd711040a7bfc2ff9d091648c667496ebee878e680988189f7ee9706d942fca",
+        "size_in_bytes": 9710
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/mobilenetv3.py",
+        "path_type": "hardlink",
+        "sha256": "f97937da6fd6767f9aa7cc022f84e5ef08e244e2300f085ab089d84ccc303ab1",
+        "sha256_in_prefix": "f97937da6fd6767f9aa7cc022f84e5ef08e244e2300f085ab089d84ccc303ab1",
+        "size_in_bytes": 16279
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/optical_flow/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d334653164090a316aa1469f5175603bcf7ecfb7a6eed002a3d13c8474aaf514",
+        "sha256_in_prefix": "d334653164090a316aa1469f5175603bcf7ecfb7a6eed002a3d13c8474aaf514",
+        "size_in_bytes": 20
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/optical_flow/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "75df13178719d10e3e4f768b1922ce22799491fef15341a412592250678e1211",
+        "sha256_in_prefix": "75df13178719d10e3e4f768b1922ce22799491fef15341a412592250678e1211",
+        "size_in_bytes": 210
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/optical_flow/__pycache__/_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "91b41f5f05ad5c73b7ddfd0f3e66403e5e5ab1244f634905b49b0974b8a0f697",
+        "sha256_in_prefix": "91b41f5f05ad5c73b7ddfd0f3e66403e5e5ab1244f634905b49b0974b8a0f697",
+        "size_in_bytes": 3566
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/optical_flow/__pycache__/raft.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "033d9098ebddec96e5d14ab1d967c9674a8bb3088d9ce6b32d43f2399836bc95",
+        "sha256_in_prefix": "033d9098ebddec96e5d14ab1d967c9674a8bb3088d9ce6b32d43f2399836bc95",
+        "size_in_bytes": 44364
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/optical_flow/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "bfeb5027362662e92b0f5b10004fb98f98f1caf0a89b017551d1a4cf9b554cbc",
+        "sha256_in_prefix": "bfeb5027362662e92b0f5b10004fb98f98f1caf0a89b017551d1a4cf9b554cbc",
+        "size_in_bytes": 2077
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/optical_flow/raft.py",
+        "path_type": "hardlink",
+        "sha256": "16948b3d78acba0bb9473a7f0f95c2af4dfbb2705aa4c2747433ebc3d73708d9",
+        "sha256_in_prefix": "16948b3d78acba0bb9473a7f0f95c2af4dfbb2705aa4c2747433ebc3d73708d9",
+        "size_in_bytes": 39995
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "82a14cef32385141ca2810c902e9a8cce9fbc4f2f426dbf2352f048f3e905e9d",
+        "sha256_in_prefix": "82a14cef32385141ca2810c902e9a8cce9fbc4f2f426dbf2352f048f3e905e9d",
+        "size_in_bytes": 125
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6929e7f3e7e8f6ae53b385a4bd72ca5abc96bfebe2c4afc5bbd6a18e754c811f",
+        "sha256_in_prefix": "6929e7f3e7e8f6ae53b385a4bd72ca5abc96bfebe2c4afc5bbd6a18e754c811f",
+        "size_in_bytes": 339
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/googlenet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "385515d4149d39245cbd09b438047d438cd505d3472a49d7caf552ad671408fc",
+        "sha256_in_prefix": "385515d4149d39245cbd09b438047d438cd505d3472a49d7caf552ad671408fc",
+        "size_in_bytes": 12414
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/inception.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3992accb1f69fb9178408ab819b7c4598578a1c5c3e87dba5c06b4716f470e1b",
+        "sha256_in_prefix": "3992accb1f69fb9178408ab819b7c4598578a1c5c3e87dba5c06b4716f470e1b",
+        "size_in_bytes": 16768
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/mobilenet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e0c94f8762183316bf9fc2a9d44ee9ef9068e68d3060e8ccba653fde79a6e7c9",
+        "sha256_in_prefix": "e0c94f8762183316bf9fc2a9d44ee9ef9068e68d3060e8ccba653fde79a6e7c9",
+        "size_in_bytes": 363
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/mobilenetv2.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f8dc96eedadd726745b49703e86be653a6055c01d9272b9b3a7e65f3f319df5f",
+        "sha256_in_prefix": "f8dc96eedadd726745b49703e86be653a6055c01d9272b9b3a7e65f3f319df5f",
+        "size_in_bytes": 9166
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/mobilenetv3.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1a66491d5cc5b84259b3d42ac64c79a6b965e3904beec496a55286fa88ffc17a",
+        "sha256_in_prefix": "1a66491d5cc5b84259b3d42ac64c79a6b965e3904beec496a55286fa88ffc17a",
+        "size_in_bytes": 13107
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/resnet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a0748eec3605989144be17f507a30221319915c682ba41025a8b119ffde59f13",
+        "sha256_in_prefix": "a0748eec3605989144be17f507a30221319915c682ba41025a8b119ffde59f13",
+        "size_in_bytes": 22220
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/shufflenetv2.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "abaad2abd6a921b7b26e10066b1e9f360131841760dde511356fe6f883ff5916",
+        "sha256_in_prefix": "abaad2abd6a921b7b26e10066b1e9f360131841760dde511356fe6f883ff5916",
+        "size_in_bytes": 19850
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/__pycache__/utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1cf331650b692dc7fcb07c2793c0bdd37e44d0d9f80081a03637d4710c126cc3",
+        "sha256_in_prefix": "1cf331650b692dc7fcb07c2793c0bdd37e44d0d9f80081a03637d4710c126cc3",
+        "size_in_bytes": 3369
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/googlenet.py",
+        "path_type": "hardlink",
+        "sha256": "0bef259bd4e78e412ec2eeb368fa74af999bd10318bd33063adcf6fbeb35205a",
+        "sha256_in_prefix": "0bef259bd4e78e412ec2eeb368fa74af999bd10318bd33063adcf6fbeb35205a",
+        "size_in_bytes": 8080
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/inception.py",
+        "path_type": "hardlink",
+        "sha256": "860f0ad50364ed3f90a37cce078edeba94b74e1bbf463548ea61b61f3004c7c3",
+        "sha256_in_prefix": "860f0ad50364ed3f90a37cce078edeba94b74e1bbf463548ea61b61f3004c7c3",
+        "size_in_bytes": 10815
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/mobilenet.py",
+        "path_type": "hardlink",
+        "sha256": "952455c70d932f72c507009a76fcaf1fa9f71b3a944e72b6fab857dcc3a04abb",
+        "sha256_in_prefix": "952455c70d932f72c507009a76fcaf1fa9f71b3a944e72b6fab857dcc3a04abb",
+        "size_in_bytes": 211
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/mobilenetv2.py",
+        "path_type": "hardlink",
+        "sha256": "820a4d2d4e3f264c8c9fc20f4e08f5a74c71fd6beca5c8a2d967772128f9b411",
+        "sha256_in_prefix": "820a4d2d4e3f264c8c9fc20f4e08f5a74c71fd6beca5c8a2d967772128f9b411",
+        "size_in_bytes": 5883
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/mobilenetv3.py",
+        "path_type": "hardlink",
+        "sha256": "3d55a648feb63e7f2142477af3697ab9814b429d67c5996d30e13e16184ef4e5",
+        "sha256_in_prefix": "3d55a648feb63e7f2142477af3697ab9814b429d67c5996d30e13e16184ef4e5",
+        "size_in_bytes": 9230
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/resnet.py",
+        "path_type": "hardlink",
+        "sha256": "f476fa2b23efdf7263d40e897225ef197d3aab4464c303f5d2ef06c457e6a2b3",
+        "sha256_in_prefix": "f476fa2b23efdf7263d40e897225ef197d3aab4464c303f5d2ef06c457e6a2b3",
+        "size_in_bytes": 17939
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/shufflenetv2.py",
+        "path_type": "hardlink",
+        "sha256": "792db2df86531b4ddd34982d549daa497416676d8f1c858161e0bc71bbc8d722",
+        "sha256_in_prefix": "792db2df86531b4ddd34982d549daa497416676d8f1c858161e0bc71bbc8d722",
+        "size_in_bytes": 16884
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/quantization/utils.py",
+        "path_type": "hardlink",
+        "sha256": "9fc996b0af7f124fccd80a8628f2e82e570a698187d8fac5da5e7f5bce2804c9",
+        "sha256_in_prefix": "9fc996b0af7f124fccd80a8628f2e82e570a698187d8fac5da5e7f5bce2804c9",
+        "size_in_bytes": 2058
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/regnet.py",
+        "path_type": "hardlink",
+        "sha256": "fbbb399f4ab35d93d1f478333a4f5a8f5b2ff5d599dc0c673fb0a66517547992",
+        "sha256_in_prefix": "fbbb399f4ab35d93d1f478333a4f5a8f5b2ff5d599dc0c673fb0a66517547992",
+        "size_in_bytes": 63553
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/resnet.py",
+        "path_type": "hardlink",
+        "sha256": "7499a5059ad7b1a1f8f7543c04b4a13795140fad837c38530b48ff5d9610bf6e",
+        "sha256_in_prefix": "7499a5059ad7b1a1f8f7543c04b4a13795140fad837c38530b48ff5d9610bf6e",
+        "size_in_bytes": 38932
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/segmentation/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "4c693a51d55700cb7006961a96bbdd5d99e64b0ab34c3393d6580aadfce11eb4",
+        "sha256_in_prefix": "4c693a51d55700cb7006961a96bbdd5d99e64b0ab34c3393d6580aadfce11eb4",
+        "size_in_bytes": 66
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/segmentation/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "50cfe81132a05345fca6eb64ebe9a419d3cfbbc39a2b895dc31d5517aa991cd5",
+        "sha256_in_prefix": "50cfe81132a05345fca6eb64ebe9a419d3cfbbc39a2b895dc31d5517aa991cd5",
+        "size_in_bytes": 268
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/segmentation/__pycache__/_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "93ab802a0abb0659f933b68f730a4fb918eb3566b8f924141ce1a97bce83f755",
+        "sha256_in_prefix": "93ab802a0abb0659f933b68f730a4fb918eb3566b8f924141ce1a97bce83f755",
+        "size_in_bytes": 2330
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/segmentation/__pycache__/deeplabv3.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "9f1442b3cd537e2e9697fefd3a7f53599dee1221f6f7a435228b7ec285e9cedd",
+        "sha256_in_prefix": "9f1442b3cd537e2e9697fefd3a7f53599dee1221f6f7a435228b7ec285e9cedd",
+        "size_in_bytes": 19263
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/segmentation/__pycache__/fcn.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8f818c637e47d0fe2d54227b76b7cbe362dae08658ad93ac1d9ba30490f95c27",
+        "sha256_in_prefix": "8f818c637e47d0fe2d54227b76b7cbe362dae08658ad93ac1d9ba30490f95c27",
+        "size_in_bytes": 10687
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/segmentation/__pycache__/lraspp.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "92943f63f8198386bda51cc8f23be12f5b21a58bf10b73a05bebb7816aee86da",
+        "sha256_in_prefix": "92943f63f8198386bda51cc8f23be12f5b21a58bf10b73a05bebb7816aee86da",
+        "size_in_bytes": 10718
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/segmentation/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "41fcaa0ad1ff3099c890a5b99bef7c1990f6323b4f60bb4f4c38bbf697081a1b",
+        "sha256_in_prefix": "41fcaa0ad1ff3099c890a5b99bef7c1990f6323b4f60bb4f4c38bbf697081a1b",
+        "size_in_bytes": 1197
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/segmentation/deeplabv3.py",
+        "path_type": "hardlink",
+        "sha256": "c15817cf6d6cba049c93629b1bb583fb080cc02016d3077c8c11a182e7b7d34b",
+        "sha256_in_prefix": "c15817cf6d6cba049c93629b1bb583fb080cc02016d3077c8c11a182e7b7d34b",
+        "size_in_bytes": 15015
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/segmentation/fcn.py",
+        "path_type": "hardlink",
+        "sha256": "23516a6996553dcdc56e0ffb1362f9aa9ba69eea7105873b298b16d37106fc2b",
+        "sha256_in_prefix": "23516a6996553dcdc56e0ffb1362f9aa9ba69eea7105873b298b16d37106fc2b",
+        "size_in_bytes": 8973
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/segmentation/lraspp.py",
+        "path_type": "hardlink",
+        "sha256": "76de4327fa9b0d9944334488b8df3b254e372477d595bf0e7a9a7be8a0efe6dc",
+        "sha256_in_prefix": "76de4327fa9b0d9944334488b8df3b254e372477d595bf0e7a9a7be8a0efe6dc",
+        "size_in_bytes": 7643
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/shufflenetv2.py",
+        "path_type": "hardlink",
+        "sha256": "f381623df9212694b0e90f4999aba0e4c5b9aa65823b756100f17ad4488c9fb4",
+        "sha256_in_prefix": "f381623df9212694b0e90f4999aba0e4c5b9aa65823b756100f17ad4488c9fb4",
+        "size_in_bytes": 15444
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/squeezenet.py",
+        "path_type": "hardlink",
+        "sha256": "6a98c53c42399ebff8f776c042c476e39128af368c6175504aa75cbdec807f2d",
+        "sha256_in_prefix": "6a98c53c42399ebff8f776c042c476e39128af368c6175504aa75cbdec807f2d",
+        "size_in_bytes": 8763
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/swin_transformer.py",
+        "path_type": "hardlink",
+        "sha256": "570be722659c8db95ab218f438e372703267224cfecd10e99b7eb9bff6b4fb3a",
+        "sha256_in_prefix": "570be722659c8db95ab218f438e372703267224cfecd10e99b7eb9bff6b4fb3a",
+        "size_in_bytes": 39337
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/vgg.py",
+        "path_type": "hardlink",
+        "sha256": "8d88c8a18da3b4a01cf9a511090b2f6e0071ba9d468787d5652b7637314b9596",
+        "sha256_in_prefix": "8d88c8a18da3b4a01cf9a511090b2f6e0071ba9d468787d5652b7637314b9596",
+        "size_in_bytes": 19225
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/video/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "3b81c1f91697802b67be930302e30168878a22260490dc6b6bf7e60072d42093",
+        "sha256_in_prefix": "3b81c1f91697802b67be930302e30168878a22260490dc6b6bf7e60072d42093",
+        "size_in_bytes": 93
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/video/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "68f67810dc96b8274306262dd2d98c0b036d0b429d05f5e8f36eeda4c8a395c0",
+        "sha256_in_prefix": "68f67810dc96b8274306262dd2d98c0b036d0b429d05f5e8f36eeda4c8a395c0",
+        "size_in_bytes": 294
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/video/__pycache__/mvit.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a0239cce64c1c8cd03d3ab713eb86dcd2b8a8d502b38e0c841c07112249338a4",
+        "sha256_in_prefix": "a0239cce64c1c8cd03d3ab713eb86dcd2b8a8d502b38e0c841c07112249338a4",
+        "size_in_bytes": 42073
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/video/__pycache__/resnet.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "91fc4ab6da954e2abec33091db1ff00fe2fdf9d6fe1c1582fa6e8e4cd4c9ec0f",
+        "sha256_in_prefix": "91fc4ab6da954e2abec33091db1ff00fe2fdf9d6fe1c1582fa6e8e4cd4c9ec0f",
+        "size_in_bytes": 24607
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/video/__pycache__/s3d.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a302ff9ebd941bd1194e9e8503748c5f47827a2330ddca67fec7055c8b273d89",
+        "sha256_in_prefix": "a302ff9ebd941bd1194e9e8503748c5f47827a2330ddca67fec7055c8b273d89",
+        "size_in_bytes": 10571
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/video/__pycache__/swin_transformer.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "26dc0fc1664906e295edcad06642ee1c15cfdd48239fdf354787248600d3e8ad",
+        "sha256_in_prefix": "26dc0fc1664906e295edcad06642ee1c15cfdd48239fdf354787248600d3e8ad",
+        "size_in_bytes": 34544
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/video/mvit.py",
+        "path_type": "hardlink",
+        "sha256": "d00677d4ae5071405665450f4c8d450823361666bde5b3ecd68f36cf3a70da2d",
+        "sha256_in_prefix": "d00677d4ae5071405665450f4c8d450823361666bde5b3ecd68f36cf3a70da2d",
+        "size_in_bytes": 32998
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/video/resnet.py",
+        "path_type": "hardlink",
+        "sha256": "4549db517166a16368fd76c428b99548cf0b503732bfa8c6649f061a9662ffa5",
+        "sha256_in_prefix": "4549db517166a16368fd76c428b99548cf0b503732bfa8c6649f061a9662ffa5",
+        "size_in_bytes": 16771
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/video/s3d.py",
+        "path_type": "hardlink",
+        "sha256": "8f1f6030fd7c0736fb50edef8de8d504796b0ab24f7561437d39fb5de53990c8",
+        "sha256_in_prefix": "8f1f6030fd7c0736fb50edef8de8d504796b0ab24f7561437d39fb5de53990c8",
+        "size_in_bytes": 7815
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/video/swin_transformer.py",
+        "path_type": "hardlink",
+        "sha256": "dc63323c63de31cc09d69f531a245ba4894ff86ed0bff8d635b666a88c0c3720",
+        "sha256_in_prefix": "dc63323c63de31cc09d69f531a245ba4894ff86ed0bff8d635b666a88c0c3720",
+        "size_in_bytes": 27688
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/models/vision_transformer.py",
+        "path_type": "hardlink",
+        "sha256": "3b899d063605b29f874d903d6d77eec7fc09cc83d1bf5b92e373e3b8d879db37",
+        "sha256_in_prefix": "3b899d063605b29f874d903d6d77eec7fc09cc83d1bf5b92e373e3b8d879db37",
+        "size_in_bytes": 32136
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "795bf5e90481c2029aa233941cc3c2cb8a2ef5978587e1e8095e03a6aad91b85",
+        "sha256_in_prefix": "795bf5e90481c2029aa233941cc3c2cb8a2ef5978587e1e8095e03a6aad91b85",
+        "size_in_bytes": 1928
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "749e0c5a095d6f31da7e2774b607d9de298c0a2fd72ef8b617196c063e5150a7",
+        "sha256_in_prefix": "749e0c5a095d6f31da7e2774b607d9de298c0a2fd72ef8b617196c063e5150a7",
+        "size_in_bytes": 2194
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/_box_convert.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "cee25b2912a374d4af05708ddcd572a05026f8efd7ac64e7ef1880a703a30641",
+        "sha256_in_prefix": "cee25b2912a374d4af05708ddcd572a05026f8efd7ac64e7ef1880a703a30641",
+        "size_in_bytes": 3439
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/_register_onnx_ops.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2af85aeb2af6fa22e286867fbce8c9fec3fea15752c63774c9141fcc76b12569",
+        "sha256_in_prefix": "2af85aeb2af6fa22e286867fbce8c9fec3fea15752c63774c9141fcc76b12569",
+        "size_in_bytes": 6171
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "09151cd0f657dfa8b281981a580ad12ea876e4513838745e335ddd42f03910c0",
+        "sha256_in_prefix": "09151cd0f657dfa8b281981a580ad12ea876e4513838745e335ddd42f03910c0",
+        "size_in_bytes": 7150
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/boxes.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "4ac0b58887612b99f1b7d72d98fa152627a533baf13002d197f40b6a8d418244",
+        "sha256_in_prefix": "4ac0b58887612b99f1b7d72d98fa152627a533baf13002d197f40b6a8d418244",
+        "size_in_bytes": 23293
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/ciou_loss.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "d07d837948cd08ad44bae21326ec1181efa851da1597feaf9b38e598902d709f",
+        "sha256_in_prefix": "d07d837948cd08ad44bae21326ec1181efa851da1597feaf9b38e598902d709f",
+        "size_in_bytes": 3916
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/deform_conv.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f4ce61777702888c223b1e46eddb258812389860af644e198a74bf4dd96d7f34",
+        "sha256_in_prefix": "f4ce61777702888c223b1e46eddb258812389860af644e198a74bf4dd96d7f34",
+        "size_in_bytes": 9647
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/diou_loss.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "63b2d06e5a8caaffea22a88199d60581317133dbbbac82cb01a6d475313927ca",
+        "sha256_in_prefix": "63b2d06e5a8caaffea22a88199d60581317133dbbbac82cb01a6d475313927ca",
+        "size_in_bytes": 4278
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/drop_block.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8f9caf1b1ab1b995ff978cb216e988f490b3ca34ab2d8d958c38bc72d60e1aed",
+        "sha256_in_prefix": "8f9caf1b1ab1b995ff978cb216e988f490b3ca34ab2d8d958c38bc72d60e1aed",
+        "size_in_bytes": 9108
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/feature_pyramid_network.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3edf43ab8a6ae7f89323012edcfaa527689088e40ff50b59229ce7491d22f611",
+        "sha256_in_prefix": "3edf43ab8a6ae7f89323012edcfaa527689088e40ff50b59229ce7491d22f611",
+        "size_in_bytes": 13018
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/focal_loss.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "21a943dc6eefb051d521e3aca6aa651633fb15c0654ed6f795534915455f0032",
+        "sha256_in_prefix": "21a943dc6eefb051d521e3aca6aa651633fb15c0654ed6f795534915455f0032",
+        "size_in_bytes": 2891
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/giou_loss.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b6ffc208c285389b16792ee8d200f9ffafc6ef9197dd3bda28059b2d3a45c161",
+        "sha256_in_prefix": "b6ffc208c285389b16792ee8d200f9ffafc6ef9197dd3bda28059b2d3a45c161",
+        "size_in_bytes": 3626
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/misc.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e2b372d5b10ac3c61bac2c8b6361ac5a10f6dd292b495c40518d4ff3d53001a2",
+        "sha256_in_prefix": "e2b372d5b10ac3c61bac2c8b6361ac5a10f6dd292b495c40518d4ff3d53001a2",
+        "size_in_bytes": 19968
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/poolers.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f97a51a534b68ae5b2fb181d7590ab9091d848fd913654966b4e4438ea45d44f",
+        "sha256_in_prefix": "f97a51a534b68ae5b2fb181d7590ab9091d848fd913654966b4e4438ea45d44f",
+        "size_in_bytes": 16485
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/ps_roi_align.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7ca61392d6c8f4b33433197874173ae9421f27e4dba6af7e6a67f11d68014cd1",
+        "sha256_in_prefix": "7ca61392d6c8f4b33433197874173ae9421f27e4dba6af7e6a67f11d68014cd1",
+        "size_in_bytes": 5233
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/ps_roi_pool.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3f6f9e013b8f8eba810b6e1def3ea9dc7e6223032ca12c60d06f1dd676144dc3",
+        "sha256_in_prefix": "3f6f9e013b8f8eba810b6e1def3ea9dc7e6223032ca12c60d06f1dd676144dc3",
+        "size_in_bytes": 4572
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/roi_align.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "34568eb10e9ccc0d03d3c6ecddd51e1b43639fb1f781c20e4003bf8dcda26602",
+        "sha256_in_prefix": "34568eb10e9ccc0d03d3c6ecddd51e1b43639fb1f781c20e4003bf8dcda26602",
+        "size_in_bytes": 14829
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/roi_pool.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "155411c567c4007624d468466989a71c9e24b15136a667be89e823bb1c021e3f",
+        "sha256_in_prefix": "155411c567c4007624d468466989a71c9e24b15136a667be89e823bb1c021e3f",
+        "size_in_bytes": 4767
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/__pycache__/stochastic_depth.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "615e12bfd507638b8bd357dad9931904514dec476568b9a7d03ce1832308d23d",
+        "sha256_in_prefix": "615e12bfd507638b8bd357dad9931904514dec476568b9a7d03ce1832308d23d",
+        "size_in_bytes": 4034
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/_box_convert.py",
+        "path_type": "hardlink",
+        "sha256": "fdb451a44af0934deb70fbac70ed6d088f6fde5f3ca0d9430439768f33e56caa",
+        "sha256_in_prefix": "fdb451a44af0934deb70fbac70ed6d088f6fde5f3ca0d9430439768f33e56caa",
+        "size_in_bytes": 2409
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/_register_onnx_ops.py",
+        "path_type": "hardlink",
+        "sha256": "1726f5902da6d8ea9975f5bf33cea9b7df92eba7b5a8d5215cdbb511045ad37e",
+        "sha256_in_prefix": "1726f5902da6d8ea9975f5bf33cea9b7df92eba7b5a8d5215cdbb511045ad37e",
+        "size_in_bytes": 4181
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "a551cfa6c9b1e9771f1a351593e5c012777c409064af0fdc4fa7cefc8c08084e",
+        "sha256_in_prefix": "a551cfa6c9b1e9771f1a351593e5c012777c409064af0fdc4fa7cefc8c08084e",
+        "size_in_bytes": 3630
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/boxes.py",
+        "path_type": "hardlink",
+        "sha256": "9f568192191060ec1876391032fe52f7f1b5361a5a0619b1de2c2e240ab79c2f",
+        "sha256_in_prefix": "9f568192191060ec1876391032fe52f7f1b5361a5a0619b1de2c2e240ab79c2f",
+        "size_in_bytes": 16363
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/ciou_loss.py",
+        "path_type": "hardlink",
+        "sha256": "dc70a5acc30a389ddb9dd2148a7369ddca7a0a29b8f999a67ee2e7d7e34f0d4a",
+        "sha256_in_prefix": "dc70a5acc30a389ddb9dd2148a7369ddca7a0a29b8f999a67ee2e7d7e34f0d4a",
+        "size_in_bytes": 2756
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/deform_conv.py",
+        "path_type": "hardlink",
+        "sha256": "7c9c64551fe9fce40cccc8dae1f96f99382a0cfbeb38e730cc31bc6d5ed0ee91",
+        "sha256_in_prefix": "7c9c64551fe9fce40cccc8dae1f96f99382a0cfbeb38e730cc31bc6d5ed0ee91",
+        "size_in_bytes": 6990
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/diou_loss.py",
+        "path_type": "hardlink",
+        "sha256": "b6cb0d261208e164fec2689d152f2014db5e408009cfe35dd50ed3af3d418c86",
+        "sha256_in_prefix": "b6cb0d261208e164fec2689d152f2014db5e408009cfe35dd50ed3af3d418c86",
+        "size_in_bytes": 3362
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/drop_block.py",
+        "path_type": "hardlink",
+        "sha256": "038106225eedc6b53f426908d4dd16f617ddf2dabccb1eb3ab7da861769d74b4",
+        "sha256_in_prefix": "038106225eedc6b53f426908d4dd16f617ddf2dabccb1eb3ab7da861769d74b4",
+        "size_in_bytes": 5855
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/feature_pyramid_network.py",
+        "path_type": "hardlink",
+        "sha256": "99f91aca0c51cfed1301d4ccab67c200bf84d16c654674df75bfacfc9e6a3c4e",
+        "sha256_in_prefix": "99f91aca0c51cfed1301d4ccab67c200bf84d16c654674df75bfacfc9e6a3c4e",
+        "size_in_bytes": 8702
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/focal_loss.py",
+        "path_type": "hardlink",
+        "sha256": "f6416a1b2034fa1a1d470f40bbbe24f85b92d783a1b00bdb1710c6be9c74f128",
+        "sha256_in_prefix": "f6416a1b2034fa1a1d470f40bbbe24f85b92d783a1b00bdb1710c6be9c74f128",
+        "size_in_bytes": 2261
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/giou_loss.py",
+        "path_type": "hardlink",
+        "sha256": "39749a3190d9d2acbb8e0690f5ec41fc33105f37004c10058888f34a5395f9b4",
+        "sha256_in_prefix": "39749a3190d9d2acbb8e0690f5ec41fc33105f37004c10058888f34a5395f9b4",
+        "size_in_bytes": 2696
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/misc.py",
+        "path_type": "hardlink",
+        "sha256": "c859caec64fd38231f0eb9f836d41729d8796eba22d71a1c2fde12a32aa15aec",
+        "sha256_in_prefix": "c859caec64fd38231f0eb9f836d41729d8796eba22d71a1c2fde12a32aa15aec",
+        "size_in_bytes": 13572
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/poolers.py",
+        "path_type": "hardlink",
+        "sha256": "cf36211fba683301a56310ef02f09a2fd7a683d5fbb0ce316452c4cb4cefbf9b",
+        "sha256_in_prefix": "cf36211fba683301a56310ef02f09a2fd7a683d5fbb0ce316452c4cb4cefbf9b",
+        "size_in_bytes": 11920
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/ps_roi_align.py",
+        "path_type": "hardlink",
+        "sha256": "e2201b7945537acb00731bc986e01137f6851944d90bd4782ab282fe6047dcc4",
+        "sha256_in_prefix": "e2201b7945537acb00731bc986e01137f6851944d90bd4782ab282fe6047dcc4",
+        "size_in_bytes": 3625
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/ps_roi_pool.py",
+        "path_type": "hardlink",
+        "sha256": "8cebfeda901974b16fbede2be0dc2245fc54e5600ecbfbe2ea0c598ccbe5bacc",
+        "sha256_in_prefix": "8cebfeda901974b16fbede2be0dc2245fc54e5600ecbfbe2ea0c598ccbe5bacc",
+        "size_in_bytes": 2870
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/roi_align.py",
+        "path_type": "hardlink",
+        "sha256": "220f632ee97dd3004cde4699b9812eb6c2445df682a370f4b3f3f160cafd8d07",
+        "sha256_in_prefix": "220f632ee97dd3004cde4699b9812eb6c2445df682a370f4b3f3f160cafd8d07",
+        "size_in_bytes": 11292
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/roi_pool.py",
+        "path_type": "hardlink",
+        "sha256": "ef4a2ee9773ba89c4a7b7482e784085b72fdf4fa12d202e5c06a1c6980db0f6c",
+        "sha256_in_prefix": "ef4a2ee9773ba89c4a7b7482e784085b72fdf4fa12d202e5c06a1c6980db0f6c",
+        "size_in_bytes": 2943
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/ops/stochastic_depth.py",
+        "path_type": "hardlink",
+        "sha256": "21267d9e827264bc694c6fb06b65663ecebaaa3855b0fed9c561efba65923f75",
+        "sha256_in_prefix": "21267d9e827264bc694c6fb06b65663ecebaaa3855b0fed9c561efba65923f75",
+        "size_in_bytes": 2236
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "10c7ede36075240894d75275af120de199e2b3a1093dba7e6ec1a30331fedb83",
+        "sha256_in_prefix": "10c7ede36075240894d75275af120de199e2b3a1093dba7e6ec1a30331fedb83",
+        "size_in_bytes": 53
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8bfdf87d0d74eeb7e3710b6a4562607add25f022b9ea0c13a59ed038526324a2",
+        "sha256_in_prefix": "8bfdf87d0d74eeb7e3710b6a4562607add25f022b9ea0c13a59ed038526324a2",
+        "size_in_bytes": 240
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/__pycache__/_functional_pil.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a58af2a224cf0202b245ad7012b74ffc7092ac1a72499905a6004176459a77e2",
+        "sha256_in_prefix": "a58af2a224cf0202b245ad7012b74ffc7092ac1a72499905a6004176459a77e2",
+        "size_in_bytes": 21726
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/__pycache__/_functional_tensor.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7a6bac3c0b34a9c0aa9230003684390310c74693256ebf810fb6406b212a73ac",
+        "sha256_in_prefix": "7a6bac3c0b34a9c0aa9230003684390310c74693256ebf810fb6406b212a73ac",
+        "size_in_bytes": 52024
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/__pycache__/_functional_video.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b2f565a4f7d006c4b9acbd339752fd8333902b48aef19db379554f4c4b554d07",
+        "sha256_in_prefix": "b2f565a4f7d006c4b9acbd339752fd8333902b48aef19db379554f4c4b554d07",
+        "size_in_bytes": 6211
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/__pycache__/_presets.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7bc9e0525ddda78e703fa8365a41a1ab41d36ddb3aee22a1d9b49d036a024738",
+        "sha256_in_prefix": "7bc9e0525ddda78e703fa8365a41a1ab41d36ddb3aee22a1d9b49d036a024738",
+        "size_in_bytes": 12990
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/__pycache__/_transforms_video.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "7e13d4e5acab1626b9dc1aa00dd1262c58c21b73ee59a3c8c44cf813d3af1177",
+        "sha256_in_prefix": "7e13d4e5acab1626b9dc1aa00dd1262c58c21b73ee59a3c8c44cf813d3af1177",
+        "size_in_bytes": 9167
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/__pycache__/autoaugment.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6650a2072e04407d9911018d502e40095dac10900cbf64e829c6b4587e5515c5",
+        "sha256_in_prefix": "6650a2072e04407d9911018d502e40095dac10900cbf64e829c6b4587e5515c5",
+        "size_in_bytes": 33934
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/__pycache__/functional.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "59835131db86bcdef3cbb99f59d9aa2f3dd17c0c9a6fb035725521ac31ac1bee",
+        "sha256_in_prefix": "59835131db86bcdef3cbb99f59d9aa2f3dd17c0c9a6fb035725521ac31ac1bee",
+        "size_in_bytes": 85636
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/__pycache__/transforms.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "59d3bad2498a3717202df5602de82b00f981e0f1b677346bcd3e88bed7221a41",
+        "sha256_in_prefix": "59d3bad2498a3717202df5602de82b00f981e0f1b677346bcd3e88bed7221a41",
+        "size_in_bytes": 123791
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/_functional_pil.py",
+        "path_type": "hardlink",
+        "sha256": "4d764add8d21b851e15d418f8a7e844f94e836809b81d346cbae5ff0c3d2a4cd",
+        "sha256_in_prefix": "4d764add8d21b851e15d418f8a7e844f94e836809b81d346cbae5ff0c3d2a4cd",
+        "size_in_bytes": 12070
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/_functional_tensor.py",
+        "path_type": "hardlink",
+        "sha256": "ddc12cf0861f44d4327dfe48ae2bfef9c65358e21fbf0d9e696887535fbde001",
+        "sha256_in_prefix": "ddc12cf0861f44d4327dfe48ae2bfef9c65358e21fbf0d9e696887535fbde001",
+        "size_in_bytes": 33939
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/_functional_video.py",
+        "path_type": "hardlink",
+        "sha256": "61c579e7b62095b26cabd4911891c5a116edc5ac222d2275a0ce6b57be4ecaa4",
+        "sha256_in_prefix": "61c579e7b62095b26cabd4911891c5a116edc5ac222d2275a0ce6b57be4ecaa4",
+        "size_in_bytes": 3857
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/_presets.py",
+        "path_type": "hardlink",
+        "sha256": "4408c3e8382953842737157431f677b87833b8045ff9c7710f7568fca28861e6",
+        "sha256_in_prefix": "4408c3e8382953842737157431f677b87833b8045ff9c7710f7568fca28861e6",
+        "size_in_bytes": 8510
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/_transforms_video.py",
+        "path_type": "hardlink",
+        "sha256": "06ecf92c25953c6884a271c4f9c5c85df6e406135cd2ac55adac6435dc4aa7ca",
+        "sha256_in_prefix": "06ecf92c25953c6884a271c4f9c5c85df6e406135cd2ac55adac6435dc4aa7ca",
+        "size_in_bytes": 4950
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/autoaugment.py",
+        "path_type": "hardlink",
+        "sha256": "25c6dd1036d1d3e3aa4c4e1cc24855481e39c2815943f16ae719a316eff76e38",
+        "sha256_in_prefix": "25c6dd1036d1d3e3aa4c4e1cc24855481e39c2815943f16ae719a316eff76e38",
+        "size_in_bytes": 28243
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/functional.py",
+        "path_type": "hardlink",
+        "sha256": "afd0e88c4afed28a8238bb92307d01e245ad2375046d8ff88d2ed10560d92aa3",
+        "sha256_in_prefix": "afd0e88c4afed28a8238bb92307d01e245ad2375046d8ff88d2ed10560d92aa3",
+        "size_in_bytes": 67855
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/transforms.py",
+        "path_type": "hardlink",
+        "sha256": "791214af42358bb04caab5e6e31b012506181a9bc8903aff54cb1cb50388d0ce",
+        "sha256_in_prefix": "791214af42358bb04caab5e6e31b012506181a9bc8903aff54cb1cb50388d0ce",
+        "size_in_bytes": 85547
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "514260cd982e34f97b077dd9b7781ec4eee0480a52b961d3a7313b7cd5d0a40d",
+        "sha256_in_prefix": "514260cd982e34f97b077dd9b7781ec4eee0480a52b961d3a7313b7cd5d0a40d",
+        "size_in_bytes": 1545
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "03384a782f245b4c698f32f5d44c26c09490a95086ab0c708303382bbef3a15f",
+        "sha256_in_prefix": "03384a782f245b4c698f32f5d44c26c09490a95086ab0c708303382bbef3a15f",
+        "size_in_bytes": 2866
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_augment.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "6670f01c2d1fbb2e4438981ed4f0fd52df0b16408c60995bcebab40f9aa1cde1",
+        "sha256_in_prefix": "6670f01c2d1fbb2e4438981ed4f0fd52df0b16408c60995bcebab40f9aa1cde1",
+        "size_in_bytes": 25760
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_auto_augment.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5da7add73d921bfeb2319e60285b1da3afd4a4fd98d0705162d990411e26af40",
+        "sha256_in_prefix": "5da7add73d921bfeb2319e60285b1da3afd4a4fd98d0705162d990411e26af40",
+        "size_in_bytes": 39312
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_color.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5876bb22b19fee63cd3c5c0d964ddaf987673ff919f7646d3254bb2fdf274081",
+        "sha256_in_prefix": "5876bb22b19fee63cd3c5c0d964ddaf987673ff919f7646d3254bb2fdf274081",
+        "size_in_bytes": 27849
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_container.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "562eae6b52d0eb57d2f196d1fd440b5ec10899a0a21a8617705805bb27523db0",
+        "sha256_in_prefix": "562eae6b52d0eb57d2f196d1fd440b5ec10899a0a21a8617705805bb27523db0",
+        "size_in_bytes": 9987
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_deprecated.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a9adc1b7b6a33a1987d1120ee46fc31aa427daeab458e44f4b0d84836a5c646d",
+        "sha256_in_prefix": "a9adc1b7b6a33a1987d1120ee46fc31aa427daeab458e44f4b0d84836a5c646d",
+        "size_in_bytes": 3069
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_geometry.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a16a932f43ec75a1d55d680cf7d173504f4218fdc270774d252d0b79f471dcf9",
+        "sha256_in_prefix": "a16a932f43ec75a1d55d680cf7d173504f4218fdc270774d252d0b79f471dcf9",
+        "size_in_bytes": 87413
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_meta.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b6068e5d5d02d555a47619b4c26ca9fe500bec87594b2b11d3775f5caf83f961",
+        "sha256_in_prefix": "b6068e5d5d02d555a47619b4c26ca9fe500bec87594b2b11d3775f5caf83f961",
+        "size_in_bytes": 2776
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_misc.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "2143f0a56ff196f4659e1a8e7efc6db94233507c88f07b24716b32b0e4309297",
+        "sha256_in_prefix": "2143f0a56ff196f4659e1a8e7efc6db94233507c88f07b24716b32b0e4309297",
+        "size_in_bytes": 29087
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_temporal.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "eac8bf5b31794338e8658df9b6a70b5e127334d5f80b3444a0d17b4991914abc",
+        "sha256_in_prefix": "eac8bf5b31794338e8658df9b6a70b5e127334d5f80b3444a0d17b4991914abc",
+        "size_in_bytes": 1963
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_transform.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "36c082a6cb6645ed3d5d2f5af9e3cf793874614d631bb11823cf4a683dd54e7f",
+        "sha256_in_prefix": "36c082a6cb6645ed3d5d2f5af9e3cf793874614d631bb11823cf4a683dd54e7f",
+        "size_in_bytes": 9820
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_type_conversion.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "33d6eaa496701140b375c6e4329c81264af6605736ed263a4ca975013c1f47c5",
+        "sha256_in_prefix": "33d6eaa496701140b375c6e4329c81264af6605736ed263a4ca975013c1f47c5",
+        "size_in_bytes": 5338
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/__pycache__/_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a97605d682c48751331570b53da8e2bdb0764c40a7dcd244aaab5e8a48a507b7",
+        "sha256_in_prefix": "a97605d682c48751331570b53da8e2bdb0764c40a7dcd244aaab5e8a48a507b7",
+        "size_in_bytes": 14293
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/_augment.py",
+        "path_type": "hardlink",
+        "sha256": "36d6f1587ac3d6d6c127d2d519c62c12fd6d947aa943260d136dda1f4359f3af",
+        "sha256_in_prefix": "36d6f1587ac3d6d6c127d2d519c62c12fd6d947aa943260d136dda1f4359f3af",
+        "size_in_bytes": 16159
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/_auto_augment.py",
+        "path_type": "hardlink",
+        "sha256": "b105a4105d4dd7b5d4e05ea7046bdaee452e8ae18d10e0801876069fca1ad00f",
+        "sha256_in_prefix": "b105a4105d4dd7b5d4e05ea7046bdaee452e8ae18d10e0801876069fca1ad00f",
+        "size_in_bytes": 32025
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/_color.py",
+        "path_type": "hardlink",
+        "sha256": "60773bbe1bf85d1d027d29845281900dec5b10d8d5ff08481e2f5cf8980fae9a",
+        "sha256_in_prefix": "60773bbe1bf85d1d027d29845281900dec5b10d8d5ff08481e2f5cf8980fae9a",
+        "size_in_bytes": 16990
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/_container.py",
+        "path_type": "hardlink",
+        "sha256": "48587e154f1c7a2afddf88714bf5646d542ad12c7319250b3da629a2e24984fb",
+        "sha256_in_prefix": "48587e154f1c7a2afddf88714bf5646d542ad12c7319250b3da629a2e24984fb",
+        "size_in_bytes": 6055
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/_deprecated.py",
+        "path_type": "hardlink",
+        "sha256": "d245d05a8eb1d43d8683df29274c1a8620c7b8904636fb1a759c1d16d38ce581",
+        "sha256_in_prefix": "d245d05a8eb1d43d8683df29274c1a8620c7b8904636fb1a759c1d16d38ce581",
+        "size_in_bytes": 1947
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/_geometry.py",
+        "path_type": "hardlink",
+        "sha256": "531e6084c084570a5860a078b016a625421f45bcfc12eb637c8fdcb246cd9e19",
+        "sha256_in_prefix": "531e6084c084570a5860a078b016a625421f45bcfc12eb637c8fdcb246cd9e19",
+        "size_in_bytes": 67606
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/_meta.py",
+        "path_type": "hardlink",
+        "sha256": "3dcae1d1d28c8307e91d3761a3cb9771861f2ad6c7cb7e95572cf8a36ba695dd",
+        "sha256_in_prefix": "3dcae1d1d28c8307e91d3761a3cb9771861f2ad6c7cb7e95572cf8a36ba695dd",
+        "size_in_bytes": 1405
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/_misc.py",
+        "path_type": "hardlink",
+        "sha256": "63e42392329818c25842f44fd5e941ff9812c2cbc947e236bc21217812c2c2ea",
+        "sha256_in_prefix": "63e42392329818c25842f44fd5e941ff9812c2cbc947e236bc21217812c2c2ea",
+        "size_in_bytes": 19114
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/_temporal.py",
+        "path_type": "hardlink",
+        "sha256": "0721ea62acb528ed5177e0a0f9eca71d0127178cbb39a30621e3b8e2497c409c",
+        "sha256_in_prefix": "0721ea62acb528ed5177e0a0f9eca71d0127178cbb39a30621e3b8e2497c409c",
+        "size_in_bytes": 906
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/_transform.py",
+        "path_type": "hardlink",
+        "sha256": "d34f0f04cb3041621cedd126856aa6efbdbf3b87220d8debc9c1aed3c9e170c1",
+        "sha256_in_prefix": "d34f0f04cb3041621cedd126856aa6efbdbf3b87220d8debc9c1aed3c9e170c1",
+        "size_in_bytes": 8476
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/_type_conversion.py",
+        "path_type": "hardlink",
+        "sha256": "7f7275c18781ff34da17c9b1223a2e7432828a58e65aa2c6b33492f4337912c4",
+        "sha256_in_prefix": "7f7275c18781ff34da17c9b1223a2e7432828a58e65aa2c6b33492f4337912c4",
+        "size_in_bytes": 2860
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "02318a5a89979435f62358c277844e909afc9d1b6bde87e6dcc757447dd84d3a",
+        "sha256_in_prefix": "02318a5a89979435f62358c277844e909afc9d1b6bde87e6dcc757447dd84d3a",
+        "size_in_bytes": 8652
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e120e3ce08fd7b8a0ce0850acbd6090305c59c1a0ba7281df2c48cffbb0cbcad",
+        "sha256_in_prefix": "e120e3ce08fd7b8a0ce0850acbd6090305c59c1a0ba7281df2c48cffbb0cbcad",
+        "size_in_bytes": 3546
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "f2b20f832cce935efc8c02b60083b59ca2c13949fc5f4e360d8db7241c89f8fb",
+        "sha256_in_prefix": "f2b20f832cce935efc8c02b60083b59ca2c13949fc5f4e360d8db7241c89f8fb",
+        "size_in_bytes": 6121
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_augment.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "c23198852453521d4bfa6e590d5b68260afdad7ac963cff1820f34cc05f3b443",
+        "sha256_in_prefix": "c23198852453521d4bfa6e590d5b68260afdad7ac963cff1820f34cc05f3b443",
+        "size_in_bytes": 6273
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_color.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "a37d636258890a090693217e3bbc033211ce466275c7a99818d73e9502051ff8",
+        "sha256_in_prefix": "a37d636258890a090693217e3bbc033211ce466275c7a99818d73e9502051ff8",
+        "size_in_bytes": 40035
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_deprecated.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "5520a5018d9d3bb32cd1a845d3bc8e4d05b5b8b31e1f270d947cc6f44d2f8027",
+        "sha256_in_prefix": "5520a5018d9d3bb32cd1a845d3bc8e4d05b5b8b31e1f270d947cc6f44d2f8027",
+        "size_in_bytes": 1502
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_geometry.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "dcf687dd31f8eb38b6e850fed0173b1059b7312a2a342be3f11c0e5e12aa7b7d",
+        "sha256_in_prefix": "dcf687dd31f8eb38b6e850fed0173b1059b7312a2a342be3f11c0e5e12aa7b7d",
+        "size_in_bytes": 108233
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_meta.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "42eb7bd5adfaebd1392c2e599ee262cc8249f9738ee31c2c45395cddf68b8450",
+        "sha256_in_prefix": "42eb7bd5adfaebd1392c2e599ee262cc8249f9738ee31c2c45395cddf68b8450",
+        "size_in_bytes": 15105
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_misc.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "b1e3039d3bac88aa52d338f82c643a5515bb3147e0a77010652b2a011b380f94",
+        "sha256_in_prefix": "b1e3039d3bac88aa52d338f82c643a5515bb3147e0a77010652b2a011b380f94",
+        "size_in_bytes": 23724
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_temporal.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "90b5f9c5949e80aec52fc396955bd33740c84d505709fe2f24eca106851cbb84",
+        "sha256_in_prefix": "90b5f9c5949e80aec52fc396955bd33740c84d505709fe2f24eca106851cbb84",
+        "size_in_bytes": 1869
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_type_conversion.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "8cb8469b5276734a9a5f328c97ef787901a306d62ac154497ed8314847dfb47b",
+        "sha256_in_prefix": "8cb8469b5276734a9a5f328c97ef787901a306d62ac154497ed8314847dfb47b",
+        "size_in_bytes": 1828
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/__pycache__/_utils.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "83e8f36a975a678bd482024daac5e20b413786dfc3ebd4f6d11cfaad9a4d7431",
+        "sha256_in_prefix": "83e8f36a975a678bd482024daac5e20b413786dfc3ebd4f6d11cfaad9a4d7431",
+        "size_in_bytes": 7913
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_augment.py",
+        "path_type": "hardlink",
+        "sha256": "31133c137fe029f4d30b4a85b7770a2385314f142db8623d31e636981b2b8f4e",
+        "sha256_in_prefix": "31133c137fe029f4d30b4a85b7770a2385314f142db8623d31e636981b2b8f4e",
+        "size_in_bytes": 3473
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_color.py",
+        "path_type": "hardlink",
+        "sha256": "9d40128356d31e6b1fd804ffd50ec22cd5e139bad13db075c367c3bb3f64e5ef",
+        "sha256_in_prefix": "9d40128356d31e6b1fd804ffd50ec22cd5e139bad13db075c367c3bb3f64e5ef",
+        "size_in_bytes": 30244
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_deprecated.py",
+        "path_type": "hardlink",
+        "sha256": "c9c6192c3c03c9deb5d9a3db4ca215de0aa10912cc745d3731010b72de0b786b",
+        "sha256_in_prefix": "c9c6192c3c03c9deb5d9a3db4ca215de0aa10912cc745d3731010b72de0b786b",
+        "size_in_bytes": 801
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_geometry.py",
+        "path_type": "hardlink",
+        "sha256": "e502f821d415ef63e4257eb573803933858babad22853401ea0d4f13db4caa63",
+        "sha256_in_prefix": "e502f821d415ef63e4257eb573803933858babad22853401ea0d4f13db4caa63",
+        "size_in_bytes": 87520
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_meta.py",
+        "path_type": "hardlink",
+        "sha256": "0314c417a99dc9b016d650bf0dc8df2a5c6f4ae895ba99ea6c926ba92e71e257",
+        "sha256_in_prefix": "0314c417a99dc9b016d650bf0dc8df2a5c6f4ae895ba99ea6c926ba92e71e257",
+        "size_in_bytes": 10547
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_misc.py",
+        "path_type": "hardlink",
+        "sha256": "397bb8193085f62ff5973ed3eb680a704b3de1f6813bbc32626a543829e45046",
+        "sha256_in_prefix": "397bb8193085f62ff5973ed3eb680a704b3de1f6813bbc32626a543829e45046",
+        "size_in_bytes": 17517
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_temporal.py",
+        "path_type": "hardlink",
+        "sha256": "db80900975ced764e75bb69489441dae4e43452a533ce3638c2e23686877947e",
+        "sha256_in_prefix": "db80900975ced764e75bb69489441dae4e43452a533ce3638c2e23686877947e",
+        "size_in_bytes": 1136
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_type_conversion.py",
+        "path_type": "hardlink",
+        "sha256": "efcc25d1d34fc17d3c8ce096e8a719486cbc44042acb132d76b4d44154255133",
+        "sha256_in_prefix": "efcc25d1d34fc17d3c8ce096e8a719486cbc44042acb132d76b4d44154255133",
+        "size_in_bytes": 869
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/transforms/v2/functional/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "b6c9b0205dfb67d4273fdc77c78840b3584badcbcbefc18b92e3ba46ad445139",
+        "sha256_in_prefix": "b6c9b0205dfb67d4273fdc77c78840b3584badcbcbefc18b92e3ba46ad445139",
+        "size_in_bytes": 5479
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0ba37ca796ae9697a1b0e041987d5c3c8635c6239201265505f9e55e01af47fb",
+        "sha256_in_prefix": "0ba37ca796ae9697a1b0e041987d5c3c8635c6239201265505f9e55e01af47fb",
+        "size_in_bytes": 1509
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/__init__.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "e82faf520758f8c1e73ceaad825f08af2922585278a7a464caad411b211958b5",
+        "sha256_in_prefix": "e82faf520758f8c1e73ceaad825f08af2922585278a7a464caad411b211958b5",
+        "size_in_bytes": 1939
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_bounding_boxes.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "12736efccbfb6546522c2b26093d08e876e15f5687f6a594cf753ec47c3219b5",
+        "sha256_in_prefix": "12736efccbfb6546522c2b26093d08e876e15f5687f6a594cf753ec47c3219b5",
+        "size_in_bytes": 6365
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_dataset_wrapper.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "74f5dc9b07fd8bd0ad31fd26458c870f20a237f4f30afca88ac1cc45e1651c33",
+        "sha256_in_prefix": "74f5dc9b07fd8bd0ad31fd26458c870f20a237f4f30afca88ac1cc45e1651c33",
+        "size_in_bytes": 29488
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_image.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "0337a7af240bbcfa47079343656accbd45d7219b9e2ecb0e49bd3d4860f73d72",
+        "sha256_in_prefix": "0337a7af240bbcfa47079343656accbd45d7219b9e2ecb0e49bd3d4860f73d72",
+        "size_in_bytes": 2970
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_mask.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "3dec0d0cf6adea9d919adee9e6728ed39efe6146333a970e6654375ef0bd1aba",
+        "sha256_in_prefix": "3dec0d0cf6adea9d919adee9e6728ed39efe6146333a970e6654375ef0bd1aba",
+        "size_in_bytes": 2312
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_torch_function_helpers.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "04ef1f75f00236a7c640c4763a1f9dfe5d11b1da5063ad7fff6d905f7166d746",
+        "sha256_in_prefix": "04ef1f75f00236a7c640c4763a1f9dfe5d11b1da5063ad7fff6d905f7166d746",
+        "size_in_bytes": 3187
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_tv_tensor.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "fb66c8fceb4d2790bf89edff2c78b12ecf8dfa1991388c4b9b222cb47e6f51c5",
+        "sha256_in_prefix": "fb66c8fceb4d2790bf89edff2c78b12ecf8dfa1991388c4b9b222cb47e6f51c5",
+        "size_in_bytes": 8456
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/__pycache__/_video.cpython-311.pyc",
+        "path_type": "hardlink",
+        "sha256": "1fc69006165454491ba2598641559d2aa81e1fef2ec3e1ed3f1e2f7f173b7d6c",
+        "sha256_in_prefix": "1fc69006165454491ba2598641559d2aa81e1fef2ec3e1ed3f1e2f7f173b7d6c",
+        "size_in_bytes": 2291
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/_bounding_boxes.py",
+        "path_type": "hardlink",
+        "sha256": "ffe6c3c0dd609c7a5f9c75c42b43ba6d0adc10ebfae7a54e9621ce82836cb69c",
+        "sha256_in_prefix": "ffe6c3c0dd609c7a5f9c75c42b43ba6d0adc10ebfae7a54e9621ce82836cb69c",
+        "size_in_bytes": 4493
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/_dataset_wrapper.py",
+        "path_type": "hardlink",
+        "sha256": "7cd9e4dc24978a904d16c9a7b0fa5ad740d137423f2f2e1789bd98e599e0f51a",
+        "sha256_in_prefix": "7cd9e4dc24978a904d16c9a7b0fa5ad740d137423f2f2e1789bd98e599e0f51a",
+        "size_in_bytes": 24505
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/_image.py",
+        "path_type": "hardlink",
+        "sha256": "6f0c789fca8e6eb927137c4420324eb34bd62730a0e172128ed5d1ee4b094e0b",
+        "sha256_in_prefix": "6f0c789fca8e6eb927137c4420324eb34bd62730a0e172128ed5d1ee4b094e0b",
+        "size_in_bytes": 1934
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/_mask.py",
+        "path_type": "hardlink",
+        "sha256": "b3ce4375814ae9ccab2f4fcc9e1002da34c9c59ccbecc27c0d3c7df3924f5614",
+        "sha256_in_prefix": "b3ce4375814ae9ccab2f4fcc9e1002da34c9c59ccbecc27c0d3c7df3924f5614",
+        "size_in_bytes": 1478
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/_torch_function_helpers.py",
+        "path_type": "hardlink",
+        "sha256": "f35a8366a83351e4a07d279686caf0d5493096dbdff7b59bc262961e6ed7f17d",
+        "sha256_in_prefix": "f35a8366a83351e4a07d279686caf0d5493096dbdff7b59bc262961e6ed7f17d",
+        "size_in_bytes": 2276
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/_tv_tensor.py",
+        "path_type": "hardlink",
+        "sha256": "74640986f3954e36f52d54f9a8f64b271a31df4b83326383076e88cfa4e355b7",
+        "sha256_in_prefix": "74640986f3954e36f52d54f9a8f64b271a31df4b83326383076e88cfa4e355b7",
+        "size_in_bytes": 6248
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/tv_tensors/_video.py",
+        "path_type": "hardlink",
+        "sha256": "e1d439461ff48213ed68b5523b15565c9bf5b968bc64a5e57db46c059deba31c",
+        "sha256_in_prefix": "e1d439461ff48213ed68b5523b15565c9bf5b968bc64a5e57db46c059deba31c",
+        "size_in_bytes": 1416
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/utils.py",
+        "path_type": "hardlink",
+        "sha256": "706056ac089cc6bc756040ac4c69bb9bf24bd466865e9fd498003dae6210dedf",
+        "sha256_in_prefix": "706056ac089cc6bc756040ac4c69bb9bf24bd466865e9fd498003dae6210dedf",
+        "size_in_bytes": 26734
+      },
+      {
+        "_path": "lib/python3.11/site-packages/torchvision/version.py",
+        "path_type": "hardlink",
+        "sha256": "f722e8f19cad9c8c1bb908c215ec30c53989d65434dab6abba7883901c6736b4",
+        "sha256_in_prefix": "f722e8f19cad9c8c1bb908c215ec30c53989d65434dab6abba7883901c6736b4",
+        "size_in_bytes": 197
+      }
+    ],
+    "paths_version": 1
+  },
+  "requested_spec": "torchvision",
+  "sha256": "1d1ea3eaa5df0ff24cd46b7894e020a1868f9d0e42f9848b5f3e5d4ccb673b52",
+  "size": 7180630,
+  "subdir": "osx-arm64",
+  "timestamp": 1729685208000,
+  "url": "https://conda.anaconda.org/pytorch/osx-arm64/torchvision-0.20.1-py311_cpu.tar.bz2",
+  "version": "0.20.1"
+}
