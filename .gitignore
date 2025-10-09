@@ -1,5 +1,7 @@
 .mypy_cache
-.env
 env
-# Virtual environments
-env/
+data
+checkpoints
+src/systems/__pycache__
+src/util/__pycache__
+src/demos/__pycache__
