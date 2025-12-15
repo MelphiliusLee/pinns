@@ -29,12 +29,13 @@ def train_model(
     prefix: str = "ckpt",
     resume: bool = True,
     plot: bool = True,
+    callbacks: Optional[list] = None,
 ) -> Tuple[Path, Dict[str, Path]]:
     """Train a DeepXDE model and persist checkpoints/artifacts."""
     model = model_factory()
     if resume:
         restore_latest_checkpoint(model, checkpoint_dir)
-    loss_history, train_state = model.train(iterations=iterations)
+    loss_history, train_state = model.train(iterations=iterations, callbacks=callbacks)
     checkpoint_path = save_checkpoint(model, checkpoint_dir, prefix=prefix)
     artifacts = save_training_artifacts(loss_history, train_state, run_root)
     if plot:

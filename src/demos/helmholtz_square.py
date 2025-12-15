@@ -8,7 +8,7 @@ import numpy as np
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
-import sys
+import sys 
 
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
@@ -44,7 +44,7 @@ def train(
         resume=resume,
         plot=plot,
     )
-
+    
 
 def load_model(checkpoint_path: Optional[str] = None):
     return load_trained_model(

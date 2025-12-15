@@ -44,6 +44,15 @@ def wavenumber() -> float:
     return _WAVENUMBER
 
 
+_SIN = dde.backend.sin
+
+
+def source_term(x: np.ndarray) -> np.ndarray:
+    return (_WAVENUMBER**2) * _SIN(_WAVENUMBER * x[:, 0:1]) * _SIN(
+        _WAVENUMBER * x[:, 1:2]
+    )
+
+
 def pde(x: np.ndarray, y: np.ndarray) -> List[np.ndarray]:
     dy_xx = dde.grad.hessian(y, x, i=0, j=0)
     dy_yy = dde.grad.hessian(y, x, i=1, j=1)
@@ -54,9 +63,7 @@ def pde(x: np.ndarray, y: np.ndarray) -> List[np.ndarray]:
         dy_xx = dy_xx[0]
         dy_yy = dy_yy[0]
 
-    source = (_WAVENUMBER**2) * _SIN(_WAVENUMBER * x[:, 0:1]) * _SIN(
-        _WAVENUMBER * x[:, 1:2]
-    )
+    source = source_term(x)
     return [-dy_xx - dy_yy - (_WAVENUMBER**2) * y - source]
 
 
@@ -99,17 +106,23 @@ def create_data() -> dde.data.PDE:
     )
 
 
-def create_network() -> dde.maps.NeuralNetwork:
-    layer_sizes: Sequence[int] = [2] + [_NUM_DENSE_NODES] * _NUM_DENSE_LAYERS + [1]
+def create_network(num_dense_layers: int, num_dense_nodes: int) -> dde.maps.NeuralNetwork:
+    """Creates the neural network map."""
+    layer_sizes: Sequence[int] = [2] + [num_dense_nodes] * num_dense_layers + [1]
     network = dde.maps.FNN(layer_sizes, _ACTIVATION, "Glorot uniform")
     if _HARD_CONSTRAINT:
         network.apply_output_transform(output_transform)
     return network
 
 
-def build_model() -> dde.Model:
-    model = dde.Model(create_data(), create_network())
-    model.compile("adam", lr=_LEARNING_RATE, metrics=["l2 relative error"])
+def build_model(
+    num_dense_layers: int = _NUM_DENSE_LAYERS,
+    num_dense_nodes: int = _NUM_DENSE_NODES,
+    learning_rate: float = _LEARNING_RATE,
+) -> dde.Model:
+    """Builds the DDE model with a configurable network and learning rate."""
+    model = dde.Model(create_data(), create_network(num_dense_layers, num_dense_nodes))
+    model.compile("adam", lr=learning_rate, metrics=["l2 relative error"])
     return model
 
 
@@ -129,5 +142,6 @@ __all__ = [
     "output_transform",
     "pde",
     "reference_solution",
+    "source_term",
     "wavenumber",
 ]
